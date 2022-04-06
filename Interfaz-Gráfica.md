@@ -56,7 +56,7 @@ Las siguientes opciones se escogieron en base a los siguientes criterios:
 
 ## 3. TFT ST7735
 
-![image]()
+![image](https://github.com/kissh/Easyrun/blob/50082ad7d9b0cfc054c5087a59c58090042c415b/Images/LCD-ST7735B.jpg)
 
 
 ### Videos encontrados:
@@ -80,7 +80,7 @@ Las siguientes opciones se escogieron en base a los siguientes criterios:
 
 ## 4. OLED SH1106
 
-![image]()
+![image](https://github.com/kissh/Easyrun/blob/50082ad7d9b0cfc054c5087a59c58090042c415b/Images/OLED-1.3.jpg)
 
 
 ### Videos encontrados:
