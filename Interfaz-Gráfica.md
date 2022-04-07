@@ -73,7 +73,7 @@ Las siguientes opciones se escogieron en base a los siguientes criterios:
 * Resolución: 128x160
 * Color: full 18-bit color
 * Voltaje: 3.3V  ~  5V  DC
-* Corriente: [Overview](https://learn.adafruit.com/1-8-tft-display?view=all).
+* Corriente: [Overview](https://learn.adafruit.com/1-8-tft-display?view=all) (50 mA).
 * Ranura para SD: Sí
 * Tamaño: 1.8 pulg.
 * Interfaz de comunicación: SPI
