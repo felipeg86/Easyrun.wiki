@@ -21,8 +21,14 @@ Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms
 
 Como el objetivo es una tensión DC de 5 V y 3.3 V es necesario primero rectificar la señal AC de salida del transformador, por esta razón es necesaria la implementación previa de una etapa de rectificación. Para este objetivo, se inclina por una arquitectura de rectificación de onda completa con tap central con carga RC para lograr un rizado bajo en la tensión de salida, ya que con las otras cargas no se lograr de manera correcta o sencilla. 
 
-Partiendo de la arquitectura de un rectificador de onda completa con tap central, es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub>, ~ 2 A).
+Partiendo de la arquitectura de un rectificador de onda completa con tap central, es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub> ~ 2 A).
 
 
 ## Conversión DC-DC
 
+Como partimos de una tensión aproximada de 18 V es necesaria la reducción de este nivel para lograr 5 V y 3.3 V, por este motivo se plantea el diseño e implementación de dos conversores DC-DC con una arquitectura tipo Buck como se observa en al figura 
+
+
+### Buck 1 (5 V - )
+
+### Buck 2 (3.3 V - )
