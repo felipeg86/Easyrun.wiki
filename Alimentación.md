@@ -13,12 +13,15 @@ Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms
 > * Numero de Cables: 5
 > * Medidas Aproximadas:
 > > Largo: 75 mm </p>
-> > Alto: 40 mm
-> > Ancho: 40 mm
+> > Alto: 40 mm </p>
+> > Ancho: 40 mm 
 > * Peso Aproximado: 350 gr
 
 ## Rectificación
 
+Como el objetivo es una tensión DC de 5 V y 3.3 V es necesario primero rectificar la señal AC de salida del transformador, por esta razón es necesaria la implementación previa de una etapa de rectificación. Para este objetivo, se inclina por una arquitectura de rectificación de onda completa con tap central con carga RC para lograr un rizado bajo en la tensión de salida, ya que con las otras cargas no se lograr de manera correcta o sencilla. 
+
+Partiendo de la arquitectura de un rectificador de onda completa con tap central, es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub>, ~ 2 A).
 
 
 ## Conversión DC-DC
