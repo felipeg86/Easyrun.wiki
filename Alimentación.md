@@ -29,8 +29,9 @@ Partiendo de la arquitectura de un rectificador de onda completa con tap central
 
 Como partimos de una tensión aproximada de 18 V es necesaria la reducción de este nivel para lograr 5 V y 3.3 V, por este motivo se plantea el diseño e implementación de dos conversores DC-DC con una arquitectura tipo Buck como se observa en al figura 
 
+<center>
 ![Figura 1. Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)
-
+</center>
 ### Buck 1 (5 V - 700 mA)
 
  
