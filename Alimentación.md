@@ -19,17 +19,26 @@ Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms
 
 ## Rectificación
 
-Como el objetivo es una tensión DC de 5 V y 3.3 V es necesario primero rectificar la señal AC de salida del transformador, por esta razón es necesaria la implementación previa de una etapa de rectificación. Para este objetivo, se inclina por una arquitectura de rectificación de onda completa con tap central con carga RC para lograr un rizado bajo en la tensión de salida, ya que con las otras cargas no se lograr de manera correcta o sencilla. Sin embargo, es necesario considerar los efectos de la corriente de inrush peak causada por la implementación de un condensador en la arquitectura. 
+Como el objetivo es una tensión DC de 5 V y 3.3 V es necesario primero rectificar la señal AC de salida del transformador, por esta razón es necesaria la implementación previa de una etapa de rectificación. Para este objetivo, se inclina por una arquitectura de rectificación de onda completa con tap central con carga RC para lograr un rizado bajo en la tensión de salida, ya que con las otras cargas no se lograr de manera correcta o sencilla. Sin embargo, es necesario considerar los efectos de la corriente de inrush peak causada por la implementación de un condensador en la arquitectura al encenderse el circuito, y que pueden causar deterioro permanente en los componentes del sistema, especialmente en el transformador, los diodos y el mismo condensador.
+
+Distintas alternativas se han planteado para la reducción de esta corriente pico al inicio del sistema como la implementación de cargas resistivas para la limitación de la corriente. Sin embargo, se destacan entre estas el uso de termistores de coeficiente de temperatura negativo (NTC) ya que su resistencia varia con la temperatura, reduciendo su valor al aumentarla. De esta manera, al encender el sistema, se empieza con una resistencia alta que limita la corriente de inrush peak y luego disminuye para lograr el comportamiento deseado para los rectificadores con carga RC. Dentro de este tipo de arquitecturas, es posible la implementación de los limitadores de corriente NTC en la siguientes posiciones: 
+
+>![Figura 2. Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC](https://github.com/felipeg86/Easyrun/blob/main/Images/NTC%20positions.png)
+>Figura 2. Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC. 
+
+Para escoger el termistor correcto, la literatura recomienda revisar el comportamiento del dispositivo en función de la temperatura y la corriente, teniendo en cuenta la resistencia R<sub>25</sub> que es el valor nominal a temperatura ambiente y la corriente máxima soportada I<sub>max</sub> ya que describen el comportamiento de manera general en el rango de funcionamiento. 
+
+Partiendo de las simulaciones construidas, se determina que a temperatura ambiente (25°C) se inicia el funcionamiento del sistema. Además se toma el caso extremo en el que se consume más potencia, es decir, cuando un servo es accionado, dos lectores RFID y la pantalla son encendidos. De esta manera se determina que para limitar la corriente AC en el transformador a 1 A<sub>rms</sub> es necesaria una resistencia de más de 5 Ohms
 
 Partiendo de la arquitectura de un rectificador de onda completa con tap central es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub> ~ 2 A).
 
-<br>$\omega$</br>
 
 ## Conversión DC-DC
 
-Como partimos de una tensión aproximada de 18 V es necesaria la reducción de este nivel para lograr 5 V y 3.3 V, por este motivo se plantea el diseño e implementación de dos conversores DC-DC con una arquitectura tipo Buck como se observa en al figura 
+Como partimos de una tensión aproximada de 18 V es necesaria la reducción de este nivel para lograr 5 V y 3.3 V, por este motivo se plantea el diseño e implementación de dos conversores DC-DC con una arquitectura tipo Buck como se observa en la siguiente figura
 
-![Figura 1. Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)
+>![Figura 1. Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)
+> Figura 1. Esquema para la implementación de un conversor DC-DC tipo Buck
 
 ### Buck 1 (5 V - 700 mA)
 
