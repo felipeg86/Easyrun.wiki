@@ -24,7 +24,8 @@ Como el objetivo es una tensión DC de 5 V y 3.3 V es necesario primero rectific
 Distintas alternativas se han planteado para la reducción de esta corriente pico al inicio del sistema como la implementación de cargas resistivas para la limitación de la corriente. Sin embargo, se destacan entre estas el uso de termistores de coeficiente de temperatura negativo (NTC) ya que su resistencia varia con la temperatura, reduciendo su valor al aumentarla. De esta manera, al encender el sistema, se empieza con una resistencia alta que limita la corriente de inrush peak y luego disminuye para lograr el comportamiento deseado para los rectificadores con carga RC. Dentro de este tipo de arquitecturas, es posible la implementación de los limitadores de corriente NTC en la siguientes posiciones: 
 
 >![Figura 2. Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC](https://github.com/felipeg86/Easyrun/blob/main/Images/NTC%20positions.png)
->Figura 2. Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC. 
+<br>
+>Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC. 
 
 Para escoger el termistor correcto, la literatura recomienda revisar el comportamiento del dispositivo en función de la temperatura y la corriente, teniendo en cuenta la resistencia R<sub>25</sub> que es el valor nominal a temperatura ambiente y la corriente máxima soportada I<sub>max</sub> ya que describen el comportamiento de manera general en el rango de funcionamiento. 
 
@@ -37,8 +38,9 @@ Partiendo de la arquitectura de un rectificador de onda completa con tap central
 
 Como partimos de una tensión aproximada de 18 V es necesaria la reducción de este nivel para lograr 5 V y 3.3 V, por este motivo se plantea el diseño e implementación de dos conversores DC-DC con una arquitectura tipo Buck como se observa en la siguiente figura
 
->![Figura 1. Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)
-> Figura 1. Esquema para la implementación de un conversor DC-DC tipo Buck
+>![Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)
+<br>
+> Esquema para la implementación de un conversor DC-DC tipo Buck
 
 ### Buck 1 (5 V - 700 mA)
 
