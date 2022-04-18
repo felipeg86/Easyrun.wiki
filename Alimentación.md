@@ -31,7 +31,7 @@ Como partimos de una tensión aproximada de 18 V es necesaria la reducción de e
 
 <center>
 ![Figura 1. Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)
-</center>
+
 ### Buck 1 (5 V - 700 mA)
 
  
