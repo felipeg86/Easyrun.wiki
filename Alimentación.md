@@ -54,3 +54,9 @@ Como partimos de una tensión aproximada de 18 V es necesaria la reducción de e
 ![Buck I 5V](https://github.com/felipeg86/Easyrun/blob/main/Images/Vo-Io%20Buck%20I%205v.png)
 
 ![Buck I 5V](https://github.com/felipeg86/Easyrun/blob/main/Images/Vo-Io%20Buck%20II%203v%20.png)
+
+## Links 
+
+[NTC 7 Ohms](https://media.digikey.com/pdf/Data%20Sheets/Epcos%20PDFs/B57234S0xxxM000.pdf)
+[Digikey](https://www.digikey.com/en/products/detail/epcos-tdk-electronics/B57234S0709M000/3500305)
+
