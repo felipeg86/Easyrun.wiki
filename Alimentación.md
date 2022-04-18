@@ -33,4 +33,5 @@ Como partimos de una tensión aproximada de 18 V es necesaria la reducción de e
 
 ### Buck 1 (5 V - 700 mA)
 
+ 
 ### Buck 2 (3.3 V - )
