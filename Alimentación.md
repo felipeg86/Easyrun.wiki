@@ -44,3 +44,13 @@ Como partimos de una tensión aproximada de 18 V es necesaria la reducción de e
 
  
 ### Buck 2 (3.3 V - )
+
+
+## Simulación 
+
+![Figura Simulación](https://github.com/felipeg86/Easyrun/blob/main/Images/Simulation%20Power%20Suply.png)
+
+
+![Buck I 5V](https://github.com/felipeg86/Easyrun/blob/main/Images/Vo-Io%20Buck%20I%205v.png)
+
+![Buck I 5V](https://github.com/felipeg86/Easyrun/blob/main/Images/Vo-Io%20Buck%20II%203v%20.png)
