@@ -23,8 +23,7 @@ Como el objetivo es una tensión DC de 5 V y 3.3 V es necesario primero rectific
 
 Distintas alternativas se han planteado para la reducción de esta corriente pico al inicio del sistema como la implementación de cargas resistivas para la limitación de la corriente. Sin embargo, se destacan entre estas el uso de termistores de coeficiente de temperatura negativo (NTC) ya que su resistencia varia con la temperatura, reduciendo su valor al aumentarla. De esta manera, al encender el sistema, se empieza con una resistencia alta que limita la corriente de inrush peak y luego disminuye para lograr el comportamiento deseado para los rectificadores con carga RC. Dentro de este tipo de arquitecturas, es posible la implementación de los limitadores de corriente NTC en la siguientes posiciones: 
 
->![Figura 2. Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC](https://github.com/felipeg86/Easyrun/blob/main/Images/NTC%20positions.png)
-<br>
+>![Figura 2. Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC](https://github.com/felipeg86/Easyrun/blob/main/Images/NTC%20positions.png)<br>
 >Ubicaciones posibles para la implementación de limitares de corriente inrush en un rectificador de onda completa con carga RC. 
 
 Para escoger el termistor correcto, la literatura recomienda revisar el comportamiento del dispositivo en función de la temperatura y la corriente, teniendo en cuenta la resistencia R<sub>25</sub> que es el valor nominal a temperatura ambiente y la corriente máxima soportada I<sub>max</sub> ya que describen el comportamiento de manera general en el rango de funcionamiento. 
