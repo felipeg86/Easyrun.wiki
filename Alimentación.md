@@ -70,3 +70,8 @@ D = Vo/Vs
 [NTC 7 Ohms](https://media.digikey.com/pdf/Data%20Sheets/Epcos%20PDFs/B57234S0xxxM000.pdf)
 [Digikey](https://www.digikey.com/en/products/detail/epcos-tdk-electronics/B57234S0709M000/3500305)
 
+
+## Alimentación continua
+
+Para garantizar el funcionamiento del sistema aún cuando se pierda la energía de la red eléctrica
+
