@@ -5,3 +5,7 @@ Debido a su bajo costo y alta capacidad de integración, se seleccionaron como s
 ![SPI](https://user-images.githubusercontent.com/92798303/163936313-6865b16c-78b3-42d9-bd1c-86fc1a95729b.png)
 
 De esta manera, la interfaz SPI de los lectores RFID hace uso de 8 pines digitales en el sistema enbebido.
+
+Se utilizarán lectores RC522 con el estándar ISO 14443. Su consumo de potencia es:
+* Alimentación de 3.3 V
+* Corriente máxima de 40 mA
