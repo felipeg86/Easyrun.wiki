@@ -34,7 +34,9 @@ Limitada la corriente de inrush, se pueden centrar los esfuerzos en la construcc
 
 V<sub>o(avg)</sub> = V<sub>m</sub>/2 * (2 - 1/(R<sub>L</sub>2fC<sub>e</sub>))
 
-de la arquitectura de un rectificador de onda completa con tap central es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub> ~ 2 A).
+Sin embargo, no es posible determinar directamente la resistencia de carga por lo que está representada como los dos conversores DC-DC, por lo que es necesaria  ejecutar la simulación para determinar la tensión promedio sobre un condensador de referencia escogido y del comportamiento obtenido se obtiene la resistencia equivalente de los dos circuitos. Con estas consideraciones se determina que para el caso planteado de máximo consumo de potencia R<sub>L</sub> = 40 Ohms. De esta manera, y tomando una capacitancia lo suficientemente alta para lograr un rizado bajo en la tensión (2000 uF) se determina que la tensión promedio de salida del rectificador es de 17V, valor que será fundamental para la síntesis del Buck.
+
+Cabe aclarar que de la arquitectura de un rectificador de onda completa con tap central es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub> ~ 2 A).
 
 
 ## Conversión DC-DC
@@ -47,7 +49,7 @@ Como partimos de una tensión aproximada de 18 V es necesaria la reducción de e
 ### Buck 1 (5 V - 700 mA)
 
  
-### Buck 2 (3.3 V - )
+### Buck 2 (3.3 V ~ )
 
 
 ## Simulación 
