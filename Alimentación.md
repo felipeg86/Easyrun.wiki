@@ -32,7 +32,7 @@ Partiendo de las simulaciones construidas, se determina que a temperatura ambien
 
 Limitada la corriente de inrush, se pueden centrar los esfuerzos en la construcción de los conversores DC-DC. Su construcción dependen directamente de la tensión promedio de la salida del rectificador por lo que determina un parámetro importe de cálculo. Partiendo de las aproximaciones hechas en el libro _Power electronics devices, circuits and applications_, la tensión promedio de salida se calcula como: 
 
-![formula](https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1)
+img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
 de la arquitectura de un rectificador de onda completa con tap central es necesaria la implementación de 2 diodos, en este caso, nos inclinamos por la compra de diodos de propósito general 1N4004, ya que soporta la tensión inversa y corriente directa al que será expuesto (~15 V<sub>rms</sub> ~ 2 A).
 
