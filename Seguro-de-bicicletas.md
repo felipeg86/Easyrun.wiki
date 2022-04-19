@@ -1,3 +1,6 @@
 Para asegurar mecánicamente las bicicletas en los espacios dispuestos para el parqueo, decidió hacerse uso de un sistema piñón-cremallera como el que puede verse en la figura siguiente:
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.axis-automation.com%2Fproductos%2Fsistemas-lineales-pinon-cremallera-reductor&psig=AOvVaw3YfaMZYVxVA6rPGJk02Y1d&ust=1650431614979000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCICumYuvn_cCFQAAAAAdAAAAABAD
+![imagen](https://user-images.githubusercontent.com/92798303/163924826-2ce77289-c269-481e-9b1f-2ebc41e4afb0.png)
+Obtenida de: https://www.axis-automation.com/sites/default/files/styles/imghero/public/pinioncremallera-hero3_0.png?itok=7vYnwEYu
+
+Para garantizar su funcionamiento es necesario añadir a cada bicicleta una pieza en forma de anillo que encaje con dos aros a través de los cuales pasará el seguro. La ilustración siguiente presenta la conceptualización del mecanismo.
