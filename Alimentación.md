@@ -73,5 +73,5 @@ D = Vo/Vs
 
 ## Alimentación continua
 
-Para garantizar el funcionamiento del sistema aún cuando se pierda la energía de la red eléctrica se contempla la inclusión de dos baterías de litio de 8800mAh a 3.7 V, las cuales al estar completamente cargadas almacenan energía suficiente para mantener en funcionamiento una estación con dos espacios de parqueo por alrededor de 5.8 horas. Si la falla eléctrica llegase a generar pérdida de conectividad con el sistema de información, la estación aceptará únicamente entregas de bicicletas y almacenará localmente la información de estas transacciones para enviarlas enviarlas una vez se recupere la conexión.
+Para garantizar el funcionamiento del sistema aún cuando se pierda la energía de la red eléctrica se contempla la inclusión de dos baterías de litio de 8800mAh a 3.7 V, las cuales al estar completamente cargadas almacenan energía suficiente para mantener en funcionamiento una estación con dos espacios de parqueo por alrededor de 4,6 horas (Asumiendo una eficiencia de potencia del 80% y una operaci[on ininterrumpida de todos los periféricos). Si la falla eléctrica llegase a generar pérdida de conectividad con el sistema de información, la estación aceptará únicamente entregas de bicicletas y almacenará localmente la información de estas transacciones para enviarlas enviarlas una vez se recupere la conexión.
 
