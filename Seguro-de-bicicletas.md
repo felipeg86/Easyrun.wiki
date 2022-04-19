@@ -1,0 +1,3 @@
+Para asegurar mecánicamente las bicicletas en los espacios dispuestos para el parqueo, decidió hacerse uso de un sistema piñón-cremallera como el que puede verse en la figura siguiente:
+
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.axis-automation.com%2Fproductos%2Fsistemas-lineales-pinon-cremallera-reductor&psig=AOvVaw3YfaMZYVxVA6rPGJk02Y1d&ust=1650431614979000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCICumYuvn_cCFQAAAAAdAAAAABAD
