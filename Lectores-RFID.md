@@ -1,0 +1,3 @@
+## Protocolo SPI
+
+Debido a su bajo costo y alta capacidad de integración, se seleccionaron como sensores RFID los MFRC522. Dado que el protocolo de comunicación que utilizan es SPI, requieren tres hilos de comunicación y uno de selección para funcionar adecuadamente. En este sentido, se decidió utilizar dos de los hilos de comunicación como comunes a todos los lectores, y utilizar medios separados para la señal de respuesta de los sensores y la señal de selección de dispositivo, como se muestra en la imagen siguiente.
