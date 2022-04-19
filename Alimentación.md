@@ -46,10 +46,14 @@ Como partimos de una tensión aproximada de 18 V es necesaria la reducción de e
 >![Diagrama Buck](https://github.com/felipeg86/Easyrun/blob/main/Images/Buck%20Diagram.png)<br>
 >Esquema para la implementación de un conversor DC-DC tipo Buck
 
+Cuyos valores representativos se describen como: 
+
+D = Vo/Vs
+
 ### Buck 1 (5 V - 700 mA)
 
  
-### Buck 2 (3.3 V ~ )
+### Buck 2 (3.3 V ~ 600 mA)
 
 
 ## Simulación 
