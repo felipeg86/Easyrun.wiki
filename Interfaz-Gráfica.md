@@ -159,5 +159,5 @@ Se comprobó que la información se escribía horizontalmente y no vertical, por
 Esto solucionó el problema. La siguiente imagen evidencia el resultado.
 
 
-<img src="https://user-images.githubusercontent.com/42346349/164872622-c5fa36a0-f8b5-4465-9cf4-8531b538376d.jpeg" width="48">
+<img src="https://user-images.githubusercontent.com/42346349/164872622-c5fa36a0-f8b5-4465-9cf4-8531b538376d.jpeg" width="100">
 
