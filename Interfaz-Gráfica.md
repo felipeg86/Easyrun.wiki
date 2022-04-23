@@ -126,8 +126,10 @@ El IDE usado es Thonny. Deben cargarse todos los archivos de la carpeta descarga
 
 Pueden probarse todos los demos incluídos en los archivos de la carpeta (archivos .py). En todos, deben cambiarse los números de los pines según los escogidos en las líneas.
 
-`spi = SPI(1, baudrate=10000000, sck=Pin(18), mosi=Pin(23))
-        display = Display(spi, dc=Pin(4), cs=Pin(5), rst=Pin(19))`
+```python
+spi = SPI(1, baudrate=10000000, sck=Pin(18), mosi=Pin(23))
+display = Display(spi, dc=Pin(4), cs=Pin(5), rst=Pin(19))
+```
 
 El resto puede ejecutarse normalmente. 
 
@@ -155,8 +157,10 @@ display.cleanup()
 
 Se comprobó que la información se escribía horizontalmente y no vertical, por lo que aparecía cortado. Se arregló accediendo a la librería, que corresponde al archivo ili4391.py, y cambiando el parámetro de rotación de 0 a 90, en las líneas 91-92:
 
-`def __init__(self, spi, cs, dc, rst,
-                 width=240, height=320, rotation=90):`
+```python
+def __init__(self, spi, cs, dc, rst,
+                 width=240, height=320, rotation=90):
+```
 
 Esto solucionó el problema. La siguiente imagen evidencia el resultado.
 
