@@ -133,7 +133,8 @@ El resto puede ejecutarse normalmente.
 
 Se probaron varios demos. En todos se evidenció que no se iluminaba toda la pantalla, pues una porción quedaba sin escribirse, y las imágenes se cortaban. Se probó, entonces, un demo simple de escritura de texto:
 
-`from time import sleep
+```python
+from time import sleep
 from ili9341 import Display, color565
 from machine import Pin, SPI
 from xglcd_font import XglcdFont
@@ -149,7 +150,8 @@ display.draw_text(110, 120, 'que', broadway, color565(255, 255, 255), color565(2
 display.draw_text(75, 150, 'mas', broadway, color565(255, 255, 255), color565(204, 53, 94))
     
 sleep(20)
-display.cleanup()`
+display.cleanup()
+```
 
 Se comprobó que la información se escribía horizontalmente y no vertical, por lo que aparecía cortado. Se arregló accediendo a la librería, que corresponde al archivo ili4391.py, y cambiando el parámetro de rotación de 0 a 90, en las líneas 91-92:
 
@@ -159,5 +161,5 @@ Se comprobó que la información se escribía horizontalmente y no vertical, por
 Esto solucionó el problema. La siguiente imagen evidencia el resultado.
 
 
-<img src="https://user-images.githubusercontent.com/42346349/164872622-c5fa36a0-f8b5-4465-9cf4-8531b538376d.jpeg" width="100">
+<img src="https://user-images.githubusercontent.com/42346349/164872622-c5fa36a0-f8b5-4465-9cf4-8531b538376d.jpeg" width="300">
 
