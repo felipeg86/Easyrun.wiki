@@ -10,9 +10,16 @@ Primero se encuentra el estándar IP (Ingress Protection), el cual sitúa el niv
 
 ![Estándar IP](https://github.com/felipeg86/Easyrun/blob/main/Images/Estandar_IP.jpg)
 
-En la anterior imágen pueden verse los distintos tipos de protección que tiene el estándar IP; es de mencionarse que este estándar se define en su nomeclatura con dos números luego de las letras IP, por ejemplo IP45, en este caso se entiende que el primer número, es decir el 4 corresponde con la protección a ingreso de objetos y el segúndo número (5) corresponde a la protección de ingreso de líquidos, cuyas correspondencias pueden verse en la imágen de descripción de la protección IP.
+En la anterior imágen pueden verse los distintos tipos de protección que tiene el estándar IP; es de mencionarse que este estándar se define en su nomeclatura con dos números luego de las letras IP, por ejemplo IP45, en este caso se entiende que el primer número, es decir el 4 corresponde con la protección a ingreso de objetos y el segúndo número (5) corresponde a la protección de ingreso de líquidos, cuyas correspondencias pueden verse en la imágen de descripción de la protección IP. Además para la comprensión de este estándar se tiene que entre mayores sean los números en la nomeclatura, mayor será la protección contra sólidos y líquidos.
 
-Para el caso específico de nuestro proyecto, debido a que 
+Para el caso específico de nuestro proyecto, debido a que el sistema debe encontrarse a la interperie y es importante reducír la posibilidad de fallos al máximo, se plantéa un estándar IP56 como mínimo.
+
+Por otro lado se encuentra el estándar NEMA, que nos dice en que ubicaciones ambientales se puede ubicar el sistema, es decír el entorno en que puede ubicarse para trabajo normal. 
+![NEMA](https://github.com/felipeg86/Easyrun/blob/main/Images/NEMA.jpg)
+
+En la anterior imágen se puede ver la nomeclatura de protección que tiene el estándar NEMA, esta funciona de manera distinta a la IP, donde cada número corresponde a una protección contra un tipo de condiciones ambientales diferentes. Basados en este estándar también se observó que el sistema a diseñar debe tener una protección NEMA 3, 4 o 5 de cualquier tipo, ya que estas permiten el uso en ambientes externos, con protección a la entrada de polvo y de agua.
+
+En base a las anteriores carácteristicas se buscaron algunas carcasas que logran cumplir con los requerimientos del sistema, cómo lo son las que se pueden observar en este [link](https://acdistribucioneselectricas.com/productos/caja-plastica-462x384x180mm-ip56-steck/) que cumplen las especificaciones de protección para una implementación real, sin embargo es de mencionar que para ina implementación real, de igual manera los componentes del sistema como lectores RFID, Pantallas TFT, Botones y actuadores deberían cumplir con estándares IP56 cómo mínimo para una mayor protección y seguridad del sistema, como se mencionó en las especificaciones funcionales del proyecto.
 
 
 
