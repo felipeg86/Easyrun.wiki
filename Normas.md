@@ -2,7 +2,7 @@
 
 En las normas que debe cumplir nuestro proyecto se pueden encontrar algunas restricciones para el diseño ó que pueden ayudar en la compra de los elementos a utilizar, dentro de estas encontramos:
 
-* Normas sobre protección del sistema: 
+## Normas sobre protección del sistema: 
 
 A nivel internacional se han construido estándares sobre la protección que deben tener los diversos sistemas cuando estos se sitúan en condiciones ambientales adversas; a grán escala se han popularizado dos estándares de los cuales se hablará a continuación:
 
@@ -23,6 +23,6 @@ En base a las anteriores carácteristicas se buscaron algunas carcasas que logra
 
 
 
-* Normas sobre el reciclaje de componentes electrónicos
-* Normas de emisión de uso del espacio electomagnético
-* Normas para el diseño de PCB
+##  Normas sobre el reciclaje de componentes electrónicos
+##  Normas de emisión de uso del espacio electomagnético
+##  Normas para el diseño de PCB
