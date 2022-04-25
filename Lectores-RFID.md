@@ -21,4 +21,4 @@ Para estos componentes se realizaron pruebas de funcionamiento real, las cuales 
 
 ## Uso de bandas de frecuencias
 
-Los lectores MFRC522 se comunican con las tarjetas en la banda de frecuencia de los _13.56 MHz_, la cual está contemplada en el [Cuadro Nacional de Antribución de Bandas de Frecuencia](https://portalespectro.ane.gov.co:10253/JsonConfigAne/CNABF.pdf) como banda ICM (pag. 103 - Notas Internacionales). Por esta razón, no existen restricciones legales para la utilización de estos dispositivos y no se necesitan hacer consideraciones adicionales.
+Los lectores MFRC522 se comunican con las tarjetas en la banda de frecuencia de los _13.56 MHz_, la cual está contemplada en el [Cuadro Nacional de Antribución de Bandas de Frecuencia](https://portalespectro.ane.gov.co:10253/JsonConfigAne/CNABF.pdf) como banda ICM (_pag. 103 - Notas Internacionales_). Por esta razón, no existen restricciones legales para la utilización de estos dispositivos y no se necesitan hacer consideraciones adicionales.
