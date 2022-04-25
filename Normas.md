@@ -22,7 +22,9 @@ En la anterior imágen se puede ver la nomeclatura de protección que tiene el e
 En base a las anteriores carácteristicas se buscaron algunas carcasas que logran cumplir con los requerimientos del sistema, cómo lo son las que se pueden observar en este [link](https://acdistribucioneselectricas.com/productos/caja-plastica-462x384x180mm-ip56-steck/) que cumplen las especificaciones de protección para una implementación real, sin embargo es de mencionar que para ina implementación real, de igual manera los componentes del sistema como lectores RFID, Pantallas TFT, Botones y actuadores deberían cumplir con estándares IP56 cómo mínimo para una mayor protección y seguridad del sistema, como se mencionó en las especificaciones funcionales del proyecto.
 
 
-
 ##  Normas sobre el reciclaje de componentes electrónicos
 ##  Normas de emisión de uso del espacio electomagnético
+
+Los lectores MFRC522 se comunican con las tarjetas en la banda de frecuencia de los _13.56 MHz_, la cual está contemplada en el [Cuadro Nacional de Antribución de Bandas de Frecuencia](https://portalespectro.ane.gov.co:10253/JsonConfigAne/CNABF.pdf) como banda ICM (_pag. 103 - Notas Internacionales_). Por esta razón, no existen restricciones legales para la utilización de estos dispositivos y no se necesita hacer consideraciones adicionales.
+
 ##  Normas para el diseño de PCB
