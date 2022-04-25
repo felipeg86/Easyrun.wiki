@@ -12,7 +12,7 @@ Primero se encuentra el estándar IP (Ingress Protection), el cual sitúa el niv
 
 En la anterior imágen pueden verse los distintos tipos de protección que tiene el estándar IP; es de mencionarse que este estándar se define en su nomeclatura con dos números luego de las letras IP, por ejemplo IP45, en este caso se entiende que el primer número, es decir el 4 corresponde con la protección a ingreso de objetos y el segúndo número (5) corresponde a la protección de ingreso de líquidos, cuyas correspondencias pueden verse en la imágen de descripción de la protección IP. Además para la comprensión de este estándar se tiene que entre mayores sean los números en la nomeclatura, mayor será la protección contra sólidos y líquidos.
 
-Para el caso específico de nuestro proyecto, debido a que el sistema debe encontrarse a la interperie y es importante reducír la posibilidad de fallos al máximo, se plantéa un estándar IP56 como mínimo.
+Para el caso específico de nuestro proyecto, debido a que el sistema debe encontrarse a la intemperie y es importante reducír la posibilidad de fallos al máximo, se plantéa un estándar IP56 como mínimo.
 
 Por otro lado se encuentra el estándar NEMA, que nos dice en que ubicaciones ambientales se puede ubicar el sistema, es decír el entorno en que puede ubicarse para trabajo normal. 
 ![NEMA](https://github.com/felipeg86/Easyrun/blob/main/Images/NEMA.jpg)
