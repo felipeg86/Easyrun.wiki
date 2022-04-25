@@ -27,4 +27,7 @@ En base a las anteriores carácteristicas se buscaron algunas carcasas que logra
 
 Los lectores MFRC522 se comunican con las tarjetas en la banda de frecuencia de los _13.56 MHz_, la cual está contemplada en el [Cuadro Nacional de Antribución de Bandas de Frecuencia](https://portalespectro.ane.gov.co:10253/JsonConfigAne/CNABF.pdf) como banda ICM (_pag. 103 - Notas Internacionales_). Por esta razón, no existen restricciones legales para la utilización de estos dispositivos y no se necesita hacer consideraciones adicionales.
 
+Dado que la comunicación inalámbrica con el sistema de información se lleva a cabo utilizando la antena wifi del microcontrolador, y que esta utiliza el estándar 802.11 de IEEE, la banda de frecuencia a la que se emite es de _2.45 GHz_. Esta banda está contemplada como ICM en el [Cuadro Nacional de Antribución de Bandas de Frecuencia](https://portalespectro.ane.gov.co:10253/JsonConfigAne/CNABF.pdf) como banda ICM (_pag. 103 - Notas Internacionales_), por lo cuál tampoco existen restricciones para utilizarla en la comunicación inalámbrica del sistema.
+
+
 ##  Normas para el diseño de PCB
