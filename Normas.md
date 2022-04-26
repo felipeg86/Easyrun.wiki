@@ -19,10 +19,28 @@ Por otro lado se encuentra el estándar NEMA, que nos dice en que ubicaciones am
 
 En la anterior imágen se puede ver la nomeclatura de protección que tiene el estándar NEMA, esta funciona de manera distinta a la IP, donde cada número corresponde a una protección contra un tipo de condiciones ambientales diferentes. Basados en este estándar también se observó que el sistema a diseñar debe tener una protección NEMA 3, 4 o 5 de cualquier tipo, ya que estas permiten el uso en ambientes externos, con protección a la entrada de polvo y de agua.
 
-En base a las anteriores carácteristicas se buscaron algunas carcasas que logran cumplir con los requerimientos del sistema, cómo lo son las que se pueden observar en este [link](https://acdistribucioneselectricas.com/productos/caja-plastica-462x384x180mm-ip56-steck/) que cumplen las especificaciones de protección para una implementación real, sin embargo es de mencionar que para ina implementación real, de igual manera los componentes del sistema como lectores RFID, Pantallas TFT, Botones y actuadores deberían cumplir con estándares IP56 cómo mínimo para una mayor protección y seguridad del sistema, como se mencionó en las especificaciones funcionales del proyecto.
+En base a las anteriores carácteristicas se buscaron algunas carcasas que logran cumplir con los requerimientos del sistema, cómo lo son las que se pueden observar en este [link](https://acdistribucioneselectricas.com/productos/caja-plastica-462x384x180mm-ip56-steck/) que cumplen las especificaciones de protección para una implementación real, sin embargo es de mencionar que para una implementación real, de igual manera los componentes del sistema como lectores RFID, Pantallas TFT, Botones y actuadores deberían cumplir con estándares IP56 cómo mínimo para una mayor protección y seguridad del sistema, como se mencionó en las especificaciones funcionales del proyecto.
 
 
 ##  Normas sobre el reciclaje de componentes electrónicos
+
+La norma ROHS es una directiva que restringe la utilización de sustancias peligrosas para la vida humana en aparatos eléctricos y electrónicos. Esta normativa establece un limite en la utilización de diez sustancias peligrosas encontradas comúnmente en aparatos electrónicos. Los principales objetivos de la ROHS es la de reducir la contaminación y prevenir daños medioambientales, y al mismo tiempo reducir los riesgos en la salud relacionados con la exposición a los mismos. 
+
+A continuación se presentan las sustancias sujetas a las restricciones y sus proporciones máximas de utilización:
+• Plomo (0,1%)
+• Mercurio (0,1%)
+• Cromo hexavalente (0,1%)
+• Polibromobifenilos (PBB) (0,1%)
+• Polibromodifeniléteres (PBDE incluidosDecaBDE, OctaBDE, PentaBDE, etc.) (0,1%)
+• Cadmio (0,01%) (con algunas excepciones, entre ellas los materiales de los contactos eléctricos – excepción 8b)
+• Ftalato de bis(2-etilexilo) (DEHP) (0,1%)
+• Ftalato de bencilo y butilo (BBP) (0,1%)
+• Ftalato de dibutilo (DBP) (0,1%)
+• Ftalato de diisobutilo (DIBP) (0,1%)
+
+
+
+
 ##  Normas de emisión de uso del espacio electomagnético
 
 Los lectores MFRC522 se comunican con las tarjetas en la banda de frecuencia de los _13.56 MHz_, la cual está contemplada en el [Cuadro Nacional de Antribución de Bandas de Frecuencia](https://portalespectro.ane.gov.co:10253/JsonConfigAne/CNABF.pdf) como banda ICM (_pag. 103 - Notas Internacionales_). Por esta razón, no existen restricciones legales para la utilización de estos dispositivos y no se necesita hacer consideraciones adicionales.
