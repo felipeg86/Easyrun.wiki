@@ -27,18 +27,28 @@ En base a las anteriores carácteristicas se buscaron algunas carcasas que logra
 La norma ROHS es una directiva que restringe la utilización de sustancias peligrosas para la vida humana en aparatos eléctricos y electrónicos. Esta normativa establece un limite en la utilización de diez sustancias peligrosas encontradas comúnmente en aparatos electrónicos. Los principales objetivos de la ROHS es la de reducir la contaminación y prevenir daños medioambientales, y al mismo tiempo reducir los riesgos en la salud relacionados con la exposición a los mismos. 
 
 A continuación se presentan las sustancias sujetas a las restricciones y sus proporciones máximas de utilización:
-• Plomo (0,1%)
-• Mercurio (0,1%)
-• Cromo hexavalente (0,1%)
-• Polibromobifenilos (PBB) (0,1%)
-• Polibromodifeniléteres (PBDE incluidosDecaBDE, OctaBDE, PentaBDE, etc.) (0,1%)
-• Cadmio (0,01%) (con algunas excepciones, entre ellas los materiales de los contactos eléctricos – excepción 8b)
-• Ftalato de bis(2-etilexilo) (DEHP) (0,1%)
-• Ftalato de bencilo y butilo (BBP) (0,1%)
-• Ftalato de dibutilo (DBP) (0,1%)
-• Ftalato de diisobutilo (DIBP) (0,1%)
 
+Plomo (0,1%)
 
+Mercurio (0,1%)
+
+Cromo hexavalente (0,1%)
+
+Polibromobifenilos (PBB) (0,1%)
+
+Polibromodifeniléteres (PBDE incluidosDecaBDE, OctaBDE, PentaBDE, etc.) (0,1%)
+
+Cadmio (0,01%) (con algunas excepciones, entre ellas los materiales de los contactos eléctricos – excepción 8b)
+
+Ftalato de bis(2-etilexilo) (DEHP) (0,1%)
+
+Ftalato de bencilo y butilo (BBP) (0,1%)
+
+Ftalato de dibutilo (DBP) (0,1%)
+
+Ftalato de diisobutilo (DIBP) (0,1%)
+
+En el caso de este proyecto se debe verificar que la soldadura utilizada cumpla con el estándar ROHS en cuando a su contenido de plomo. La pantalla a utilizar se debe ajustar a la norma que limita la utilización de mercurio. La selección de la batería se debe realizar bajo la directiva que permite solo un bajo porcentaje de cadmio en el dispositivo.  
 
 
 ##  Normas de emisión de uso del espacio electomagnético
