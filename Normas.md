@@ -59,3 +59,52 @@ Dado que la comunicación inalámbrica con el sistema de información se lleva a
 
 
 ##  Normas para el diseño de PCB
+Funciones eléctricas a tener en consideración:
+* Resistencias de pull-up o pull-down para pines lógicos en desuso (para reducción de ruido).
+* Añadir condensadores de desacople en ubicaciones en las que sea necesario.
+* Separación de áreas por voltage, capacitancia, inductancia, entre otros.
+
+Respecto a la última, es una buena práctica separar la tarjeta en áreas de alta, media y baja frecuencia, como se muestra en la siguiente imagen:
+
+<img src="https://user-images.githubusercontent.com/42346349/165010593-6b71edb5-b15d-46cc-8ae8-05ce7c647e70.png" width="400">
+
+* Todos los caminos que llevan señales digitales o análogas deben estar separados entre ellos, incluyendo conductores y planos de tierra.
+
+* Los conductores de señal deben estar emparejados con sus buses respectivos de vuelta, o colocarse encima o debajo de estos. Por ejemplo, el camino de una fuente de 3.3 V debe estar cerca o encima/debajo del camino/plano de tierra de esta fuente. Si se usan diferentes caminos de retorno, deben estar lo más alejado posible uno del otro.
+
+* La parte de alta frecuencia debe estar cerca del conector para minimizar la longitud del conductor. 
+
+* Los condensadores de filtrado se ubican usualmente cerca de la fuente de potencia (pines vcc y gnd). Sin embargo, ningún elemento debe colocarse sobre las rutas de los conectores puestad en los bordes de la placa. 
+
+### PCBs Multicapa
+Para su diseño es esencial mantener espesores de montaje extremandamente bajos para evitar aumentos capacitivos no deseados. Si bien no hay pautas obligatorias para construir este tipo de PCBs, si tienen grandes ventajes, como:
+* Tienen mayor áre disponible para el montaje de los componentes electrónicos y para el cableado, sin ocupar mucho espacio.
+* Cada capa está dedicada a una función específica (mejora el desempeño del circuito).
+* El cableado externo se reduce al mínimo.
+* Reducción de impedancias parásitas
+* Blindaje EMI eficiente gracias al posicionamiento preciso de las capas de alimentación y tierra
+
+### Aspectos importantes de las PCBs multicapa
+* A altas frecuencias es conveniente colocar una capa de tierra en correspondencia con cada señal. Para reducir costos, es posible colocar un plano de tierra cada dos capas de señal, como en la siguiente imagen, que muestra la composición estandar de una PCB multicapa (sacado de [proto-electronics.com](https://www.proto-electronics.com/blog/when-and-how-multi-layer-pcbs-shall-be-used)).
+
+<img src="https://user-images.githubusercontent.com/42346349/165224409-723b050d-b696-472b-9937-6fa915d8933a.png" width="400">
+
+* Los pisos de alimentación deben estar lo más cerca posible a los de tierra.
+* Si el diseño será multicapa, conviene generar la separación circuital mostrada anteriormente, no por islas sino por capas. Una posible división puede ser la siguiente:
+
+  - copper layer: normal signal;
+  - copper layer: power layer;
+  - ground layer;
+  - copper layer: high speed signal layer;
+  - copper layer: high speed signal layer;
+  - ground layer;
+  - copper layer: power layer;
+  - copper layer: normal signal.
+
+La conexión entre los niveles se hace con hollos metalizados (ver figura siguiente). Estas vías pueden ser "through vias" (1), que se extienden a través del grosor total de la placa; "vías ciegas"(4), que se extienden hasta una de las capas de circuito impreso; "vías enterradas", que no están expuestas en las capas superficiales (2); y "microvías". Ver fig 1.5.1.
+
+<img src="https://user-images.githubusercontent.com/42346349/165226239-fb61fe04-dddc-4eec-bf78-8406b6c97ddf.png" width="400">
+
+<img src="https://user-images.githubusercontent.com/42346349/165227331-5830e50d-1b95-41c2-b81b-fd0b2e4feb0c.png" width="400">
+
+El espesor de cada una de las capas es de vital importancia, en especial para circuitos de alta frecuencia. La norma IPC-2222A tiene las relaciones a seguir.
