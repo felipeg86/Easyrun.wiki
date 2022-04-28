@@ -24,7 +24,7 @@ Bajo el sistema manejado en MQTT es necesaria la declaración de temas para la c
 
 Los temas se crean con la siguiente sintaxis _"Topic/subtopic/subsubtopic/..."_ por lo que permite la organización jerárquica de la comunicación, logrando clasificar los mensaje y aislarlos. Teniendo en cuenta esta sintaxis, es necesario recurrir a las tareas que cumpliría nuestro sistema para la declaración de los temas, de manera general se ejecuta un proceso de _validación, prestamo, devolución y distribución_ por lo que una alternativa sería:
 
-> _"SI/Validar"_
+> _"SI/Validar"_ </n>
 > _"SI/Easyrun/Prestar"_
 > _"SI/Easyrun/Devolver"_
 > _"SI/Easyrun/Distribuir"_
