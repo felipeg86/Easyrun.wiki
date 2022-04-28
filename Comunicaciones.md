@@ -11,4 +11,6 @@ MQTT es un protocolo estándar de mensajería para IoT. Está diseñado como un 
 
 A grandes rasgos, MQTT cuenta con una distribución sencilla de comunicación que a grandes rasgos se puede simplificar a la participación de tres actores (dos clientes, un broker) que se pueden intercambiar protagonistas dependiendo la aplicación. Por ejemplo, para aplicaciones amplias de IoT existe la posibilidad de contar con distintos dispositivos administrados por una unidad de procesamiento mayor (broker) que conecta a los clientes. Esta implementación a grandes rasgos se describe en el siguiente esquemático: 
 
+![Mqtt](https://user-images.githubusercontent.com/38539346/165676923-7855ed57-49b5-428a-abd8-8c2e422f7283.png)
+
 
