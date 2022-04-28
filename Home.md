@@ -70,7 +70,7 @@ El siguiente diagrama de bloques describe el funcionamiento de Easyrun, definien
 El anterior diagrama cuenta con algunas interacciones con el sistema de información, estas se observan en el anterior diagrama y pueden ser de 3 tipos:
 
 
-![https://github.com/felipeg86/Easyrun/blob/main/Images/Interacciones_SI.jpg](Interact)
+![interact](https://github.com/felipeg86/Easyrun/blob/main/Images/Interacciones_SI.jpg)
 
 ## Diagrama de Despliegue del proyecto ##
 
