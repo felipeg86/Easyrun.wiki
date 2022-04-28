@@ -67,6 +67,9 @@ El siguiente diagrama de bloques describe el funcionamiento de Easyrun, definien
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/ca067636eb22f11a325dc4f5554fbd1dd7c24521/Images/Diagrama%20de%20bloques_1.jpg) 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/ca067636eb22f11a325dc4f5554fbd1dd7c24521/Images/Diagrama%20de%20bloques_2.jpg) 
 
+El anterior diagrama cuenta con algunas interacciones con el sistema de información, estas se observan en el anterior diagrama y pueden ser de 3 tipos 
+![https://github.com/felipeg86/Easyrun/blob/main/Images/Interacciones_SI.jpg](Interact)
+
 ## Diagrama de Despliegue del proyecto ##
 
 Los nodos de hardware, sus comunicaciones y los componentes que se ejecutan en cada uno de ellos se presentan en el diagrama siguiente.
