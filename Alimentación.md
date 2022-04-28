@@ -83,7 +83,7 @@ Con el fin de reducir la corriente de irrupción generada por el uso de un conde
 
 Inicialmente se llevó a cabo el diseño del generador de señal triangular que servirá para generar el PWM de control. Para esto se hizo una comparación entre una ponderación de las señales de la fase y el neutro de la alimentación referidas a la tierra del circuito, de modo que se generara una señal cuadrada simétrica con la misma frecuencia de la red eléctrica. Posteriormente, se utilizó un integrador para transformar esta señal en la triangular deseada. Las resistencias de ponderación se calcularon de modo que el valor absoluto de las señales a comparar no superaran el 50% de la tensión de alimentación del amplificador operacional. Por otra parte, las resistencias y capacitor del integrador se calcularon buscando que la señal triangular de salida tuviera una amplitud de 2 V, como se ve a continuación:
 ![Generador de señal triangular para una amplitud de 2 V](https://github.com/felipeg86/Easyrun/blob/main/Images/Triangular.png)
-![Señal de salida del generador de señal triangular] (https://github.com/felipeg86/Easyrun/blob/main/Images/triang_sig.png)
+![Señal de salida del generador de señal triangular](https://github.com/felipeg86/Easyrun/blob/main/Images/triang_sig.png)
 
 _R3*C1 = V_max/(2*120*V_pk)_
 
