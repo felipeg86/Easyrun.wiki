@@ -57,8 +57,5 @@ Los nodos de hardware, sus comunicaciones y los componentes que se ejecutan en c
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20sistema.png)
 
 
-## [Diseño de la PCB](https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design)
-## [Código del microcontrolador](https://github.com/felipeg86/Easyrun/tree/main/Micropython)
-## [Diseño de la carcaza](https://github.com/felipeg86/Easyrun/tree/main/Case%20Design)
 
 
