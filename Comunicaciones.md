@@ -20,4 +20,11 @@ Este broker puede ser una unidad de procesamiento local o un servidor online y q
 De la gran variedad de broker online gratuitos en internet se destaca Mosquito, Eclipse y HiveMQ que prestan el servicio de servidores gratuitos para proyectos de bajas dimensiones. A pesar de esto, cabe aclarar que la adquisición de un broker privado se ve necesaria cuando el número de dispositivos IoT aumenta considerablemente y la seguridad del sistema en conjunto juega un papel de mayor importancia. Por el momento se considera más que suficiente para el prototipado el uso de estos servidores, específicamente el de HiveMQ ya que cuenta con una documentación amplia para su implementación.
 
 # Temas/Suscripciones
+Bajo el sistema manejado en MQTT es necesaria la declaración de temas para la comunicación entre dos clientes, en nuestro caso, tanto la ESP32 como la Onion utilizada en el sistema de información estarán tanto suscritos, como publicando mensajes. Por este motivo, es necesaria la declaración de los temas para la comunicación y también declarar las funciones de cada uno.
 
+Los temas se crean con la siguiente sintaxis _"Topic/subtopic/subsubtopic/..."_ por lo que permite la organización jerárquica de la comunicación, logrando clasificar los mensaje y aislarlos. Teniendo en cuenta esta sintaxis, es necesario recurrir a las tareas que cumpliría nuestro sistema para la declaración de los temas, de manera general se ejecuta un proceso de _validación, prestamo, devolución y distribución_ por lo que una alternativa sería:
+
+> _"SI/Validar"_
+> _"SI/Easyrun/Prestar"_
+> _"SI/Easyrun/Devolver"_
+> _"SI/Easyrun/Distribuir"_
