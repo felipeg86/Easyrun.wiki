@@ -1,3 +1,20 @@
+# Contexto
+
+La Universidad Nacional de Colombia sede Bogotá cuenta con  una superficie de 1'213.500 metros cuadrados (121,4 ha) y aproximadamente 308.541 m² de área construida; cuenta con zonas peatonales, áreas verdes y espacios abiertos, por lo que la movilidad dentro de la sede se convierte un tema de interés para los estudiantes. Como solución ha esto se inició el programa Bicirrun, que se implementó por primera vez en el año 2006 y se prolongó hasta 2009 con una acogida positiva por parte de la comunidad universitaria. En 2014 Bicirrun retoma sus actividades con el uso gratuito de 110 bicicletas fabricadas nuevamente del proyecto anterior, resultado del convenio realizado entre la Universidad Nacional y el Instituto Distrital de Recreación y Deporte. Este programa es liderado por la Vicerrectoría de la sede Bogotá en conjunto con la Dirección Financiera y Administrativa, la Dirección de Ordenamiento y Desarrollo Físico, la Dirección de Bienestar, la Dirección de Personal y la Dirección Nacional de Estrategia Digital - DNED.
+
+## Problemática
+
+A pesar de sus beneficios, se han encontrado distintas problemáticas en el servicio, específicamente en los tiempos de préstamo, el desconocimiento de la trazabilidad del estado de las bicicletas y el sistema rustico que se utiliza en proceso. Normalmente es necesaria dictar el número de documento del estudiante, hacer fila mientras es anotado, decir el número de bicicleta que se pide prestado y un proceso similar en el préstamo, por lo que el sistema es susceptible a errores humanos, llegando a reportar incluso un daño a un estudiante incorrecto o que no se ha entregado la bicicleta en el caso de que si. 
+
+## Posibles soluciones
+
+Por este motivo, se plantean tres posibles soluciones para afrontar estos errores que se cometen hoy en día en el sistema: 
+
+> Ejecutar campañas de consentimiento a la comunidad con la finalidad de mejorar <br>
+> <br>
+> <br>
+
+
 # Easyrun :bike:
 
 Sistema de automatización de préstamo de bicicletas dentro del campus de la Universidad Nacional de Colombia, incorporando la conexión entre estaciones y facilitando el proceso que a la fecha se implementa. El sistema tiene como objetivo proncipa reducir los tiempos en el uso del servicio, especialmente en los puntos de prestámo y entrega, además de permitir un control sobre la trazabilidad de cada bicileta.
