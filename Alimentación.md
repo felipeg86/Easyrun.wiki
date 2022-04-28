@@ -78,5 +78,15 @@ Para garantizar el funcionamiento del sistema aún cuando se pierda la energía 
 ## Replanteamiento del sistema
 
 Con el fin de reducir la corriente de irrupción generada por el uso de un condensador de valor elevado, así como de disminuir los costos de utilizar enocnómicos, de tamaño y eficiencia propios de usar un transformador, se plantea hacer una rectificación directa de la tensión de la red eléctrica y utilizar un valor de capacitancia mucho menor que permita un rizado de hasta 145 V. Para que en presencia de este gran rizado sea posible proporcionar la tensión de salida deseada para los componentes se hace necesario el diseño de un controlador para los convertidores DC-DC. Dado que se quiere mantener la menor complejidad posible y garantizar una operación adecuada del sistema de alimentación independientemente de los demás sistemas, se decide hacer este controlador de manera analógica siguiendo un esquema como el de la figura siguiente.
+
 ![Esquema de control planteado](https://github.com/felipeg86/Easyrun/blob/main/Images/Controlador.png)
+
+Inicialmente se llevó a cabo el diseño del generador de señal triangular que servirá para generar el PWM de control. Para esto se hizo una comparación entre una ponderación de las señales de la fase y el neutro de la alimentación referidas a la tierra del circuito, de modo que se generara una señal cuadrada simétrica con la misma frecuencia de la red eléctrica. Posteriormente, se utilizó un integrador para transformar esta señal en la triangular deseada. Las resistencias de ponderación se calcularon de modo que el valor absoluto de las señales a comparar no superaran el 50% de la tensión de alimentación del amplificador operacional. Por otra parte, las resistencias y capacitor del integrador se calcularon buscando que la señal triangular de salida tuviera una amplitud de 2 V, como se ve a continuación:
+![Generador de señal triangular para una amplitud de 2 V](https://github.com/felipeg86/Easyrun/blob/main/Images/Triangular.png)
+![Señal de salida del generador de señal triangular] (https://github.com/felipeg86/Easyrun/blob/main/Images/triang_sig.png)
+
+_R3*C1 = V_max/(2*120*V_pk)_
+
+Donde _R3_ es la resistencia de entrada al integrador, y _C1_ es el condensador de realimentación, _V_max_ es la amplitud deseada para la señal triangular, y _V_pk_ es la tensión pico de la señal cuadrada del comparador. _R9_ se dejó lo suficientemente grande para que el slewrate de la señal triangular variara menos del 1%.
+
 
