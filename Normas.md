@@ -48,8 +48,6 @@ Ftalato de dibutilo (DBP) (0,1%)
 
 Ftalato de diisobutilo (DIBP) (0,1%)
 
-En el caso de este proyecto se debe verificar que la soldadura utilizada cumpla con el estándar ROHS en cuando a su contenido de plomo. La pantalla a utilizar se debe ajustar a la norma que limita la utilización de mercurio. La selección de la batería se debe realizar bajo la directiva que permite solo un bajo porcentaje de cadmio en el dispositivo.  
-
 
 ##  Normas de emisión de uso del espacio electomagnético
 
