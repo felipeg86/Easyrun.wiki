@@ -17,4 +17,7 @@ El broker es el responsable de despachar los mensajes entre el que lo envía y e
 
 Este broker puede ser una unidad de procesamiento local o un servidor online y que depende de la capacidad y propósito de los ejecutores del proyecto. En el marco del proyecto, es necesaria la implementación de una conexión entre cada puesto de préstamo modelo (de los dos propuestos) y el sistema de información, por lo que se inclina por una conexión mediante un broker online ya que la capacidad de procesamiento no es alta y no se considera necesaria la adquisición de un dispositivo adicional que cumpla esta tarea, aumentando el costo presupuestal.
 
-De la gran variedad de broker online gratuitos en internet se destaca Mosquito, Eclipse y Hive MQ que prestan el servicio de servidores gratuitos para proyectos de bajas dimensiones. A pesar de esto, cabe aclarar que la adquisición de un broker privado se ve necesaria cuando el número de dispositivos IoT aumenta considerablemente y la seguridad del sistema en conjunto juega un papel de mayor importancia. 
+De la gran variedad de broker online gratuitos en internet se destaca Mosquito, Eclipse y HiveMQ que prestan el servicio de servidores gratuitos para proyectos de bajas dimensiones. A pesar de esto, cabe aclarar que la adquisición de un broker privado se ve necesaria cuando el número de dispositivos IoT aumenta considerablemente y la seguridad del sistema en conjunto juega un papel de mayor importancia. Por el momento se considera más que suficiente para el prototipado el uso de estos servidores, específicamente el de HiveMQ ya que cuenta con una documentación amplia para su implementación.
+
+# Temas/Suscripciones
+
