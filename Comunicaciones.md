@@ -28,3 +28,5 @@ Los temas se crean con la siguiente sintaxis _"Topic/subtopic/subsubtopic/..."_ 
 > _"SI/Easyrun/Prestar"_ <br>
 > _"SI/Easyrun/Devolver"_ <br>
 > _"SI/Easyrun/Distribuir"_ <br>
+
+Resaltamos la diferencia que existe en validar, ya que no se considera una canal propio sino un canal que se utilizará tanto por las bibliotecas, como los comedores. Por otro lado, clasificamos las tareas propias destacando el tema de _Distribuir_ que será utilizado por los encargados de trasladar las bicicletas a los distintos puestos y es necesario un transporte masivo de bicicletas
