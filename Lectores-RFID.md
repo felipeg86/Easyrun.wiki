@@ -11,6 +11,8 @@ Se utilizarán [lectores RC522](https://www.sigmaelectronica.net/producto/rfid-r
 * Alimentación de 3.3 V
 * Corriente máxima de 30 mA
 
+Para llegar a la anterior topología se realizaron diversas pruebas con el código para esta labor, inicialmente se probó multiplexar los dos lectores utilizando para ello los mismos cables y realizando la indicación del lector esclavo al cual se quería comunicar el maestro a partir de la modificación de registros de configuración en los lectores, sin embargo al buscar documentación se logró observar que esta no era la mejor posibilidad.
+
 Durante las semanas de trabajo que se han tenido, se han realizado pruebas diferentes de funcionamiento del bus SPI para dos lectores RFID, obteniendo resultados positivos respecto a su uso; de otro lado, junto con el lector se adquirieron tarjetas plásticas RFID compatibles con el estándar ISO 14443 y [Tags RFID](https://www.sigmaelectronica.net/producto/slb01/) con carácteristicas similares a la tarjeta (SLB01).
 
 Para estos componentes se realizaron pruebas de funcionamiento real, las cuales se describen a continuación.
