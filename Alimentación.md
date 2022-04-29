@@ -93,6 +93,6 @@ Donde _R_inTriang_ es la resistencia de entrada al integrador, y _C_fbTriang_ es
 
 ## Rediseño del Rectificador
 
-Considerando que para la estación piloto con 2 bicicletas se necesitan alimentaciones de _3.3 V_ a máximo _617 mA_, y _5 V_ a máximo _1.4 A_; se plantea un consumo máximo de potencia de _9.037 W_. Considerando un rizado de gran tamaño, se contempla la salida mínima admisible del rectificador como _10 V_, pudiendo resumir la resistencia mínima de carga del circuito en _11.066_. Así, se selecciona un condensador comercial de _68 uF_ para garantizar el rizado permitido. En este caso extremo, la corriente de irrupción no supera los 4 A por lo cual se considera innecesario darle tratamiento alguno.
+Considerando que para la estación piloto con 2 bicicletas se necesitan alimentaciones de _3.3 V_ a máximo _617 mA_, y _5 V_ a máximo _1.4 A_; se plantea un consumo máximo de potencia de _9.037 W_. Considerando un rizado de gran tamaño, se contempla la salida mínima admisible del rectificador como _10 V_, pudiendo resumir la resistencia mínima de carga del circuito en _11.066_. Así, se selecciona un condensador comercial de _68 uF_ para garantizar el rizado permitido. En este caso extremo, la corriente de irrupción no supera los _4 A_ por lo cual se considera innecesario darle tratamiento alguno.
 
 
