@@ -87,7 +87,7 @@ Inicialmente se llevó a cabo el diseño del generador de señal triangular que 
 ![Generador de señal triangular para una amplitud de 2 V](https://github.com/felipeg86/Easyrun/blob/main/Images/Triangular.png)
 ![Señal de salida del generador de señal triangular](https://github.com/felipeg86/Easyrun/blob/main/Images/triang_sig.png)
 
-[f4](http://chart.apis.google.com/chart?cht=tx&chl=R3\cdot C1 = \frac{V_{max}}{2\cdot 120\cdot V_{pk}})
+![f4](http://chart.apis.google.com/chart?cht=tx&chl=R3\cdot C1 = \frac{V_{max}}{2\cdot 120\cdot V_{pk}})
 
 Donde _R3_ es la resistencia de entrada al integrador, y _C1_ es el condensador de realimentación, _V_max_ es la amplitud deseada para la señal triangular, y _V_pk_ es la tensión pico de la señal cuadrada del comparador. _R9_ se dejó lo suficientemente grande para que el slewrate de la señal triangular variara menos del 1%.
 
