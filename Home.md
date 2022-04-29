@@ -59,6 +59,12 @@ También resulta pertinente la construcción de un viaje de usuario para definir
 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Embebidos%20-%20Frame%201.jpg) 
 
+A partir de los anteriores diagramas se comenzó la realización de un diagrama de bloques que expresara toda la funcionalidad del proyecto, las conexiones entre los diversos módulos propuestos anteriormente y las conexiones de este sistema con el sistema de información, para ello inicialmente se tomó la propuesta de tener puestos de préstamo de bicicleta modulares, es decír, que cada estacionamiento de bicicleta tuviera su propio sistema embebido, sin embargo esto se vio ineficiente por los costos que generaría tener para cada bicileta un lector para el carnét propio y la potencia que gastarían todos estos lectores encendidos todo el tiempo.
+
+Así pues se resolvió utilizar sólo un lector para el carnét en cada puesto de 2 a 10 biciletas, sin embargo esta solución creó otro problema, ya que no se podría hacer entrega y préstamo de bicicletas al mismo tiempo, lo cual generaría ineficiencias. La soución a esto vino de parte del software, ya que inicialmente se pensaba en un paradigma de programación secuencial, pero posteriormente se resolvió utilizar programación orentada a objetos, para que de este modo al iniciar un proceso de prestamo se creara un hilo para tal fin y el sistema pudiera esperar nuevos requerimientos de entrega de bicicletas mientras se realizaba el préstamo; del mismo modo también el sistema se creo para generar hilos cuando se tenga una entrega de bicicleta.
+
+A partir de lo anterior no se volvieron a realizar modificaciones a la idea inicial de funcionamiento que se tuvo
+
 ## Diagrama de Bloques ##
 
 El siguiente diagrama de bloques describe el funcionamiento de Easyrun, definiendo las relaciones y organización de todo el proceso interno, sus entradas y sus salidas.
