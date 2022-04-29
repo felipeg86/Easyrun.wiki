@@ -9,10 +9,10 @@ Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla 
 Aclarada estas condiciones se presentan algunos pasos importantes para tener en cuenta a la hora del diseño de la red de alimentación; conversión AC-AC, rectificación y conversión DC-DC, componentes que se diseñaran para cumplir los requerimientos de potencia.
 
 ## Conversión AC-AC
-Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms</sub> ~ 60Hz) es necesaria la implementación de un conversor AC-AC con el fin de reducir el nivel pico de la tensión para el acople con la siguientes etapas propuestas. De esta manera, y buscando referencias comerciales se inclina como conversor AC-AC un transformador de 120 V<sub>rms</sub> a 15 V<sub>rms</sub> 1 A con Tap Central (15-0-15) distribuido por Ferretrónica con las siguientes especificaciones técnicas y físicas: 
+Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms</sub> ~ 60Hz) es necesaria la implementación de un conversor AC-AC con el fin de reducir el nivel pico de la tensión para el acople con la siguientes etapas propuestas. De esta manera, y buscando referencias comerciales se inclina como conversor AC-AC un transformador de 120 V<sub>rms</sub> a 15 V<sub>rms</sub> 1 A con Tap Central (12-0-12) distribuido por Ferretrónica con las siguientes especificaciones técnicas y físicas: 
 > * Entrada de Voltaje: 120 VAC
-> * Salidas con Tap Central: -15 VAC / 15 VAC
-> * Salida de Voltaje sin tomar el Tap central: 30 VAC
+> * Salidas con Tap Central: -12 VAC / 12 VAC
+> * Salida de Voltaje sin tomar el Tap central: 24 VAC
 > * Salida de Corriente: 1A
 > * Material base: Aluminio reforzado
 > * Cuenta con 2 orificios para atornillar a superficie
