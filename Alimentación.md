@@ -100,6 +100,6 @@ Donde _R_inTriang_ es la resistencia de entrada al integrador, y _C_fbTriang_ es
 
 ## Rediseño del Rectificador
 
-A partir del consumo de potencia planteado inicialmente y, considerando un rizado de gran tamaño, se contempla la salida mínima admisible del rectificador como _9 V_, pudiendo resumir la resistencia mínima de carga del circuito en _8.96 Ohm_. Así, se selecciona un condensador comercial de _1000 uF_ para garantizar el rizado permitido. En este caso extremo, la corriente de irrupción no supera _1 A_, por lo cual se considera innecesario darle tratamiento alguno.
+A partir del consumo de potencia planteado inicialmente y, considerando un rizado de gran tamaño, se contempla la salida mínima admisible del rectificador como _9 V_, pudiendo resumir la resistencia mínima de carga del circuito en _8.96 Ohm_. Así, se selecciona un condensador comercial de _1100 uF_ para garantizar el rizado permitido. En este caso extremo, la corriente de irrupción no supera _1 A_, por lo cual se considera innecesario darle tratamiento alguno.
 
 
