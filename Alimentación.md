@@ -102,4 +102,6 @@ Donde _R_inTriang_ es la resistencia de entrada al integrador, y _C_fbTriang_ es
 
 A partir del consumo de potencia planteado inicialmente y, considerando un rizado de gran tamaño, se contempla la salida mínima admisible del rectificador como _5 V_. Adicionalmente, quiere resumirse la resistencia de carga del circuito como _(Vodc_rms^2)/P_ para que represente adecuadamente el consumo de potencia en un ciclo y permita simplificar las simulaciones y diseños. Con esto en consideración, con un _Vodc_rms_ mínimo de _10 V_ puede modelarse el rectificador con una resistencia de carga de _11.066 Ohm_, pudiendo conseguir el rizado deseado con un condensador comercial de _330 uF_. Con este diseño, la corriente de irrupción en el secundario no supera los _4 A_ y en el primario no alcanza los _500 mA_, por lo cual se considera innecesario darle tratamiento alguno.
 
+Por otra parte, se opta por utilizar diodos schottky 1N5822, ya que tienen una menor caída de tensión de encendido y soporta hasta _3 A_ en dc.
+
 
