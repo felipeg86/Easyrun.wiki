@@ -91,4 +91,8 @@ Inicialmente se llevó a cabo el diseño del generador de señal triangular que 
 
 Donde _R_inTriang_ es la resistencia de entrada al integrador, y _C_fbTriang_ es el condensador de realimentación, _V_max_ es la amplitud deseada para la señal triangular, y _V_sat_ es la tensión máxima de la señal cuadrada del comparador. _R_fbTriang_ se dejó lo suficientemente grande para que el tiempo de asentamiento resulte 10 veces mayor que medio periodo de la señal cuadrada de modo que el slewrate sea aproximadamente constante.
 
+## Rediseño del Rectificador
+
+Considerando que para la estación piloto con 2 bicicletas se necesitan alimentaciones de _3.3 V_ a máximo _617 mA_, y _5 V_ a máximo _1.4 A_; se plantea un consumo máximo de potencia de _9.037 W_. Considerando un rizado de gran tamaño, se contempla la salida mínima admisible del rectificador como _10 V_, pudiendo resumir la resistencia mínima de carga del circuito en _11.066_. Así, se selecciona un condensador comercial de _68 uF_ para garantizar el rizado permitido. En este caso extremo, la corriente de irrupción no supera los 4 A por lo cual se considera innecesario darle tratamiento alguno.
+
 
