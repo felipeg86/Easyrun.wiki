@@ -4,9 +4,11 @@ La Universidad Nacional de Colombia sede Bogotá cuenta con  una superficie de 1
 
 ## Problemática
 
-A pesar de sus beneficios, se han encontrado distintas problemáticas en el servicio, específicamente en los tiempos de préstamo, el desconocimiento de la trazabilidad del estado de las bicicletas y el sistema rustico que se utiliza en proceso. Normalmente es necesario dictar el número de documento del estudiante, hacer fila mientras es anotado, decir el número de bicicleta que se pide prestado y un proceso similar en la entrega, por lo que el sistema es susceptible a errores humanos, llegando a reportar incluso un daño a un estudiante incorrecto o que no se ha entregado la bicicleta en el caso de que si. 
+A pesar de sus beneficios, se han encontrado distintas problemáticas en el servicio: tiempos largos de préstamo y entrega; falta de conocimiento acerca del estado de funcionamiento de las bicicletas del sistema; baja cobertura espacial y temporal del sistema; e información insuficiente acerca de la disponibilidad en las estaciones de préstamo.
 
-Adicionalmente, por necesitar personal en cada estación para el préstamo, existen limitados puntos alrededor del campus y no tienen operación continua a lo largo del día, lo cual impide que se satisfagan las necesidades de transporte de los miembros de la institución.
+Dado que para realizar un viaje en el sistema es necesario dictar el número de documento del estudiante, hacer fila mientras es anotado, decir el número de bicicleta que se pide prestada, y repetir este proceso en la entrega; el sistema es susceptible a errores humanos que generan demoras y reportes equivocados acerca del estado de las bicicletas. Adicionalmente, por necesitar personal en cada estación para el préstamo, existen limitados puntos alrededor del campus y no tienen operación continua a lo largo del día, lo cual impide que se satisfagan las necesidades de transporte de los miembros de la institución.
+
+Las fallas en información se dan debido a que los datos recolectados en cada estación no son procesados y analizados para mejorar el servicio del sistema y prepararse para los horarios de mayor demanda.
 
 ## Posibles soluciones
 
