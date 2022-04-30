@@ -13,8 +13,9 @@ Adicionalmente, por necesitar personal en cada estación para el préstamo, exis
 Por este motivo, se plantean tres posibles soluciones para afrontar estos errores que se cometen hoy en día en el sistema: 
 
 > * Ejecutar campañas con la comunidad universitaria con la finalidad de disminuir el número de bicicletas averiadas, optimizar el servicio de préstamo y entrega, incluso en el proceso de distribución para disminuir los daños en el transporte. <br>
-> * Integrar lectores de RFID para la identificación del estudiante. <br>
-> * Automatizar el servicio, en donde se hace lectura del carnet para la identificación, bloqueo y desbloqueo automático de las bicicletas e identificación de estas para garantizar la trazabilidad. <br>
+> * Integrar otros mecanismos para la identificación de estudiantes en un menor tiempo. <br>
+> * Mejorar la comunicación entre estaciones, así como recopilar datos para analizar los servicios solicitados de préstamo con el fin de definir ubicaciones y horarios más convenientes para los beneficiarios. <br>
+> * Automatizar el servicio de préstamo y entrega, desde la identificación hasta el bloqueo y la trazabilidad. <br>
 
 # Easyrun :bike:
 
