@@ -117,7 +117,7 @@ Considerando que la tensión promedio del rectificador es de _10.94 V_ y se quie
 donde _R_L5_ es la resistencia equivalente de carga del convertidor de _5 V_ y _R_s_ es la resistencia equivalente en serie del inductor utilizado, la cual se asume como _400 mOhm_. Así, _D_5v = 0.508227_.
 
 Por otra parte, se utiliza la ecuación para la inductancia mínima para corriente de modo continua descrita por _Hart_.
-![f4](http://chart.apis.google.com/chart?cht=tx&chl=L_{min5v}=\frac{R_{L5}(1-D_{5v})}{2\cdot{90000}}
+![f4](http://chart.apis.google.com/chart?cht=tx&chl=L_{min5v}=\frac{R_{L5}(1-D_{5v})}{2\cdot{90000}})
 
 Encontrando que _L_min = 9.7573 uH_ para conseguir una corriente en modo continuo. Sin embargo, dado que el ciclo útil es susceptible a variar debido a la ley de control que se implemente, se toma como inductancia mínima el valor necesario para tener corriente continua con un ciclo útil que tiende a 0, la cual resulta ser de _19.84 uH_
 
