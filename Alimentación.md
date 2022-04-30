@@ -112,7 +112,7 @@ Siguiendo la misma topología descrita previamente, se vuelven a calcular los pa
 
 Considerando que la tensión promedio del rectificador es de _10.94 V_ y se quiere una tensión DC de _5 V_ puede calcularse el ciclo útil para la linealización como:
 
-![f4](http://chart.apis.google.com/chart?cht=tx&chl=D_{5v}=\frac{5}{10.94}\cdot\frac{R_{L5}hspace{6pt}R_{s}}{R_{L5}})
+![f4](http://chart.apis.google.com/chart?cht=tx&chl=D_{5v}=\frac{5}{10.94}\cdot\frac{R_{L5}\hspace{6pt}R_{s}}{R_{L5}})
 
 donde _R_L5_ es la resistencia equivalente de carga del convertidor de _5 V_ y _R_s_ es la resistencia equivalente en serie del inductor utilizado, la cual se asume como _400 mOhm_. Así, _D_5v = 0.508227_.
 
