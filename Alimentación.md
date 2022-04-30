@@ -104,4 +104,15 @@ A partir del consumo de potencia planteado inicialmente y, considerando un rizad
 
 Por otra parte, se opta por utilizar diodos schottky 1N5822, ya que tienen una menor caída de tensión de encendido y soporta hasta _3 A_ en dc.
 
+## Rediseño de convertidores DC-DC
+
+Siguiendo la misma topología descrita previamente, se vuelven a calcular los parámetros de diseño de los convertidores DC-DC teniendo en cuenta el control que se hará y la carga equivalente para cada uno.
+
+### Buck 5V ~1.4 A
+
+Considerando que la tensión promedio del rectificador es de _10.94 V_ y se quiere una tensión DC de _5 V_ puede calcularse el ciclo útil para la linealización como:
+
+![f4](http://chart.apis.google.com/chart?cht=tx&chl=D_5=\frac{5}{10.94}\cdot\frac{R_{L5}+R_s}{R_{L5}})
+
+donde _R_L5_ es la resistencia equivalente de carga del convertidor de _5 V_ y _R_s_ es la resistencia equivalente en serie del inductor utilizado, la cual se asume como _400 mOhm_
 
