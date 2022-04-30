@@ -14,7 +14,7 @@ Las fallas en información se dan debido a que los datos recolectados en cada es
 
 Por este motivo, se plantean tres posibles soluciones para afrontar estos errores que se cometen hoy en día en el sistema: 
 
-> * Ejecutar campañas con la comunidad universitaria con la finalidad de disminuir el número de bicicletas averiadas, optimizar el servicio de préstamo y entrega, incluso en el proceso de distribución para disminuir los daños en el transporte. <br>
+> * Ejecutar campañas con la comunidad universitaria con la finalidad de disminuir el número de bicicletas averiadas, optimizar el servicio de préstamo y entrega, incluso en el proceso de redistribución de las bicicletas en las estaciones para disminuir los daños en el transporte. <br>
 > * Integrar otros mecanismos para la identificación de estudiantes en un menor tiempo. <br>
 > * Mejorar la comunicación entre estaciones, así como recopilar datos para analizar los servicios solicitados de préstamo con el fin de definir ubicaciones y horarios más convenientes para los beneficiarios. <br>
 > * Automatizar el servicio de préstamo y entrega, desde la identificación hasta el bloqueo y la trazabilidad, permitiendo ampliar la cobertura del sistema sin requerir personal adicional. <br>
