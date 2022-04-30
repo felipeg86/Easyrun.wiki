@@ -6,6 +6,8 @@ La Universidad Nacional de Colombia sede Bogotá cuenta con  una superficie de 1
 
 A pesar de sus beneficios, se han encontrado distintas problemáticas en el servicio, específicamente en los tiempos de préstamo, el desconocimiento de la trazabilidad del estado de las bicicletas y el sistema rustico que se utiliza en proceso. Normalmente es necesario dictar el número de documento del estudiante, hacer fila mientras es anotado, decir el número de bicicleta que se pide prestado y un proceso similar en la entrega, por lo que el sistema es susceptible a errores humanos, llegando a reportar incluso un daño a un estudiante incorrecto o que no se ha entregado la bicicleta en el caso de que si. 
 
+Adicionalmente, por necesitar personal en cada estación para el préstamo, existen limitados puntos alrededor del campus y no tienen operación continua a lo largo del día, lo cual impide que se satisfagan las necesidades de transporte de los miembros de la institución.
+
 ## Posibles soluciones
 
 Por este motivo, se plantean tres posibles soluciones para afrontar estos errores que se cometen hoy en día en el sistema: 
