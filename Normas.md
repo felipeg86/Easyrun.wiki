@@ -105,4 +105,12 @@ La conexión entre los niveles se hace con hollos metalizados (ver figura siguie
 
 <img src="https://user-images.githubusercontent.com/42346349/165227331-5830e50d-1b95-41c2-b81b-fd0b2e4feb0c.png" width="400">
 
-El espesor de cada una de las capas es de vital importancia, en especial para circuitos de alta frecuencia. La norma IPC-2222A tiene las relaciones a seguir.
+El espesor de cada una de las capas es de vital importancia, en especial para circuitos de alta frecuencia. La norma IPC-2222A tiene las relaciones a seguir. 
+
+### **Espesor estándar de PCB’s de 2 capas**
+
+La siguiente tabla muestra el espesor estándar de PCB’s de dos capas, que será usada para este proyecto.
+
+<img src="https://user-images.githubusercontent.com/42346349/166400988-364b0025-5041-41f0-b135-352156fbb903.png" width="600">
+
+Como referencia, para una capa de cobre de 0.035 mm de espesor, una pista que conduzca 500 mA debe tener un ancho de 4.55 mm, según la norma [IPC-2221](https://www.4pcb.com/trace-width-calculator.html) (antes IPC-D-275), considerando una variación de temperatura de 10° al rededor de la temperatura ambiente. Esto no varía con la longitud de la pista, pero sí con la variación de temperatura.
