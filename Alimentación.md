@@ -114,12 +114,23 @@ Considerando que la tensión promedio del rectificador es de _10.94 V_ y se quie
 
 ![f4](http://chart.apis.google.com/chart?cht=tx&chl=D_{5v}=\frac{5}{10.94}\cdot\frac{R_{L5}-(-R_{s})}{R_{L5}})
 
-donde _R_L5_ es la resistencia equivalente de carga del convertidor de _5 V_ y _R_s_ es la resistencia equivalente en serie del inductor utilizado, la cual se asume como _400 mOhm_. Así, _D_5v = 0.508227_.
+donde _R_L5_ es la resistencia equivalente de carga del convertidor de _5 V_ y _R_s_ es la resistencia equivalente en serie del inductor utilizado, la cual se asume como _56 mOhm_. Así, _D_5v = 0.464205_.
 
 Por otra parte, se utiliza la ecuación para la inductancia mínima para corriente de modo continua descrita por _Hart_ considerando una frecuencia de PWM de _90 kHz_.
 
 ![f4](http://chart.apis.google.com/chart?cht=tx&chl=L_{min5v}=\frac{R_{L5}(1-D_{5v})}{2\cdot{90000}})
 
-Encontrando que _L_min = 9.7573 uH_ para conseguir una corriente en modo continuo. Sin embargo, dado que el ciclo útil es susceptible a variar debido a la ley de control que se implemente, se toma como inductancia mínima el valor necesario para tener corriente continua con un ciclo útil que tiende a 0, la cual resulta ser de _19.84 uH_
+Encontrando que _L_min = 10.6308 uH_ para conseguir una corriente en modo continuo. Sin embargo, dado que el ciclo útil es susceptible a variar debido a la ley de control que se implemente, se toma como inductancia mínima el valor necesario para tener corriente continua con un ciclo útil que tiende a 0, la cual resulta ser de _19.84 uH_. De manera preliminar se adopta el valor comercial de _100 uH_ debido a que puede conseguirse en el mercado local a la frecuencia y resistencia en serie deseadas.
+
+Finalmente, se utiliza la ecuación para el rizado máximo de tensión de salida permitido para hallar el valor de capacitancia mínimo. Considerando que la incertidumbre de la tensión de referencia suele ser de alrededor del _5%_ y la variación máxima que puede permitirse es del _9%_, se fija el rizado de tensión como el _4%_ del valor de tensión nominal de salida. De esta manera:
+
+![f4](http://chart.apis.google.com/chart?cht=tx&chl=C_{min}=\frac{V_o(1-D)}{8\cdot{}f_{PWM}^2\cdot{}L\cdot{}\Delta\cdot{}v_{C}}
+
+Así, _C_min = 2.067 uF_. Sin embargo, considerando las variaciones en el ciclo útil se necesitaría que C fuera mayor o igual que _3.8580 uF_. Por lo tanto, se selecciona el valor comercial más cercano de _4.7 uF_.
+
+## Buck 3.3V ~561 mA
+
+Se encontró el ciclo útil para el convertidor de _3.3V_ de manera similar a la del convertidor anterior, considerando igualmente una resistencia en serie del inductor de _56 mOhm_, resultando de _0.304804_. Se calculó también el valor de inductancia mínima como _29.7084 uH_ y de nuevo se redondea al valor comercial de _100 uH_. De manera similar, el rizado máximo permitido se estima igualmente como _3.8580 uF_, aproximándose al valor comercial de _4.7 uF_.
+
 
 
