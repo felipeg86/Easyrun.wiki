@@ -124,7 +124,7 @@ Encontrando que _L_min = 10.6308 uH_ para conseguir una corriente en modo contin
 
 Finalmente, se utiliza la ecuación para el rizado máximo de tensión de salida permitido para hallar el valor de capacitancia mínimo. Considerando que la incertidumbre de la tensión de referencia suele ser de alrededor del _5%_ y la variación máxima que puede permitirse es del _9%_, se fija el rizado de tensión como el _4%_ del valor de tensión nominal de salida. De esta manera:
 
-![f4](http://chart.apis.google.com/chart?cht=tx&chl=C_{min}=\frac{V_o(1-D)}{8\cdot{}f_{PWM}^2\cdot{}L\cdot{}\Delta\cdot{}v_{C}}
+![f4](http://chart.apis.google.com/chart?cht=tx&chl=C_{min}=\frac{V_o(1-D)}{8\cdot{}f_{PWM}^2\cdot{}L\cdot{}\Delta\cdot{}v_{C}})
 
 Así, _C_min = 2.067 uF_. Sin embargo, considerando las variaciones en el ciclo útil se necesitaría que C fuera mayor o igual que _3.8580 uF_. Por lo tanto, se selecciona el valor comercial más cercano de _4.7 uF_.
 
