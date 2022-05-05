@@ -96,7 +96,7 @@ Inicialmente se llevó a cabo el diseño del generador de señal triangular que 
 
 ![f4](http://chart.apis.google.com/chart?cht=tx&chl=R_{inTriang}\cdot{}C_{fbTriang}=\frac{V_{max}}{2\cdot120\cdot{}V_{sat}})
 
-Donde _R_inTriang_ es la resistencia de entrada al integrador, y _C_fbTriang_ es el condensador de realimentación, _V_max_ es la amplitud deseada para la señal triangular, y _V_sat_ es la tensión máxima de la señal cuadrada del comparador. _R_fbTriang_ se dejó lo suficientemente grande para que el tiempo de asentamiento resulte 10 veces mayor que medio periodo de la señal cuadrada de modo que el slewrate sea aproximadamente constante.
+Donde _R_inTriang_ es la resistencia de entrada al integrador, y _C_fbTriang_ es el condensador de realimentación, _V_max_ es la amplitud deseada para la señal triangular, y _V_sat_ es la tensión máxima de la señal cuadrada del comparador. _R_fbTriang_ se dejó lo suficientemente grande para que el tiempo de asentamiento resulte 5 veces mayor que medio periodo de la señal cuadrada de modo que el slewrate sea aproximadamente constante.
 
 ## Rediseño del Rectificador
 
