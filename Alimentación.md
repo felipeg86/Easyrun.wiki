@@ -92,7 +92,7 @@ Con el fin de eliminar la necesidad de un circuito de protección contra corrien
 Inicialmente se llevó a cabo el diseño del generador de señal triangular que servirá para generar el PWM de control. Para esto se hizo una comparación entre una ponderación de las señales de los dos extremos del transformador referidas a la tierra del circuito, de modo que se generara una señal cuadrada simétrica con la misma frecuencia de la red eléctrica. Posteriormente, se utilizó un integrador para transformar esta señal en la triangular deseada. Las resistencias de ponderación se calcularon de modo que el valor absoluto de las señales a comparar no superaran el 50% de la tensión de alimentación del amplificador operacional. Por otra parte, las resistencias y capacitor del integrador se calcularon buscando que la señal triangular de salida tuviera una amplitud de igual al máximo de la señal cuadrada, de modo que no se saturara el amplificador. Con el circuito planteado, esta amplitud máxima resultó de aproximadamente _7.5 V_, aunque es susceptible a cambiar según la tensión de dropout del amplificador operacional que se utilice:
 
 ![Generador de señal triangular para una amplitud de 7.5 V](https://github.com/felipeg86/Easyrun/blob/main/Images/Triang__.png)
-![Señal de salida del generador de señal triangular](https://github.com/felipeg86/Easyrun/blob/main/Images/triang_sig.png)
+![Señal de salida del generador de señal triangular](https://github.com/felipeg86/Easyrun/blob/main/Images/senialTriang.png)
 
 ![f4](http://chart.apis.google.com/chart?cht=tx&chl=R_{inTriang}\cdot{}C_{fbTriang}=\frac{V_{max}}{2\cdot120\cdot{}V_{sat}})
 
