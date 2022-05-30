@@ -1,3 +1,4 @@
+#Requerimientos
 Aclaradas las descripciones funcionales del proyecto, es necesario construir una etapa de potencia para la alimentación de los subsistemas del mismo, ya que se cuenta con servomotores para el aseguramiento de las bicicletas, lectores RFID y la pantalla como componentes indispensables en los requerimientos funcionales planteados y no son capaces de operar con la salida de alimentación del microcontrolador. 
 
 Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla el proyecto, que el sistema sea capaz de conectarse a la red eléctrica monofásica de la universidad y proveer tensiones de _3.3 V_ y _5 V_ con las siguientes características:
@@ -8,6 +9,7 @@ Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla 
 
 Aclarada estas condiciones se presentan algunos pasos importantes para tener en cuenta a la hora del diseño de la red de alimentación; conversión AC-AC, rectificación y conversión DC-DC, componentes que se diseñaran para cumplir los requerimientos de potencia.
 
+#Diseño Inicial
 ## Conversión AC-AC
 Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms</sub> ~ 60Hz) es necesaria la implementación de un conversor AC-AC con el fin de reducir el nivel pico de la tensión para el acople con la siguientes etapas propuestas. De esta manera, y buscando referencias comerciales se inclina como conversor AC-AC un transformador de 120 V<sub>rms</sub> a 15 V<sub>rms</sub> 1 A con Tap Central (12-0-12) distribuido por Ferretrónica con las siguientes especificaciones técnicas y físicas: 
 > * Entrada de Voltaje: 120 VAC
@@ -56,12 +58,6 @@ Cuyos valores representativos se describen como:
 
 D = Vo/Vs
 
-### Buck 1 (5 V - 700 mA)
-
- 
-### Buck 2 (3.3 V ~ 600 mA)
-
-
 ## Simulación 
 
 ![Figura Simulación](https://github.com/felipeg86/Easyrun/blob/main/Images/Simulation%20Power%20Suply.png)
@@ -81,13 +77,13 @@ D = Vo/Vs
 
 Para garantizar el funcionamiento del sistema aún cuando se pierda la energía de la red eléctrica se contempla la inclusión de dos baterías de litio de 8800mAh a 3.7 V, las cuales al estar completamente cargadas almacenan energía suficiente para mantener en funcionamiento una estación con dos espacios de parqueo por alrededor de 4,6 horas (Asumiendo una eficiencia de potencia del 80% y una operación ininterrumpida de todos los periféricos). Si la falla eléctrica llegase a generar pérdida de conectividad con el sistema de información, la estación aceptará únicamente entregas de bicicletas y almacenará localmente la información de estas transacciones para enviarlas enviarlas una vez se recupere la conexión.
 
-## Replanteamiento del sistema
+# Primer rediseño del sistema
 
 Con el fin de eliminar la necesidad de un circuito de protección contra corriente de irrupción generada por el uso de un condensador de valor elevado, así como mejorar el factor de potencia, se plantea la admisión de un rizado mucho mayor con una capacitancia menor a la salida del rectificador. Para que en presencia de este gran rizado sea posible proporcionar la tensión de salida deseada para los componentes, se hace necesario el diseño de un controlador para los convertidores DC-DC. Dado que se quiere mantener la menor complejidad posible y garantizar una operación adecuada del sistema de alimentación independientemente de los demás sistemas, se decide hacer este controlador de manera analógica siguiendo un esquema como el de la figura siguiente.
 
 ![Esquema de control planteado](https://github.com/felipeg86/Easyrun/blob/main/Images/Controlador.png)
 
-### Generador de señal triangular
+## Generador de señal triangular
  
 Inicialmente se llevó a cabo el diseño del generador de señal triangular que servirá para generar el PWM de control. Para esto se hizo una comparación entre una ponderación de las señales de los dos extremos del transformador referidas a la tierra del circuito, de modo que se generara una señal cuadrada simétrica con la misma frecuencia de la red eléctrica. Posteriormente, se utilizó un integrador para transformar esta señal en la triangular deseada. Las resistencias de ponderación se calcularon de modo que el valor absoluto de las señales a comparar no superaran el 50% de la tensión de alimentación del amplificador operacional. Por otra parte, las resistencias y capacitor del integrador se calcularon buscando que la señal triangular de salida tuviera una amplitud de igual al máximo de la señal cuadrada, de modo que no se saturara el amplificador. Con el circuito planteado, esta amplitud máxima resultó de aproximadamente _7.5 V_, aunque es susceptible a cambiar según la tensión de dropout del amplificador operacional que se utilice:
 
@@ -104,7 +100,7 @@ A partir del consumo de potencia planteado inicialmente y, considerando un rizad
 
 Por otra parte, se opta por utilizar diodos schottky 1N5822, ya que tienen una menor caída de tensión de encendido y soporta hasta _3 A_ en dc.
 
-## Rediseño de convertidores DC-DC
+## Convertidores DC-DC
 
 Siguiendo la misma topología descrita previamente, se vuelven a calcular los parámetros de diseño de los convertidores DC-DC teniendo en cuenta el control que se hará y la carga equivalente para cada uno.
 
@@ -131,6 +127,8 @@ Así, _C_min = 2.067 uF_. Sin embargo, considerando las variaciones en el ciclo 
 ## Buck 3.3V ~561 mA
 
 Se encontró el ciclo útil para el convertidor de _3.3V_ de manera similar a la del convertidor anterior, considerando igualmente una resistencia en serie del inductor de _56 mOhm_, resultando de _0.304804_. Se calculó también el valor de inductancia mínima como _29.7084 uH_ y de nuevo se redondea al valor comercial de _100 uH_. De manera similar, el rizado máximo permitido se estima igualmente como _3.8580 uF_, aproximándose al valor comercial de _4.7 uF_.
+
+# Diseño Final
 
 
 
