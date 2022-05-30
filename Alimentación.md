@@ -134,5 +134,7 @@ Partiendo de varias ideas de diseño enunciadas previamente, se plantea el siste
 
 ![Diagrama general del sistema de alimentación](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20Alimentacion.png)
  
+A continuación se detalla cada uno de los subsistemas del diagrama, su topología, diseño, elementos y consideraciones.
 
+## Rectificadors
 
