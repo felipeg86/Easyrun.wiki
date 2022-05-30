@@ -1,4 +1,4 @@
-#Requerimientos
+# Requerimientos
 Aclaradas las descripciones funcionales del proyecto, es necesario construir una etapa de potencia para la alimentación de los subsistemas del mismo, ya que se cuenta con servomotores para el aseguramiento de las bicicletas, lectores RFID y la pantalla como componentes indispensables en los requerimientos funcionales planteados y no son capaces de operar con la salida de alimentación del microcontrolador. 
 
 Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla el proyecto, que el sistema sea capaz de conectarse a la red eléctrica monofásica de la universidad y proveer tensiones de _3.3 V_ y _5 V_ con las siguientes características:
