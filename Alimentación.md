@@ -124,7 +124,7 @@ Finalmente, se utiliza la ecuación para el rizado máximo de tensión de salida
 
 Así, _C_min = 2.067 uF_. Sin embargo, considerando las variaciones en el ciclo útil se necesitaría que C fuera mayor o igual que _3.8580 uF_. Por lo tanto, se selecciona el valor comercial más cercano de _4.7 uF_.
 
-## Buck 3.3V ~561 mA
+### Buck 3.3V ~561 mA
 
 Se encontró el ciclo útil para el convertidor de _3.3V_ de manera similar a la del convertidor anterior, considerando igualmente una resistencia en serie del inductor de _56 mOhm_, resultando de _0.304804_. Se calculó también el valor de inductancia mínima como _29.7084 uH_ y de nuevo se redondea al valor comercial de _100 uH_. De manera similar, el rizado máximo permitido se estima igualmente como _3.8580 uF_, aproximándose al valor comercial de _4.7 uF_.
 
