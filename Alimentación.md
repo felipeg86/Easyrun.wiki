@@ -132,6 +132,7 @@ Se encontró el ciclo útil para el convertidor de _3.3V_ de manera similar a la
 
 Partiendo de varias ideas de diseño enunciadas previamente, se plantea el sistema de alimentación de la figura siguiente. Como puede apreciarse allí, no sólo se contempla la alimentación permanente a partir de la red eléctrica, sino que se incluye una batería capaz de mantener en operación al sistema durante varios minutos en caso de cortes.
 
+![Diagrama general del sistema de alimentación](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20Alimentacion.png)
  
 
 
