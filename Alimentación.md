@@ -142,4 +142,10 @@ A continuación se detalla cada uno de los subsistemas del diagrama, su topolog�
 
 ## Transformador
 
-Considerando que el consumo máximo de potencia en la carga es de _9 W_ y la eficiencia mínima admisible es de _0.7_, el factor de sobredimensionamiento del transformador es de _1.429_ y su potencia máxima de _12.9 W_. A partir de los transformadores comerciales disponibles se concluye que 
+Considerando que el consumo máximo de potencia en la carga es de _9 W_ y la eficiencia mínima admisible es de _0.7_, el factor de sobredimensionamiento del transformador es de _1.429_ y su potencia máxima de _12.9 W_. A partir de los transformadores comerciales disponibles y sus precios se concluye que un transformador de _12 V_ con tap central con límite de un amperio en la corriente del secundario es suficiente para la aplicación, pues soporta una potencia aparente de hasta _24 W_. Si bien es necesario sobredimensionar en tal medida el transformador, se encontró que no hace diferencia en el precio y resulta más fácil de conseguir comercialmente por lo cual se conserva.
+
+## Rectificador
+
+Para el diseño del rectificador se parte de las salidas del transformador mencionado previamente, considerando que la tensión de la red fluctúa bajando hasta _110 Vrms_ ya que este sería el peor de los casos para el diseño del rectificador y se encuentra más allá de la variación del 5% permitida. Con el fin de conseguir un buen factor de potencia, bajo rizado y evitar la aparición de corrientes de irrupción, se opta por una topología de rectificador RLC con tap central y diodo volante como la que puede verse en la figura siguiente.
+
+ 
