@@ -136,5 +136,5 @@ Partiendo de varias ideas de diseño enunciadas previamente, se plantea el siste
  
 A continuación se detalla cada uno de los subsistemas del diagrama, su topología, diseño, elementos y consideraciones.
 
-## Rectificadors
+## Rectificador
 
