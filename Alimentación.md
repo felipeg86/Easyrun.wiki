@@ -6,6 +6,8 @@ Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla 
 * _5 V_ con capacidad hasta _1.4 A_
 * _3.3 V_ con capacidad hasta _617 mA_
 * Potencia total de hasta _9 W_
+* Factor de potencia mínimo de _0.8_
+* Eficiencia entrada salida mínima de _0.7_
 
 Aclarada estas condiciones se presentan algunos pasos importantes para tener en cuenta a la hora del diseño de la red de alimentación; conversión AC-AC, rectificación y conversión DC-DC, componentes que se diseñaran para cumplir los requerimientos de potencia.
 
@@ -138,6 +140,6 @@ Partiendo de varias ideas de diseño enunciadas previamente, se plantea el siste
  
 A continuación se detalla cada uno de los subsistemas del diagrama, su topología, diseño, elementos y consideraciones.
 
-## Rectificador
+## Transformador
 
-Consideran
+Considerando que el consumo máximo de potencia en la carga es de _9 W_ y la eficiencia mínima admisible es de _0.7_, el factor de sobredimensionamiento del transformador es de _1.429_ y su potencia máxima de _12.9 W_. A partir de los transformadores comerciales disponibles se concluye que 
