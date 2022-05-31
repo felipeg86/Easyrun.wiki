@@ -4,7 +4,7 @@ Aclaradas las descripciones funcionales del proyecto, es necesario construir una
 Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla el proyecto, que el sistema sea capaz de conectarse a la red eléctrica monofásica de la universidad y proveer tensiones de _3.3 V_ y _5 V_ con las siguientes características:
 
 * _5 V_ con capacidad hasta _1.4 A_
-* _3.3 V_ con capacidad hasta _561 mA_
+* _3.3 V_ con capacidad hasta _617 mA_
 * Potencia total de hasta _9 W_
 
 Aclarada estas condiciones se presentan algunos pasos importantes para tener en cuenta a la hora del diseño de la red de alimentación; conversión AC-AC, rectificación y conversión DC-DC, componentes que se diseñaran para cumplir los requerimientos de potencia.
@@ -140,3 +140,4 @@ A continuación se detalla cada uno de los subsistemas del diagrama, su topolog�
 
 ## Rectificador
 
+Consideran
