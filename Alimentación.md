@@ -9,6 +9,8 @@ Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla 
 
 Aclarada estas condiciones se presentan algunos pasos importantes para tener en cuenta a la hora del diseño de la red de alimentación; conversión AC-AC, rectificación y conversión DC-DC, componentes que se diseñaran para cumplir los requerimientos de potencia.
 
+**![Ir al diseño final](https://github.com/felipeg86/Easyrun/wiki/Alimentaci%C3%B3n#dise%C3%B1o-final)**
+
 # Diseño Inicial
 ## Conversión AC-AC
 Partiendo de la alimentación de la red eléctrica Colombiana (120/110 V<sub>rms</sub> ~ 60Hz) es necesaria la implementación de un conversor AC-AC con el fin de reducir el nivel pico de la tensión para el acople con la siguientes etapas propuestas. De esta manera, y buscando referencias comerciales se inclina como conversor AC-AC un transformador de 120 V<sub>rms</sub> a 15 V<sub>rms</sub> 1 A con Tap Central (12-0-12) distribuido por Ferretrónica con las siguientes especificaciones técnicas y físicas: 
