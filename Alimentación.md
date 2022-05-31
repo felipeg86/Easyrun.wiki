@@ -9,7 +9,7 @@ Consideramos pertinente, por las condiciones dentro de las cuales se desarrolla 
 
 Aclarada estas condiciones se presentan algunos pasos importantes para tener en cuenta a la hora del diseño de la red de alimentación; conversión AC-AC, rectificación y conversión DC-DC, componentes que se diseñaran para cumplir los requerimientos de potencia.
 
-**![Ir al diseño final](https://github.com/felipeg86/Easyrun/wiki/Alimentaci%C3%B3n#dise%C3%B1o-final)**
+[Ir al diseño final](https://github.com/felipeg86/Easyrun/wiki/Alimentaci%C3%B3n#dise%C3%B1o-final)
 
 # Diseño Inicial
 ## Conversión AC-AC
