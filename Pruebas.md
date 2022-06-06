@@ -1,4 +1,1 @@
 ¿Qué pruebas se realizarán al software y a los lectores?
-Para la creación de la PCB se comenzó por el esquemático que reune las carácterísticas del sistema en términos de hardware, dicho esquemático se basó en el uso de una tarjeta ESP32 a partir de las cuales se realizarán todas las operaciones del sistema. La tarjeta fué escogida debido a la cantidad de pines con los que cuenta, que fueron utilizados casi en su totalidad (se contemplo el uso de una ESP8266, pero se descartó por que se necesitaron más pines GPIO de los que esta tiene), además de sus puertos GPIO adaptados a SPI, protocolo con el cual funcionan la mayoría de periféricos del sistema, de igual modo es una tarjeta de bajo costo, con interfaz de comunicación WiFi que será utilizada para la interacción con el sistema de información. 
-
-El esquemático se dividió en los siguientes items, que se mstrarán a continuación:
