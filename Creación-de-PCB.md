@@ -7,3 +7,7 @@ El esquemático se dividió en los siguientes items, que se mostrarán a continu
 Para el uso de la ESP32, se tuvo que incluir una interfaz de programación, está convierte y permite programar la ESP32 por puerto serial, teniendo en cuenta que los datos de programación vienen del computador por puerto USB, para tal fin se utiliza una regleta de 6 pines que irá conectada a esta interfaz de programación. Por otro lado, para saber que la programación se hace de manera correcta y verificar la funcionalidad de la misma se incluye un LED, que servirá como indicador. Finalmente, como una solución ante posibles problemas futuros se incluyó una interfaz I2c, en la cual se pueden colocar posibles periféricos que no hayan sido tenidos en cuenta en la placa generada.
 
 ![Programacion y otros periféricos](https://github.com/felipeg86/Easyrun/blob/main/Images/Programacion_interf_aux.JPG)
+
+* Botones integrados en la PCB
+
+De otro lado, para habilitar el modo programación se colocó un botón que al
