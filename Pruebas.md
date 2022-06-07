@@ -4,6 +4,16 @@ En esta sección se explica detallada las pruebas que se ejecutaran para medir e
 
 # Comunicación 
 
+Como se ha descrito en la funcionalidades y requerimientos del dispositivo, es necesaria la integración de un sistema de comunicación con el Sistema de Información para la gestión de los datos. Una vez fue aclarado, se inclinó por comunicación Wifi por medio del módulo del microcontrolador escogido (ESP32), además de uso de protocolo MQTT (ideal para aplicaciones de IoT). De está manera se divide las pruebas que se consideran necesarias para la aplicación; por un lado, la aplicadas al protocolo y por otro al módulo Wifi utilizado. 
+
+## Protocolo de comunicación 
+Al entender las limitaciones del protocolo MQTT, cuyo objetivo es la transmisión y recepción de mensajes con bajo consumo de potencia, es necesaria la modificación de la codificación y decodificación de estos. Específicamente se plantea el uso de diccionarios para la organización de la información, por lo que es necesario el uso de un protocolo de cifrado de la información. Como opción viable se contempla el uso de codificación json, por lo que es necesaria la construcción de pruebas de comunicación bilateral con archivos de este estilo. Para esto, se utiliza un computador como host (representando el Sistema de Información) y el cliente (ESP32) en donde se envíen y reciban archivos tipo json que representen la información estructurada en un diccionario en Python.
+
+## Modulo Wifi
+Para definir las pruebas, es necesario la contextualización de las especificaciones del módulo Wifi del microcontrolador. La ESP32 implementa un protocolo TCP/IP 802.11 b/g/n Wifi. Además de una reducción en el consumo de energía con una mínima interacción con el host.  De manera general, en su modo de mayor transmisión de datos (802.11n hasta 150 Mbps) ocupa hasta 40 MHz de ancho de banda, con una potencia de transmisión hasta de 20.5 dBm.
+Sin embargo, lo indispensable en nuestra aplicación, más que verificar las especificaciones del fabricante, es determinar el alcance de la comunicación, ya que al ser una aplicación de campo abierto y que indudablemente se encontrará retirado de los puntos de conexión. Por este motivo se plantean pruebas de medición de ganancia del módulo a distancias específicas y de interés. Con el fin de poder definir los puntos máximos en los que se puede establecer la placa para lograr la transmisión correcta de información. Para esto, se plantea una prueba de medición de ganancia en el laboratorio de compatibilidad electromagnética para definir el punto máximo en el que un router es capaz de recibir la señal.
+Por último, que las normas establecidas por la ANE para la transmisión en la banda de 2.4 GHz midiendo la magnitud del campo eléctrico incidente que no debe superar 50 mV/m, medida a 3m.
+
 # Software
 Dentro de las pruebas al Software encontramos diferentes tipos de las mismas, que sirven para comprobar la correcta funcionalidad del mismo, es decír que el software haga lo que se supone debe hacer, a continuación mencionamos las que se harán a nuestro diseño.
 
