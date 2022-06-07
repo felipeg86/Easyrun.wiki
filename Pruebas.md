@@ -49,22 +49,22 @@ Son pruebas que comprueban la funcionalidad del sistema cuando esta sometido a u
 
 En cuanto a lo relacionado con seguridad, el producto debe ser sometido a ciertas pruebas complejas que se enfocan en someter al mismo a situaciones que podrían afectar su funcionamiento o estructura y con esto verificar hasta que punto puede  resistir. A continuación se presentan algunas pruebas comunes en candados y sistemas de seguridad mecánicos que pueden ser aplicadas al seguro de las bicicletas.
 
-###Prueba de funcionamiento continuo. 
+### Prueba de funcionamiento continuo. 
 El motor que acciona el pasador del seguro mecánico debe ser accionado un gran numero de veces, esto con el objetivo de verificar que el mecanismo sea capaz de soportar un funcionamiento continuo por largos periodos de tiempo de forma repetitiva.
 
-###Prueba de serrado.
+### Prueba de serrado.
 Utilizando sierras accionadas de manera mecánica, se trata de cortar el producto durante un periodo de tiempo determinado verificando que este sea capaz de soportar el ataque. En este caso el ataque seria efectuado en la carcaza que contiene el sistema encargado de accionar el seguro mecánico y esta debería ser capaz de resistir y evitar el acceso a su interior. De manera adicional esta prueba se podría llevar a cabo sobre la pieza que se acopla a la bicicleta.  
 
-###Prueba de impactos.
+### Prueba de impactos.
 Para esta prueba el producto se ataca con colpes contundentes en diferentes zonas y con diferentes ángulos con ayuda de una herramienta como un martillo, además de esto se le dejan caer encima objetos de diferentes alturas con diferentes pesos.  
 
-###Prueba climática.
+### Prueba climática.
 Debido a que el producto será dejado en exteriores, el clima y los diferentes cambios de temperatura podían afectar su funcionamiento, por lo cual la prueba consiste en exponer al mecanismo a diferentes temperaturas y condiciones climáticas para verificar su correcto funcionamiento a pesar de las mismas. 
 
-###Prueba de manipulación.
+### Prueba de manipulación.
 Un experto con herramientas especiales es el encargado de realizar este tipo de pruebas. Consisten en tratar de afectar el sistema de seguridad por medio de métodos mas inteligentes(a diferencia de la fuerza bruta), manipulando el sistema con diferentes herramientas que podrían ser usadas por un atacante.
 
-###Prueba de tracción.
+### Prueba de tracción.
 Para determinar la resistencia del mecanismo de seguridad ante las fuerzas de tracción, este se tensa con la ayuda de una maquina que lo lleva hasta su limite(fallo o ruptura). Con esta prueba se pueden tomar datos de cuales son las fuerzas soportadas por el candado.  
 
 # Protección 
