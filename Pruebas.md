@@ -5,9 +5,9 @@ Dado que la etapa de alimentación es vital para el correcto funcionamiento del 
 
 ![Pruebas Alimentación](https://github.com/felipeg86/Easyrun/blob/main/Images/Pruebas%20Alimentaci%C3%B3n.png) 
 
-Dentro de estas pruebas se medirán las formas de onda de la tensión de entrada y salida de cada módulo, verificando que se encuentren dentro de los límites establecidos por los fabricantes de los integrados o por los [requisitos del sistema](https://github.com/felipeg86/Easyrun/wiki/Alimentaci%C3%B3n), según sea el caso. Adicionalmente, para las pruebas del sistema completo debe medirse de forma indirecta la forma de onda de la corriente de entrada con el fin de calcular el factor de potencia y eficiencias entrada salida de la conversión AC-DC. Estos valores serán comparados con los de simulación y con los esperados en los requerimientos con el fin de evaluar el desempeño obtenido.
+Dentro de estas pruebas se medirán las formas de onda de la tensión de entrada y salida de cada módulo, verificando que se encuentren dentro de los límites establecidos por los fabricantes de los integrados o por los [requisitos del sistema](https://github.com/felipeg86/Easyrun/wiki/Alimentaci%C3%B3n), según sea el caso. Adicionalmente, para las pruebas del sistema completo debe medirse de forma indirecta la forma de onda de la corriente de entrada con el fin de calcular el factor de potencia y eficiencias entrada salida de la conversión AC-DC. Estos valores serán comparados con los de simulación y con los esperados en los requerimientos con el fin de evaluar el desempeño obtenido.</br>
 
-
+Finalmente, se plantea llevar a cabo una prueba en la que se suspenda la alimentación de la red eléctrica y se verifique que continúe la alimentación a las cargas de prueba haciendo uso de la batería incorporada. 
 
 # Comunicación  
 
