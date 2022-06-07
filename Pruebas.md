@@ -41,5 +41,8 @@ Son pruebas que comprueban la funcionalidad del sistema cuando esta sometido a c
 # Seguridad
 
 # Protección 
-
-# Software
+En términos de protección del sistema, se plantean algunas prevenciones ante hechos que puedan darse en el funcionamiento del mismo, a continuación se exponen algunas de estas.
+### Prevención ante caidas de tensión en la red eléctrica
+En el diseño del sistema se incluyó el uso de una batería que puede proveer energía al sistema durante un tiempo prudente para cerrar todas las operaciones de prestamo y entrega que se tenían, dicho sistema es un respaldo a la etapa de alimentación que se prevee venga desde la red eléctrica.
+### Prevención ante radiación electromagnética
+Debido a que existen cables que irán desde la placa hasta los parqueaderos de las bicicletas, estos pueden tener problemas por inducción de corrientes que den falsos indicativos al sistema central de algun tipo de instrucción desde los lectores ó los botones de reporte, para ello se prevee el uso de cables con blindaje metalico, que evite cualquier tipo de inducción de corriente en los cables.
