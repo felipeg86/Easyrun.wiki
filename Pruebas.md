@@ -35,6 +35,8 @@ Son pruebas de todo el sistema que replican la funcionalidad del sistema en todo
 * Presión de un botón de reporte de daños mientras se realiza el prestamo de otra bicicleta
 * Presión de un botón de reporte de daños mientras se realiza la entrega de otra bicicletaidas de protección previas que se tendrán para evitar problemas en el funcionamiento del mismo.
 
+### Pruebas de rendimiento
+Son pruebas que comprueban la funcionalidad del sistema cuando esta sometido a cargas importantes, es decír cuando tiene un flujo de trabajo alto y constante. Estas pruebas permiten ver la robustes del sistema ante un funcionamiento continuo y para ello se planea mantener el sistema activo por algunas horas, con prestamos y entregas de bicicletas constantes para observar lo que sucede con este, sí es capaz de funcionar dinámicamente de manera continua y sí se llega a trabar nuestro programa, como logra volver a ponerse un funcionamiento.
 
 # Seguridad
 
