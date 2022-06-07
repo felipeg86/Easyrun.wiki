@@ -95,3 +95,6 @@ A continuación podemos observar el resultado del ruteo manual realizado.
 
 # Resultado final
 Luego del ruteo se realizó la generación de los archivos de fabricación de las placas, con los cuales se mandó fabricar la misma, el resultado de esto se muestra a continuación.
+
+![placa](https://github.com/felipeg86/Easyrun/blob/d00c1d54a7400846ce5fb3b9f3bb978710d442f3/Images/Fabricación%20placa%202_0.jpeg)
+![placa20](https://github.com/felipeg86/Easyrun/blob/d00c1d54a7400846ce5fb3b9f3bb978710d442f3/Images/Fabricación%20placa.jpeg)
