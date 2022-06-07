@@ -1,8 +1,8 @@
 En esta sección se explica detallada las pruebas que se ejecutaran para medir el desempeño de nuestro dispositivo. Se contemplan pruebas de todos los subsistemas que conforma el producto; etapa de alimentación, comunicación, periféricos, software, seguridad y protección. 
 
 # Etapa de alimentación
-
-# Comunicación 
+Dado que la etapa de alimentación es vital para el correcto funcionamiento del sistema y un mal funcionamiento podría llevar a la destrucción de elementos, se plantea que esta bebe ensamblarse de manera modular realizando pruebas en cada paso del proceso. En este sentido, se planean 4 pasos de prueba que involucran a los módulos indicados en la imagen siguiente. 
+# Comunicación  
 
 Como se ha descrito en la funcionalidades y requerimientos del dispositivo, es necesaria la integración de un sistema de comunicación con el Sistema de Información para la gestión de los datos. Una vez fue aclarado, se inclinó por comunicación Wifi por medio del módulo del microcontrolador escogido (ESP32), además de uso de protocolo MQTT (ideal para aplicaciones de IoT). De está manera se divide las pruebas que se consideran necesarias para la aplicación; por un lado, la aplicadas al protocolo y por otro al módulo Wifi utilizado. 
 
