@@ -15,44 +15,44 @@ Sin embargo, lo indispensable en nuestra aplicación, más que verificar las esp
 Por último, que las normas establecidas por la ANE para la transmisión en la banda de 2.4 GHz midiendo la magnitud del campo eléctrico incidente que no debe superar 50 mV/m, medida a 3m.
 
 # Software
-Dentro de las pruebas al Software encontramos diferentes tipos de las mismas, que sirven para comprobar la correcta funcionalidad del mismo, es decír que el software haga lo que se supone debe hacer, a continuación mencionamos las que se harán a nuestro diseño.
+Dentro de las pruebas al Software encontramos distintos criterios que sirven para comprobar la correcta funcionalidad del mismo. En las siguientes secciones se mencionan las que se ejecutaran en la implementación.
 
 ### Pruebas unitarias
-Son pruebas sencillas en las cuales se comprueba la funcionalidad de métodos y funciones individuales de las clases, componentes o módulos que se usan en nuestro software. Especificamente aplicando estas pruebas a nuestro proyecto, tendremos que realizar pruebas a cada una de las clases creadas para Personas, Bicicletas y Candados, junto con los métodos de los periféricos, para verificar que cada uno de los insumos del código central cumpla con su función.
+Son pruebas sencillas en las cuales se comprueba la funcionalidad de métodos y funciones individuales de las clases, componentes o módulos que se usan en nuestro software. Específicamente aplicando estas pruebas a nuestro proyecto, tendremos que realizar verificaciones a cada una de las clases creadas para Personas, Bicicletas y Candados, junto con los métodos de los periféricos, para verificar que cada uno de los insumos del código central cumpla con su función.
 
 ### Pruebas de integración
-Estas son pruebas más complejas que involucran distintos módulos para ver como se da la interacción de los mismos y sí los resultados de las interacciones son los esperados. En términos de lo que se está realizando actualmente para este tipo de pruebas, un ejemplo son las pruebas de comunicación del sistema de bicicletas a traves de Wifi con dispositivos externos, que en la integración final serán el sistema de información. Estas pruebas se llevan a cabo enviando archivos Json, objetos de la comunicación entre sistemas que puedan ser codificados en el origen y decodificados en el destino. 
+Estas son pruebas de mayor complejidad que involucran distintos módulos para ver como se da la interacción de los mismos, además de verificar que los resultados sean los esperados. En términos de lo que se está realizando actualmente para este tipo de pruebas, un ejemplo son las pruebas de comunicación del sistema de bicicletas a través de Wifi con dispositivos externos, que en la integración final serán el sistema de información. Estas pruebas se llevan a cabo enviando archivos Json, objetos de la comunicación entre sistemas que puedan ser codificados en el origen y decodificados en el destino. Por otro lado, la integración que se realiza en el código esqueleto de software actualmente tiene pruebas continuas de funcionamiento en la integración de las clases y métodos con el esqueleto.
 
-Por otro lado, la integración que se realiza en el código esqueleto de software actualmente tiene pruebas continuas de funcionamiento en la integración de las clases y métodos con el esqueleto.
-
-
-Es de mencionar que las pruebas anteriores son pruebas que se realizan al mismo ritmo de la creación de código para verificar la funcionalidad del mismo paso a paso, sin embargo ahora mencionaremos las pruebas que se pueden realizar a un software que ya esta implementado completamente.
+Cabe aclarar que las pruebas anteriores son programas que se ejecutan al mismo ritmo de la creación de código para verificar la funcionalidad del mismo paso a paso. Sin embargo, en las siguientes secciones se aclaran las pruebas que se pueden realizar a un software que ya esta implementado completamente.
 
 ### Pruebas funcionales
-Son pruebas que involucran todo el sistema y pretenden observar el resultado de una acción de cualquier tipo en el software, sin ver lo que sucede internamente en el código. Este tipo de pruebas son necesarias en nuestro software, pues a partir de ellas se podrá ver la funcionalidad acción por acción del software, es decír que podremos ver como el software reacciona ante procesos pequeños que se pueden dar en su funcionamiento normal, para ello se plantean cuatro tipos de pruebas, las cuales se mencionan a continuación.
+Son pruebas que involucran todo el sistema y pretenden observar el resultado de una acción de cualquier tipo en el software sin ver lo que sucede internamente en el código. Este tipo de pruebas son necesarias en nuestro software, pues a partir de ellas se podrá ver la funcionalidad acción por acción dentro de la ejecución. Para ello se plantean cuatro tipos de pruebas:
 
-* Prestamo con retiro de la bicicleta en menos del tiempo estipulado
-* Prestamo sin retiro de la bicicleta en menos del tiempo estipulado
+* Préstamo con retiro de la bicicleta en menos del tiempo estipulado
+* Préstamo sin retiro de la bicicleta en menos del tiempo estipulado
 * Entrega de bicicleta
 * Presión del botón de daño de una bicicleta
 
 ### Pruebas integrales
-Son pruebas de todo el sistema que replican la funcionalidad del sistema en todo su esplendor para verificar su funcionamiento. Este tipo de pruebas son de mayor complejidad pues implican poner a prueba todo el sistema, haciendo operaciones que en funcionamiento debería hacer con normalidad, para ello en nuestro sistema se proponen realizar pruebas de prestamos y entregas de bicicletas constantes, identificando los posibles puntos de error que se pueden llegar a presentar, para probar estos y que no queden dudas sobre la robustez y funcionalidad del sistema; algunas de estas son:
+Son pruebas de todo el sistema que replican la funcionalidad completa para verificar su funcionamiento. Este tipo de pruebas son de mayor complejidad pues implican poner a prueba todo el sistema, verificando que las tareas se ejecuten con normalidad. Para esto se proponen realizar pruebas de prestamos y entregas de bicicletas constantes, identificando los posibles puntos de vulnerabilidad que se pueden llegar a presentar. Se plantean las siguientes tareas para la verificación:
 
-* Prestamo de bicicleta seguido de entrega luego del tiempo del retiro de la bicicleta prestada
-* Prestamo de bicicleta seguido de entrega antes del tiempo del retiro de la bicicleta prestada
-* Prestamo de una bicicleta seguido de otro prestamo antes del tiempo de retiro de la primera bicicleta prestada
-* Presión de un botón de reporte de daños mientras se realiza el prestamo de otra bicicleta
+* Préstamo de bicicleta seguido de entrega luego del tiempo del retiro de la bicicleta prestada
+* Préstamo de bicicleta seguido de entrega antes del tiempo del retiro de la bicicleta prestada
+* Préstamo de una bicicleta seguido de otro préstamo antes del tiempo de retiro de la primera bicicleta prestada
+* Presión de un botón de reporte de daños mientras se realiza el préstamo de otra bicicleta
 * Presión de un botón de reporte de daños mientras se realiza la entrega de otra bicicletaidas de protección previas que se tendrán para evitar problemas en el funcionamiento del mismo.
 
 ### Pruebas de rendimiento
-Son pruebas que comprueban la funcionalidad del sistema cuando esta sometido a cargas importantes, es decír cuando tiene un flujo de trabajo alto y constante. Estas pruebas permiten ver la robustes del sistema ante un funcionamiento continuo y para ello se planea mantener el sistema activo por algunas horas, con prestamos y entregas de bicicletas constantes para observar lo que sucede con este, sí es capaz de funcionar dinámicamente de manera continua y sí se llega a trabar nuestro programa, como logra volver a ponerse un funcionamiento.
+Son pruebas que comprueban la funcionalidad del sistema cuando esta sometido a un flujo de trabajo alto y constante, donde sea necesaria la ejecución de diversas tareas, permitiendo verificar la robustez del sistema ante un funcionamiento continuo. Para ello se planea mantener el sistema activo por algunas horas, con prestamos y entregas de bicicletas constantes para observar lo que sucede con este, para verificar sí es capaz de funcionar de manera continua o si se presenta alguna interrupción, como logra volver a ponerse un funcionamiento.
 
 # Seguridad
 
 # Protección 
-En términos de protección del sistema, se plantean algunas prevenciones ante hechos que puedan darse en el funcionamiento del mismo, a continuación se exponen algunas de estas.
-### Protección ante caidas de tensión en la red eléctrica
-En el diseño del sistema se incluyó el uso de una batería que puede proveer energía al sistema durante un tiempo prudente para cerrar todas las operaciones de prestamo y entrega que se tenían, dicho sistema es un respaldo a la etapa de alimentación que se prevee venga desde la red eléctrica.
+En términos de protección del sistema, se plantean algunas prevenciones frente a sucesos que puedan ocurrir en el funcionamiento del dispositivo, a continuación se exponen algunas de estas.
+
+### Protección ante caídas de tensión en la red eléctrica
+En el diseño del sistema se incluyó el uso de una batería que puede proveer energía al sistema durante un tiempo prudente para cerrar todas las operaciones de préstamo y entrega que se tengan, dicho sistema es un respaldo de la etapa de alimentación principal, proveniente de la red eléctrica.
+
 ### Protección ante radiación electromagnética
-Debido a que existen cables que irán desde la placa hasta los parqueaderos de las bicicletas, estos pueden tener problemas por inducción de corrientes que den falsos indicativos al sistema central de algun tipo de instrucción desde los lectores ó los botones de reporte, para ello se prevee el uso de cables con blindaje metalico, que evite cualquier tipo de inducción de corriente en los cables.
+
+Debido a que existen cables que irán desde la placa hasta los parqueaderos de las bicicletas, estos pueden tener problemas por inducción de corrientes que den falsos indicativos al sistema central de algún tipo de instrucción desde los lectores ó los botones de reporte, para ello se planea el uso de cables con blindaje, que evite cualquier tipo de interferencia EM en los cables.
