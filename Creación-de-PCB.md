@@ -83,4 +83,15 @@ De otro lado y como ya se mencionó anteriormente en funcionamiento normal del s
 Finalmente en el esquematico es imortante indicar que la decisión de si se alimenta o no nuestro sistema con la batería se da mediante dos diodos, los cuales harán que la tensión más grande, normalmente la proveniente de los conversores DC-DC de la red domine, pero cuando no exista tensión en la red, la batería entre como respaldo.
 
 
-# Ruteo y Resultado final
+# Ruteo
+
+Para realizar el ruteo se asignaron las huellas correspondientes a todos los componentes, teniendo en cuenta los componentes y tamaños disponibles. Se escogieron en su mayoría componentes SMD que permitieran soldarse a mano (0805) y para los perifericos se hizo uso de conectores JST que permiten un ajuste seguro de los cables.
+
+Al comenzar a realizar el ruteo se tuvieron algunas reglas de diseño en cuenta, se dejaron espacios para los tornillos que asegurarán la placa a la carcasa y se dieron dos tamaños diferentes de pistas, el primero de 0.42 mm para pistas digitales y de baja potencia y el segundo de 1 mm para vías de alimentación y potencia, con estas últimas en el trazado se buscó hacer un circulo cerrado para evitar generacion de ruido electromagnético. Las vías creadas en la placa tenían el mismo diametro que la pista correspondiente, para evitar cuellos de botella para la corriente y fueron utilizadas de igual modo en diversos puntos de la placa para generar menor resistividad entre la tierra en las caras de la misma. Relacionado con lo último, se crearon planos de tierra en toda la placa para evitar generaciones de ruido electromagnético innecesarias.
+
+A continuación podemos observar el resultado del ruteo manual realizado.
+![caraba](https://github.com/felipeg86/Easyrun/blob/10b7c09bb00c02dfdc4dc84201ca690bb029382b/Images/PCB_down.JPG)
+![car arr](https://github.com/felipeg86/Easyrun/blob/10b7c09bb00c02dfdc4dc84201ca690bb029382b/Images/PCB_up.JPG)
+
+# Resultado final
+Luego del ruteo se realizó la generación de los archivos de fabricación de las placas, con los cuales se mandó fabricar la misma, el resultado de esto se muestra a continuación.
