@@ -30,3 +30,13 @@ Los temas se crean con la siguiente sintaxis _"Topic/subtopic/subsubtopic/..."_ 
 > _"SI/Easyrun/Distribuir"_ <br>
 
 Resaltamos la diferencia que existe en validar, ya que no se considera una canal propio sino un canal que se utilizará tanto por las bibliotecas, como los comedores. Por otro lado, clasificamos las tareas propias destacando el tema de _Distribuir_ que será utilizado por los encargados de trasladar las bicicletas a los distintos puestos y es necesario un transporte masivo de bicicletas
+
+## Segunda actualización
+Se realizó una reevaluación de la lógica de comunicaciones en conjunto con el grupo de encargados del servidor. Se hacen los siguientes cambios:
+* El canal anteriormente llamado SI no valida el ID, solo avisa al sistema de información que se va a realizar una petición. El tema será _"Petition"_ <br>.
+* _"Easyrun/Validate"_ <br> Es el canal/tema usado para validar la lectura del carnet de un usuario.
+* _"Easyrun/Borrow"_<br> Es el canal/tema de préstamo de bicicletas.
+*_"Easyrun/Give back"_<br> Es el canal/tema de devolución.
+
+La información se encuentra consignada en [este diagrama](https://miro.com/welcomeonboard/QkFrVEhFYXAyMzN6Y2tDT0t1ckJzbVh5a1h2V2o2SGZSMkFENFRJNU4zRGQyUkFkNDNDRmZVUDVOS2ZpQThxc3wzNDU4NzY0NTE4NTIxMDA1NTA2?share_link_id=448786933083).
+
