@@ -85,8 +85,11 @@ El siguiente diagrama de bloques describe el funcionamiento de Easyrun hasta el 
 
 El anterior diagrama cuenta con algunas interacciones con el sistema de información, estas se observan en el anterior diagrama y pueden ser de 3 tipos:
 
-
 ![interact](https://github.com/felipeg86/Easyrun/blob/main/Images/Interacciones_SI.jpg)
+
+Posterior al cambio en la lógica de funcionamiento, al decidir utilizar la lectura del carnet únicamente al momento del prestamos y al uso de interrupciones, se planteo el siguiente diagrama de bloques que cambia algunas cosas con respecto al primero.
+
+![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20de%20bloques_3.jpg) 
 
 ## Diagrama de Despliegue del proyecto ##
 
