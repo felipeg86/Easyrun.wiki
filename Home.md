@@ -21,7 +21,7 @@ Por este motivo, se plantean tres posibles soluciones para afrontar estos errore
 
 # Easyrun :bike:
 
-Sistema de automatización de préstamo de bicicletas dentro del campus de la Universidad Nacional de Colombia, incorporando la conexión entre estaciones y facilitando el proceso que a la fecha se implementa. El sistema tiene como objetivo proncipa reducir los tiempos en el uso del servicio, especialmente en los puntos de prestámo y entrega, además de permitir un control sobre la trazabilidad de cada bicileta.
+Sistema de automatización de préstamo de bicicletas dentro del campus de la Universidad Nacional de Colombia, incorporando la conexión entre estaciones y facilitando el proceso que a la fecha se implementa. El sistema tiene como objetivo principal reducir los tiempos en el uso del servicio, especialmente en los puntos de préstamo y entrega, además de permitir un control sobre la trazabilidad de cada bicicleta.
 
 Integrantes: 
 
@@ -38,11 +38,11 @@ Integrantes:
 El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos:
 
 * Llevar registro de las bicicletas activas en el sistema, así como su disponibilidad y condición general.
-* Presentar una interfaz de usuario para la selección, entrega y reporte del estado de la bicileta.
+* Presentar una interfaz de usuario para la selección, entrega y reporte del estado de la bicicleta.
 * Reconocer a través de RFID el carnet estudiantil como único requisito para utilizar el servicio. 
 * Asegurar y liberar automáticamente las bicicletas que se solicitan y entregan en el sistema. 
-* Comunicar bidireccionalmente el estado de las bicicleras y los usuarios con la base de datos.
-* Utilizar la información de la base de datos para cordinar los préstamos entre estaciones.
+* Comunicar bidireccionalmente el estado de las bicicletas y los usuarios con la base de datos.
+* Utilizar la información de la base de datos para coordinar los préstamos entre estaciones.
 * Notificar a los operarios cuando se llene o vacíe el cupo de las estaciones de modo que puedan redistribuir las bicicletas.
 
 ## Requerimientos no Funcionales ##
@@ -56,7 +56,7 @@ El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos:
 
 ## Descripción general y viaje del cliente ##
 
-Con el fin de determinar un camino viable para el proyecto, se plantea un diagrama de bloques general con el fin de aclarara las variables y perifericos que intervienen en la solución. Dentro de este diagrama, se busca aclara que partes componen el sistema de manera poco específica y con esto fijar los componentes que se deben tener en cuenta en el diseño del sistema embebido.
+Con el fin de determinar un camino viable para el proyecto, se plantea un diagrama de bloques general con el fin de aclarara las variables y periféricos que intervienen en la solución. Dentro de este diagrama, se busca aclara que partes componen el sistema de manera poco específica y con esto fijar los componentes que se deben tener en cuenta en el diseño del sistema embebido.
 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/7021e59d89bb2bfd1115d05f9bedde976ee1c1a8/Images/Diagrama%20General.jpg)
 
@@ -64,17 +64,21 @@ También resulta pertinente la construcción de un viaje de usuario para definir
 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Embebidos%20-%20Frame%201.jpg) 
 
-A partir de los anteriores diagramas se comenzó la realización de un diagrama de bloques que expresara toda la funcionalidad del proyecto, las conexiones entre los diversos módulos propuestos anteriormente y las conexiones de este sistema con el sistema de información, para ello inicialmente se tomó la propuesta de tener puestos de préstamo de bicicleta modulares, es decír, que cada estacionamiento de bicicleta tuviera su propio sistema embebido, sin embargo esto se vio ineficiente por los costos que generaría tener para cada bicileta un lector para el carnét propio y la potencia que gastarían todos estos lectores encendidos todo el tiempo.
+A partir de los anteriores diagramas se comenzó la realización de un diagrama de bloques que expresara toda la funcionalidad del proyecto, las conexiones entre los diversos módulos propuestos anteriormente y las conexiones de este sistema con el sistema de información, para ello inicialmente se tomó la propuesta de tener puestos de préstamo de bicicleta modulares, es decír, que cada estacionamiento de bicicleta tuviera su propio sistema embebido, sin embargo esto se vio ineficiente por los costos que generaría tener para cada bicicleta un lector para el carnét propio y la potencia que gastarían todos estos lectores encendidos todo el tiempo.
 
-Así pues se resolvió utilizar sólo un lector para el carnét en cada puesto de 2 a 10 biciletas, sin embargo esta solución creó otro problema, ya que no se podría hacer entrega y préstamo de bicicletas al mismo tiempo, lo cual generaría ineficiencias. La soución a esto vino de parte del software, ya que inicialmente se pensaba en un paradigma de programación secuencial, pero posteriormente se resolvió utilizar programación orentada a objetos, para que de este modo al iniciar un proceso de prestamo se creara un hilo para tal fin y el sistema pudiera esperar nuevos requerimientos de entrega de bicicletas mientras se realizaba el préstamo; del mismo modo también el sistema se creo para generar hilos cuando se tenga una entrega de bicicleta.
+Así pues se resolvió utilizar sólo un lector para el carnet en cada puesto de 2 a 10 bicicletas, sin embargo esta solución creó otro problema, ya que no se podría hacer entrega y préstamo de bicicletas al mismo tiempo, lo cual generaría ineficiencias. La solución a esto vino de parte del software, ya que inicialmente se pensaba en un paradigma de programación secuencial, pero posteriormente se resolvió utilizar programación orientada a objetos, para que de este modo al iniciar un proceso de préstamo se creara un hilo para tal fin y el sistema pudiera esperar nuevos requerimientos de entrega de bicicletas mientras se realizaba el préstamo; del mismo modo también el sistema se creo para generar hilos cuando se tenga una entrega de bicicleta.
 
-A partir de lo anterior no se volvieron a realizar modificaciones a la idea inicial de funcionamiento que se tuvo, sin embargo para algunas funcionalidades se debió cambiar el hardware que se había pensado, este es el caso del sensado de presencia o nó de bicicleta en el puesto, ya que esto se había pensado utilizando sensores capacitivos que detectaran la presencia de la bicicleta, sin embargo al hacer esto se perdía la trazabilidad de que bicicleta estaba en que puesto, en que momento; debido a lo anterior se cambió la idea y se planteó el uso de lectores RFID en cada puesto de bicicletas junto con tags ó tarjetas RFID pegadas a cada bicicletas para que de este modo se pudiera identificar de manera sencilla y fiable cuando estuvieran ubicadas en los parqueaderos.
+A partir de lo anterior no se volvieron a realizar modificaciones a la idea inicial de funcionamiento que se tuvo por un tiempo considerable, sin embargo para algunas funcionalidades se debió cambiar el hardware que se había pensado, este es el caso del censado de presencia o nó de bicicleta en el puesto, ya que esto se había pensado utilizando sensores capacitivos que detectaran la presencia de la bicicleta, sin embargo al hacer esto se perdía la trazabilidad de que bicicleta estaba en que puesto, en que momento; debido a lo anterior se cambió la idea y se planteó el uso de lectores RFID en cada puesto de bicicletas junto con tags ó tarjetas RFID pegadas a cada bicicletas para que de este modo se pudiera identificar de manera sencilla y fiable cuando estuvieran ubicadas en los parqueaderos.
 
-Las anteriores fueron las iteraciones que afectaron en gran medida al diseño del proyecto, su particionamiento y funcionamiento, si que ahora veamos cómo funciona este finalmente, teniendo en cuenta que se presentarán más iteraciones en cada uno de los subsistemas ó módulos que tiene este sistema.
+Mas adelante se considero que el utilizar el carnet tanto para el proceso de préstamo como para el proceso de devolución podría llegar a ser algo ineficiente, por lo cual se decidió que seria requerido solo para el proceso de préstamo y al momento de la devolución el estudiante solo tendría que ubicar la bicicleta en algún punto de parqueo vacío y si lo desea oprimir un botón rojo(uno ubicado en cada puesto de parqueo) para reportar algún tipo de daño. Posterior a esto el lector RFID detectara la bicicleta y el sistema cerrara el candado automáticamente. Para poder efectuar este cambio el diagrama de funcionamiento tuvo algunos cambios, pues ahora es necesario hacer lecturas repetidas en todos los lectores (tanto de carnets como de bicicletas) y así poder identificar si alguna bicicleta ha sido entregada, además de agregar un botón por cada bicicleta que pueda alijar el parqueadero.
+
+Otro cambio importante tiene que ver con el tiempo que se le da al estudiante para retirar la bicicleta después de que se le fue asignada y el uso de hilos para este propósito. Se opto por utilizar interrupciones para llevar a cabo este tipo de acciones, ejecutándolas un tiempo especifico después de asignar la bicicleta y verificar que fue o no retirada del puesto de parqueo.
+
+Las anteriores fueron las iteraciones que afectaron en gran medida al diseño del proyecto, su particionamiento y funcionamiento, asi que ahora veamos cómo funciona este finalmente, teniendo en cuenta que se presentarán más iteraciones en cada uno de los subsistemas ó módulos que tiene este sistema.
 
 ## Diagrama de Bloques ##
 
-El siguiente diagrama de bloques describe el funcionamiento de Easyrun, definiendo las relaciones y organización de todo el proceso interno, sus entradas y sus salidas.
+El siguiente diagrama de bloques describe el funcionamiento de Easyrun hasta el punto donde se había planteado utilizar la lectura del carnet tanto para el proceso de préstamo como para el proceso de devolución, definiendo las relaciones y organización de todo el proceso interno, sus entradas y sus salidas.
 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/ca067636eb22f11a325dc4f5554fbd1dd7c24521/Images/Diagrama%20de%20bloques_1.jpg) 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/ca067636eb22f11a325dc4f5554fbd1dd7c24521/Images/Diagrama%20de%20bloques_2.jpg) 
