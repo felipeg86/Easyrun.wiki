@@ -91,6 +91,11 @@ Posterior al cambio en la lógica de funcionamiento, al decidir utilizar la lect
 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20de%20bloques_3.jpg) 
 
+Asimismo, se se actualizaron las interacciones con el sistema de información y se adiciona un diagrama adicional correspondiente a la interacción mostrado a continuación.
+
+![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Interacciones_SI_1.jpg)
+![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Interrupcion.jpg)
+
 ## Diagrama de Despliegue del proyecto ##
 
 Los nodos de hardware, sus comunicaciones y los componentes que se ejecutan en cada uno de ellos se presentan en el diagrama siguiente.
