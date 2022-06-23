@@ -8,14 +8,13 @@ Las interrupciones dentro del codigo creado son variadas, sin embargo en general
 
 ## Interrupciones Externas
 
-`Danos_Bike_1 = machine.Pin(25, machine.Pin.IN, machine.Pin.PULL_DOWN)
-
-Danos_Bike_1.irq(trigger=machine.Pin.IRQ_FALLING, handler=Reporte_bike_1)`
+`Danos_Bike_1 = machine.Pin(25, machine.Pin.IN, machine.Pin.PULL_DOWN)`  
+`Danos_Bike_1.irq(trigger=machine.Pin.IRQ_FALLING, handler=Reporte_bike_1)`
 
 ## Interrupciones Internas
 
-`timer_1 = machine.Timer(0)
+`timer_1 = machine.Timer(0)`
 
-timer_1.init(period=10000, mode=machine.Timer.PERIODIC, callback=Interrupt_T1)
+`timer_1.init(period=10000, mode=machine.Timer.PERIODIC, callback=Interrupt_T1)`
 
-timer_1.deinit()`
+`timer_1.deinit()`
