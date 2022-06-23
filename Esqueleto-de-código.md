@@ -13,8 +13,7 @@ Las interrupciones dentro del codigo creado son variadas, sin embargo en general
 
 ## Interrupciones Internas
 
-`timer_1 = machine.Timer(0)`
+`timer_1 = machine.Timer(0)`  
+`timer_1.init(period=10000, mode=machine.Timer.PERIODIC, callback=Interrupt_T1)`  
+`timer_1.deinit()`  
 
-`timer_1.init(period=10000, mode=machine.Timer.PERIODIC, callback=Interrupt_T1)`
-
-`timer_1.deinit()`
