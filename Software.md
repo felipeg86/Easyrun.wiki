@@ -50,6 +50,60 @@ Bike_avail[1].candado.estado = 'vacio'
 
 ```
 
+# Funciones de Perifericos
+Como fue descrito en la construcción de la PCB y se observa en los diagramas generales y especificamente en el [Diagrama de despliegue del proyecto](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto), se incluyeron diversos periféricos, como la [pantalla](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto), los [lectores RFID](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto) y los [motores](https://github.com/felipeg86/Easyrun/wiki/Seguro-de-bicicletas), los cuales son utilizados a partir de distintas interfaces de hardware, las cuales se gestionan a partir de funciones creadas para tal fin; a continuación se mencionan dichas funciones y se explica de manera general su funcionamiento.
+
+## Motores
+
+
+
+### Inicialización de interfaz PWM
+```python
+servo = PWM(Pin(16))
+```
+***Poner porque se declaran asi
+
+
+***Poner como funcionan y porque el for (Para erreglar lo de que los motores pedian mucha corriente)
+```python
+for j in range (120,20,-5):
+            servo.duty(j)
+            time.sleep_ms(50)
+servo.duty(0)
+```
+
+## Lectores RFID
+
+
+### Inicialización de interfaz SPI
+```python
+spi=SoftSPI(baudrate=1000000, polarity=0, phase=0, sck=Pin(sck, Pin.OUT), mosi=Pin(mosi, Pin.OUT), miso=Pin(miso, Pin.OUT))
+spi.init()
+```
+***Poner porque se declaran asi
+
+***Poner como funcionan y decir que lo que se recibe en raw_uid es un vector loco y en card_id ya se organiza bien y se obtiene el tag del carnet correspondiente
+```python
+rdr1 = MFRC522(spi=spi, gpioRst=4, gpioCs=5)
+
+(stat, tag_type) = rdr1.request(rdr1.REQIDL)
+if stat == rdr1.OK:    
+    (stat, raw_uid) = rdr1.anticoll()
+    if stat == rdr1.OK:
+        card_id = "0x%02x%02x%02x%02x" % (raw_uid[0], raw_uid[1], raw_uid[2], raw_uid[3])
+        return card_id
+```
+
+
+
+## Display
+
+***Decir que se usa la misma interfaz SPI de los lectores
+
+
+Es de aclarar finalmente, que los botones no se incluyen en este apartado debido a que ellos se gestionan de manera diferente, a partir de interrupciones, como se ve a continuación.
+
+
 
 # Interrupciones
 
@@ -57,7 +111,7 @@ Las interrupciones dentro del codigo creado son variadas, sin embargo en general
 
 ## Interrupciones Externas
 
-*** Poner nombre de las interrupciones en el código y de manera general que se hace en ellas
+*** Poner nombre de las interrupciones en el código y de manera general que se hace en ellas (Para qué se crearon estas?)
 ```python
 Danos_Bike_1 = machine.Pin(25, machine.Pin.IN, machine.Pin.PULL_DOWN) 
 Danos_Bike_1.irq(trigger=machine.Pin.IRQ_FALLING, handler=Reporte_bike_1)
@@ -71,3 +125,6 @@ timer_1 = machine.Timer(0)
 timer_1.init(period=10000, mode=machine.Timer.PERIODIC, callback=Interrupt_T1)
 timer_1.deinit() 
 ```
+
+# Esqueleto de código 
+Finalmente con ánimo de realizar una unión entre todo lo anterior se creó el esqueleto del código 
