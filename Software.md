@@ -51,7 +51,7 @@ Bike_avail[1].candado.estado = 'vacio'
 ```
 
 # Funciones de Perifericos
-Como fue descrito en la construcción de la PCB y se observa en los diagramas generales y especificamente en el [Diagrama de despliegue del proyecto](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto), se incluyeron diversos periféricos, como la [pantalla](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto), los [lectores RFID](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto) y los [motores](https://github.com/felipeg86/Easyrun/wiki/Seguro-de-bicicletas), los cuales son utilizados a partir de distintas interfaces de hardware, las cuales se gestionan a partir de funciones creadas para tal fin; a continuación se mencionan dichas funciones y se explica de manera general su funcionamiento.
+Como fue descrito en la construcción de la PCB y se observa en los diagramas generales y especificamente en el [Diagrama de despliegue del proyecto](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-despliegue-del-proyecto), se incluyeron diversos periféricos, como la [pantalla](https://github.com/felipeg86/Easyrun/wiki/Interfaz-Gráfica), los [lectores RFID](https://github.com/felipeg86/Easyrun/wiki/Lectores-RFID) y los [motores](https://github.com/felipeg86/Easyrun/wiki/Seguro-de-bicicletas), los cuales son utilizados a partir de distintas interfaces de hardware, las cuales se gestionan a partir de funciones creadas para tal fin; a continuación se mencionan dichas funciones y se explica de manera general su funcionamiento.
 
 ## Motores
 
@@ -127,4 +127,7 @@ timer_1.deinit()
 ```
 
 # Esqueleto de código 
-Finalmente con ánimo de realizar una unión entre todo lo anterior se creó el esqueleto del código 
+Finalmente con ánimo de realizar una unión entre todo lo anterior se creó el esqueleto del código, sobre el cual se realizaron todas las tareas que implicaban solamente Software, basados en el [diagrama de bloques](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-bloques) del sistema, sin embargo es de mencionar que este código integra también las interacciones con el sistema de información y cuyo modo de funcionamiento se encuentra a cargo de la parte de [comunicaciones](https://github.com/felipeg86/Easyrun/wiki/Comunicaciones), por lo cual no se incluirá en este apartado, sin embargo se incluirán los archivos y métodos que se utilizaron para simular el correcto envío y recepción de la información hacia y desde el sistema de información.
+
+1 er for
+otros for
