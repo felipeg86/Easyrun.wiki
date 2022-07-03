@@ -44,6 +44,15 @@ La información se encuentra consignada en [este diagrama](https://miro.com/welc
 
 Como se ha establecido en la sección anterior, el sistema cuenta con 4 temas para la suscripción de los dispositivos, y se diferencias por los mensajes que se envían y el proceso que se ejecuta en el desarrollo del sistema. El siguiente diagrama describe de manera sencilla la interacción de los dispositivos por cada tema suscrito.
 
+A continuación se muestra un diagrama simplificado de los mensajes que se intercambian en el proceso, se declaran cuatro canales y se especifica los casos en los que la comunicación es bilateral.
+
+![Diagrama](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20coms%20-%20sencillo.jpg)
+
+Ahora, con el diagrama general del proceso se describe detalladamente la estructura de los mensajes que se publican en cada canal/tema. Antes de esto, cabe aclarar que por la naturaleza del sistema MQTT los clientes están escuchando constantemente las publicaciones hecha en cada tema, por lo que no existe una discriminación de que actividad se está ejecutando recibiendo/enviado un mensaje. Por esta razón, se considera necesario incluir un atributo adicional para identificar que proceso se esta haciendo, como solución se plantea el uso de un identificador del dispositivo que publica el mensaje y de esta manera es posible procesar y clasificar el mensaje por cada tema/canal. 
+
+La estructura de los mensajes se construye mediante diccionarios, ya que permite el fácil acceso e identificación de los elementos que contiene mediante claves (_Keys_). Estructura característica de python y por lo tanto, también se encuentra disponible en micropython. 
+
+A continuación se presenta la estructura para cada tipo de mensaje que será enviado en el funcionamiento del sistema.
 
 > ## Easyrun/Validate <br>
 
@@ -51,20 +60,28 @@ Este canal/tema es construido para el proceso de validación de la información 
 
 De esta manera, es posible concluir que es necesario tanto recibir como publicar mensajes por lo que es necesaria la creación de un sistema de comunicación sencilla basada en información relevante para el proceso. Bajo los requerimientos necesarios, se construye dos tipos de mensaje estructurados en un diccionario, el primero se utiliza para enviar la información de la identificación del usuario (publicado por el microcontrolador de la estación) y el segundo para enviar la información correspondiente a ese usuario (publicado por el Sistema de Información). 
 
-El primer mensaje cuanta con una estructura sencilla donde se envía el identificador del microcontrolador y la identificación del usuario obtenida de los lectores RFID. De la siguiente manera: 
+El primer mensaje cuenta con una estructura sencilla donde se envía el identificador del microcontrolador y la identificación del usuario obtenida de los lectores RFID. De la siguiente manera: 
 
 > msg = { <br>
 > "Local_ID": ID del microcontrolador (str), <br>
 > "ID": Lectura del carnet (str) <br>
 > }
 
+El segundo mensaje, enviado por el sistema de información, envía el número obtenido de los lectores RFID, la identificación del usuario correspondiente a es ID leído, si el usuario tiene un préstamo vigente, si puede usar el sistema (restricciones de paz y salvo) y finalmente, el rol del usuario si es estudiante o funcionario. De la siguiente manera se construye el diccionario:
+
+> msg ={"LocalID": "1",
+>  "ID_Carnet": Lectura carnet (str),
+>  "ID": ID del usuario (int),
+>  "Current_Use": ¿Tiene un préstamo vigente? (bool),
+>  "Restriction": ¿Tiene restricciones? (bool),
+>  "User_Type": Estudiante, funcionario (str)}
 
 
 > ## Easyrun/Borrow <br>
 
 > msg = { <br>
 > "Local_ID": ID del microcontrolador (str), <br>
-> "ID": Lectura del carnet (str), <br>
+> "ID": ID del usuario (str), <br>
 > "Bike": ID de la bicicleta tomada (int) <br>
 > }
 
@@ -72,7 +89,7 @@ El primer mensaje cuanta con una estructura sencilla donde se envía el identifi
 
 > msg = { <br>
 > "Local_ID": ID del microcontrolador (str), <br>
-> "ID": Lectura del carnet (str), <br>
+> "ID": ID del usuario (str), <br>
 > "Status": Daño (bool), <br>
 > "Station": ID de la estación (int)
 > }
