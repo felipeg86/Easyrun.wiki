@@ -69,15 +69,19 @@ El primer mensaje cuenta con una estructura sencilla donde se envía el identifi
 
 El segundo mensaje, enviado por el sistema de información, envía el número obtenido de los lectores RFID, la identificación del usuario correspondiente a es ID leído, si el usuario tiene un préstamo vigente, si puede usar el sistema (restricciones de paz y salvo) y finalmente, el rol del usuario si es estudiante o funcionario. De la siguiente manera se construye el diccionario:
 
-> msg ={"LocalID": "1",
->  "ID_Carnet": Lectura carnet (str),
->  "ID": ID del usuario (int),
->  "Current_Use": ¿Tiene un préstamo vigente? (bool),
->  "Restriction": ¿Tiene restricciones? (bool),
->  "User_Type": Estudiante, funcionario (str)}
+> msg ={ <br>
+>  "Local_ID": ID del SI (str), <br>
+>  "ID_Carnet": Lectura carnet (str), <br>
+>  "ID": ID del usuario (int), <br>
+>  "Current_Use": ¿Tiene un préstamo vigente? (bool), <br>
+>  "Restriction": ¿Tiene restricciones? (bool), <br>
+>  "User_Type": Estudiante, funcionario (str) <br>
+> }
 
 
 > ## Easyrun/Borrow <br>
+
+Este canal/tema es creado para el proceso de préstamo corriente de una bicicleta, en este canal se contempla una comunicación unilateral donde no se espera respuesta del sistema de información, sino que con la información enviada actualice los atributos en la base de datos. La estructura del mensaje se construye con un diccionario incluyendo aparte del identificador del microcontrolador de la estación, la identificación del usuario y la identificación de la bicicleta tomada. 
 
 > msg = { <br>
 > "Local_ID": ID del microcontrolador (str), <br>
@@ -87,9 +91,11 @@ El segundo mensaje, enviado por el sistema de información, envía el número ob
 
 > ## Easyrun/Give back <br>
 
+Este canal/tema es creado para el proceso de devolución de una bicicleta, en este canal se contempla una comunicación unilateral donde no se espera respuesta del sistema de información, sino que con la información enviada actualice los atributos en la base de datos. La estructura del mensaje se construye con un diccionario incluyendo aparte del identificador del microcontrolador de la estación, la identificación de la bicicleta tomada, el estado en el que se encuentra la cicla (variable booleana a contemplar dos casos; en buen estado, en mal estado) y por último el lugar donde se deja la bicicleta.
+
 > msg = { <br>
 > "Local_ID": ID del microcontrolador (str), <br>
-> "ID": ID del usuario (str), <br>
+> "Bike": ID de la bicicleta devuelta (str), <br>
 > "Status": Daño (bool), <br>
 > "Station": ID de la estación (int)
 > }
