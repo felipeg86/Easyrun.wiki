@@ -31,7 +31,7 @@ Los temas se crean con la siguiente sintaxis _"Topic/subtopic/subsubtopic/..."_ 
 
 Resaltamos la diferencia que existe en validar, ya que no se considera una canal propio sino un canal que se utilizará tanto por las bibliotecas, como los comedores. Por otro lado, clasificamos las tareas propias destacando el tema de _Distribuir_ que será utilizado por los encargados de trasladar las bicicletas a los distintos puestos y es necesario un transporte masivo de bicicletas
 
-## Segunda actualización
+## Actualización
 Se realizó una reevaluación de la lógica de comunicaciones en conjunto con el grupo de encargados del servidor. Se hacen los siguientes cambios:
 * El canal anteriormente llamado SI no valida el ID, solo avisa al sistema de información que se va a realizar una petición. El tema será _"Petition"_ <br>.
 * _"Easyrun/Validate"_ <br> Es el canal/tema usado para validar la lectura del carnet de un usuario.
@@ -39,4 +39,31 @@ Se realizó una reevaluación de la lógica de comunicaciones en conjunto con el
 *_"Easyrun/Give back"_<br> Es el canal/tema de devolución.
 
 La información se encuentra consignada en [este diagrama](https://miro.com/welcomeonboard/QkFrVEhFYXAyMzN6Y2tDT0t1ckJzbVh5a1h2V2o2SGZSMkFENFRJNU4zRGQyUkFkNDNDRmZVUDVOS2ZpQThxc3wzNDU4NzY0NTE4NTIxMDA1NTA2?share_link_id=448786933083).
+
+## Descripción de las publicaciones
+
+Como se ha establecido en la sección anterior, el sistema cuenta con 4 temas para la suscripción de los dispositivos, y se diferencias por los mensajes que se envían y el proceso que se ejecuta en el desarrollo del sistema. El siguiente diagrama describe de manera sencilla la interacción de los dispositivos por cada tema suscrito.
+
+
+> ## Easyrun/Validate <br>
+
+ 
+
+> ## Easyrun/Borrow <br>
+
+> ## Easyrun/Give back <br>
+
+> ## Easyrun/Distribute <br>
+
+Este canal/tema es creado por necesidad actual de distribuir bicicletas a los puntos de préstamo donde sean necesarias, en este proceso, es necesario que el encargado técnico tenga la posibilidad de sacar varias bicicletas para llevarlas a otras estaciones, proceso que no se tiene en cuenta en un préstamo común y corriente. Esta labor se ejecuta únicamente por los funcionarios del sistema y encargados, ya que en el sistema de información, se carga el rol del usuario y se le otorga los permisos necesarios para sacar varias bicicletas del punto. 
+
+Para esto, se determina que es necesario solo el envió de información por parte del microcontrolador al sistema de información y no se espera respuesta de este, solo que actualice los datos enviados en la base de datos. El mensaje publicado es un diccionario que cuenta con la siguiente estructura: 
+
+> msg = { 
+> "LocalID": ID del microcontrolador (str),
+> "IDNumber": ID de las bicicletas tomadas (int array),
+> "#Bikes": # de bicicletas tomadas (int),
+> "Station": ID de la estación (int),
+> }
+
 
