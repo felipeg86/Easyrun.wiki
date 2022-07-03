@@ -47,11 +47,27 @@ Como se ha establecido en la sección anterior, el sistema cuenta con 4 temas pa
 
 > ## Easyrun/Validate <br>
 
- 
+> msg = { <br>
+> "Local_ID": ID del microcontrolador (str), <br>
+> "ID": Lectura del carnet (str) <br>
+> }
 
 > ## Easyrun/Borrow <br>
 
+> msg = { <br>
+> "Local_ID": ID del microcontrolador (str), <br>
+> "ID": Lectura del carnet (str), <br>
+> "Bike": ID de la bicicleta tomada (int) <br>
+> }
+
 > ## Easyrun/Give back <br>
+
+> msg = { <br>
+> "Local_ID": ID del microcontrolador (str), <br>
+> "ID": Lectura del carnet (str), <br>
+> "Status": Daño (bool), <br>
+> "Station": ID de la estación (int)
+> }
 
 > ## Easyrun/Distribute <br>
 
@@ -59,11 +75,11 @@ Este canal/tema es creado por necesidad actual de distribuir bicicletas a los pu
 
 Para esto, se determina que es necesario solo el envió de información por parte del microcontrolador al sistema de información y no se espera respuesta de este, solo que actualice los datos enviados en la base de datos. El mensaje publicado es un diccionario que cuenta con la siguiente estructura: 
 
-> msg = { 
-> "LocalID": ID del microcontrolador (str),
-> "IDNumber": ID de las bicicletas tomadas (int array),
-> "#Bikes": # de bicicletas tomadas (int),
-> "Station": ID de la estación (int),
+> msg = { <br>
+> "Local_ID": ID del microcontrolador (str), <br>
+> "ID_Number": ID de las bicicletas tomadas (int array), <br>
+> "#Bikes": # de bicicletas tomadas (int), <br>
+> "Station": ID de la estación (int), <br>
 > }
 
 
