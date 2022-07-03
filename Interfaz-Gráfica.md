@@ -167,3 +167,5 @@ Esto solucionó el problema. La siguiente imagen evidencia el resultado.
 
 <img src="https://user-images.githubusercontent.com/42346349/164872622-c5fa36a0-f8b5-4465-9cf4-8531b538376d.jpeg" width="300">
 
+# Fase 3
+Una vez se conoce el funcionamiento del display, se construyen, a continuación, la clase que contiene cada una de las funciones a ejecutar con el display. Este desarrollo se muestra de manera detallada en [esta sección](https://github.com/felipeg86/Easyrun/wiki/Software#display).
