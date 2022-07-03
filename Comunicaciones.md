@@ -47,10 +47,18 @@ Como se ha establecido en la sección anterior, el sistema cuenta con 4 temas pa
 
 > ## Easyrun/Validate <br>
 
+Este canal/tema es construido para el proceso de validación de la información del usuario, enviando la identificación del usuario al sistema de información y recibiendo la información del usuario. De esta manera, se verifica que se encuentre en la base de datos y tenga los permisos correspondientes de usuario común (préstamo corriente) o un trabajador/técnico (para distribuir las bicicletas en los distintos puntos de préstamo). 
+
+De esta manera, es posible concluir que es necesario tanto recibir como publicar mensajes por lo que es necesaria la creación de un sistema de comunicación sencilla basada en información relevante para el proceso. Bajo los requerimientos necesarios, se construye dos tipos de mensaje estructurados en un diccionario, el primero se utiliza para enviar la información de la identificación del usuario (publicado por el microcontrolador de la estación) y el segundo para enviar la información correspondiente a ese usuario (publicado por el Sistema de Información). 
+
+El primer mensaje cuanta con una estructura sencilla donde se envía el identificador del microcontrolador y la identificación del usuario obtenida de los lectores RFID. De la siguiente manera: 
+
 > msg = { <br>
 > "Local_ID": ID del microcontrolador (str), <br>
 > "ID": Lectura del carnet (str) <br>
 > }
+
+
 
 > ## Easyrun/Borrow <br>
 
