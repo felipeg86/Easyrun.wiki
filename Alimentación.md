@@ -150,6 +150,8 @@ Para el diseño del rectificador se parte de las salidas del transformador menci
 
 ![Rectificador Final](https://github.com/felipeg86/Easyrun/blob/main/Images/Rectificador_Final.png)
 
+La resistencia _R_min_11.6V_ se seleccionó como la resistencia equivalente que consumiría una potencia igual a la máxima que pueda consumir el sistema a una tensión de alimentación de _11.6V_. El cálculo de esta resistencia y otros parámetros del sistema de alimentación se encuentra en el siguiente enlace: https://www.desmos.com/calculator/vcxvbfgsll
+
 ## Selector de fuente
 
 Dado que solamente se quiere obtener alimentación de la batería cuando se pierda la energía de la red eléctrica, se utilizaron como selectores de red dos diodos conectados entre sí por el cátodo, con la entrada de las señales por cada uno de sus cátodos. De este modo, se permite el paso de la corriente solamente desde la fuente con mayor tensión, que sería la red eléctrica hasta el momento en que exista una falla.
