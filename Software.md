@@ -129,5 +129,25 @@ timer_1.deinit()
 # Esqueleto de código 
 Finalmente con ánimo de realizar una unión entre todo lo anterior se creó el esqueleto del código, sobre el cual se realizaron todas las tareas que implicaban solamente Software, basados en el [diagrama de bloques](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-bloques) del sistema, sin embargo es de mencionar que este código integra también las interacciones con el sistema de información y cuyo modo de funcionamiento se encuentra a cargo de la parte de [comunicaciones](https://github.com/felipeg86/Easyrun/wiki/Comunicaciones), por lo cual no se incluirá en este apartado, sin embargo se incluirán los archivos y métodos que se utilizaron para simular el correcto envío y recepción de la información hacia y desde el sistema de información.
 
-1 er for
-otros for
+El [main](https://github.com/felipeg86/Easyrun/blob/main/Micropython/Skeleton/Easyrun.py) esta construido básicamnte en dos etapas, la primera consta de una verificación de la lectura del carnet, a partir de la cual se realiza la comunicación con el sistema de información para obtener los datos de esta persona y verificar las condiciones para que se pueda realizar el préstamo. Si las condiciones se cumplen, se activa un ciclo que recorre los parqueaderos para verificar sí existe alguna bicicleta disponible y si es así, entrega dicha bicicleta a la persona, abriendo el candado y activando la interrupción, permitiendo que el resto de los procesos de la ESP32 continuen. La interrupción se activa de manera normal 3 veces para y sí la bicicleta no ha sido retirada en este plazo, el sistema retoma la bicicleta y toma el préstamo como fallido.
+
+Por otro lado, si no se lee ninguno de los carnets, el sistema pasa automaticamente a un ciclo en el que revisa si una bicicleta nueva fue entregada al sistema, si esto es asi, cierra el candado y realiza el reporte al sistema de información. De igual modo se tienen interrupciones que verifican el estado de los botones de reporte de cada bicicleta y, cuando se da uno de los reportes, de inmediato se comunica esto al sistema de información.
+
+
+Es de mencionar que para las pruebas del sistema, con el fin de hacer independientes estas del sistema de información, se contruyeron mensajes Json, que se enviarán al sistema de información y de igual modo, se buscó la manera de simular la recepción de mensajes.
+
+´´´python
+{
+"iDcarnet" : "0x99dc293c",
+"cedula" : "123456789",
+"current_use" : "False",
+"restricciones" : "False",
+"user_type" : "Estudiante"
+}
+´´´
+Utilizando el anterior código se logro simular la recepción de la información que provee el sistema de información, con lo cual se realizaron las respectivas pruebas; es de mencionar que en cambio de una de las condiciones, según el cambio, generaba un mensaje de alerta en el Display para el usuario, según el tipo de problema del mismo.
+
+* Si la cédula es 0x00000000, se entendía que el usuario no estaba registrado y se generaba un aviso sobre esto.
+* Si current_use es True, se entiende que el usuario pretendía pedir prestadas dos bicicletas, por lo que se le alertaba sobre esto.
+* Si restricciones es True, se entiende que el usuario fue penalizado y no puede utilzar el sistema
+
