@@ -1,6 +1,8 @@
 En esta sección se explica detallada las pruebas que se ejecutaran para medir el desempeño de nuestro dispositivo. Se contemplan pruebas de todos los subsistemas que conforma el producto; etapa de alimentación, comunicación, periféricos, software, seguridad y protección. 
 
 # Etapa de alimentación
+
+## Planteamiento
 Dado que la etapa de alimentación es vital para el correcto funcionamiento del sistema y un mal funcionamiento podría llevar a la destrucción de elementos, se plantea que esta bebe ensamblarse de manera modular realizando pruebas en cada paso del proceso. En este sentido, se planean 4 fases de prueba que involucran a los módulos indicados en la imagen siguiente. Finalmente, se llevará a prueba el sistema completo con cargas equivalentes a las finales.
 
 ![Pruebas Alimentación](https://github.com/felipeg86/Easyrun/blob/main/Images/Pruebas%20Alimentaci%C3%B3n.png) 
@@ -8,6 +10,8 @@ Dado que la etapa de alimentación es vital para el correcto funcionamiento del 
 Dentro de estas pruebas se medirán las formas de onda de la tensión de entrada y salida de cada módulo, verificando que se encuentren dentro de los límites establecidos por los fabricantes de los integrados o por los [requisitos del sistema](https://github.com/felipeg86/Easyrun/wiki/Alimentaci%C3%B3n), según sea el caso. Adicionalmente, para las pruebas del sistema completo debe medirse de forma indirecta la forma de onda de la corriente de entrada con el fin de calcular el factor de potencia y eficiencias entrada salida de la conversión AC-DC. Estos valores serán comparados con los de simulación y con los esperados en los requerimientos con el fin de evaluar el desempeño obtenido.</br>
 
 Finalmente, se plantea llevar a cabo una prueba en la que se suspenda la alimentación de la red eléctrica y se verifique que continúe la alimentación a las cargas de prueba haciendo uso de la batería incorporada. 
+
+## Desarrollo de las pruebas
 
 # Comunicación  
 
