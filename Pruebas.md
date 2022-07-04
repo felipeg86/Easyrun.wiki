@@ -23,9 +23,13 @@ Se concluye que el factor de potencia resultó ligéramente mayor al de simulaci
 
 ### Fase 2
 
-Se removió la carga de prueba del rectificador, se continuó con la soldadura de los convertidores buck y se pusieron cargas de prueba a las salidas de estos. Pudo verificarse que las tensiones de salida eran _5 V_ y _3.3 V_ de acuerdo con lo esperado, con un rizado inferior al _4%_. De esta manera, se concluyó que el funcionamiento hasta este punto era como el esperado.
+Se removió la carga de prueba del rectificador, se continuó con la soldadura de los convertidores buck y se pusieron cargas de prueba a las salidas de estos. Pudo verificarse que las tensiones de salida eran _5 V_ y _3.3 V_ de acuerdo con lo esperado, con un rizado inferior al _4%_. De esta manera, se concluyó que el funcionamiento hasta este punto era como el esperado. Sin embargo, debido a que la tensión del rectificador resultó superior a la esperada, el condensador de Bypass del convertidor de _5 V_ se quemó, ya que no estaba sobredimensionado. De cualquier manera, el hecho de no utilizar este condensador no influye en el funcionamiento por lo que se decidió seguir adelante, ya que su remplazo resultaba costoso a nivel de tiempo. 
 
 ### Fase 3 
+
+Dado que el circuito para carga de la batería fue extraído de la hoja de datos del fabricante, funcionó de manera adecuada y no fue necesario contemplar modificación alguna.
+
+### Fase 4 
 
 # Comunicación  
 
