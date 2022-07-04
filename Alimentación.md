@@ -162,5 +162,6 @@ Dado que solamente se quiere obtener alimentación de la batería cuando se pier
 
 Los convertidores Buck conservaron la arquitectura y valores de inductancia y capacitancia enunciados previamente. Sin embargo, se decidió que para llevar a cabo su control se utilizarían los integrados LM2596s de salida fija a _5 V_ y _3.3 V_, ya que reducen significativamente la complejidad del diseño permitiendo aún controlar los rizados de tensión y corriente. La validación se encuentra en [LTSpice Simulations](https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations)
 
-## a
+## Cargador de la batería
 
+Como se enunció previamente, se utiliza una batería con valor nominal de _3.7 V_ y capacidad de _8800 mAh_. Para cargarla se utilizó 
