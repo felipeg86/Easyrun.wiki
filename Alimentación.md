@@ -152,7 +152,7 @@ Para el diseño del rectificador se parte de las salidas del transformador menci
 
 La resistencia _R_min_11.6V_ se seleccionó como la resistencia equivalente que consumiría una potencia igual a la máxima que pueda consumir el sistema a una tensión de alimentación de _11.6V_. El cálculo de esta resistencia y otros parámetros del sistema de alimentación se encuentra en el siguiente enlace: https://www.desmos.com/calculator/vcxvbfgsll
 
-Adicionalmente, la simulación se encuentra en [https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations](LTSpice Simulations)
+Adicionalmente, la simulación se encuentra en [LTSpice Simulations](https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations)
 
 ## Selector de fuente
 
