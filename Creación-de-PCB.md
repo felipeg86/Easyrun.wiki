@@ -2,7 +2,7 @@
 
 El esquemático que reune las características del sistema en términos de hardware, se basó en el uso de una tarjeta ESP32 a partir de las cuales se realizarán todas las operaciones del sistema. La tarjeta fué escogida debido a la cantidad de pines con los que cuenta, que fueron utilizados casi en su totalidad (se contemplo el uso de una ESP8266, pero se descartó por que se necesitaron más pines GPIO de los que esta tiene), además de sus puertos GPIO adaptados a SPI, protocolo con el cual funcionan la mayoría de periféricos del sistema, de igual modo es una tarjeta de bajo costo, con interfaz de comunicación WiFi que será utilizada para la interacción con el sistema de información.
 
-El esquemático se dividió en los siguientes items, que se mostrarán a continuación:
+El esquemático se puede observar en este [link](https://github.com/felipeg86/Easyrun/blob/main/Circuit%20Design/Final%20Schematic/Schematic_print.pdf) y se  dividió en los siguientes items, que se mostrarán a continuación:
 
 ## Programación e interfaces adicionales:
 
