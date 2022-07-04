@@ -147,7 +147,7 @@ Es de mencionar que para las pruebas del sistema, con el fin de hacer independie
 ```
 Utilizando el anterior código se logro simular la recepción de la información que provee el sistema de información, con lo cual se realizaron las respectivas pruebas; es de mencionar que en cambio de una de las condiciones, según el cambio, generaba un mensaje de alerta en el Display para el usuario, según el tipo de problema del mismo.
 
-* Si la cédula es 0x00000000, se entendía que el usuario no estaba registrado y se generaba un aviso sobre esto.
+* Si la cédula es 0, se entendía que el usuario no estaba registrado y se generaba un aviso sobre esto.
 * Si current_use es True, se entiende que el usuario pretendía pedir prestadas dos bicicletas, por lo que se le alertaba sobre esto.
 * Si restricciones es True, se entiende que el usuario fue penalizado y no puede utilzar el sistema
 
