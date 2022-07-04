@@ -153,4 +153,9 @@ Para el diseño del rectificador se parte de las salidas del transformador menci
 
 Dado que solamente se quiere obtener alimentación de la batería cuando se pierda la energía de la red eléctrica, se utilizaron como selectores de red dos diodos conectados entre sí por el cátodo, con la entrada de las señales por cada uno de sus cátodos. De este modo, se permite el paso de la corriente solamente desde la fuente con mayor tensión, que sería la red eléctrica hasta el momento en que exista una falla.
 
-## as
+## Convertidores reductores
+
+Los convertidores Buck conservaron la arquitectura y valores de inductancia y capacitancia enunciados previamente. Sin embargo, se decidió que para llevar a cabo su control se utilizarían los integrados LM2596s de salida fija a _5 V_ y _3.3 V_, ya que reducen significativamente la complejidad del diseño permitiendo aún controlar los rizados de tensión y corriente.
+
+## a
+
