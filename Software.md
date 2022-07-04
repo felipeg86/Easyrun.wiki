@@ -136,7 +136,7 @@ Por otro lado, si no se lee ninguno de los carnets, el sistema pasa automaticame
 
 Es de mencionar que para las pruebas del sistema, con el fin de hacer independientes estas del sistema de información, se contruyeron mensajes Json, que se enviarán al sistema de información y de igual modo, se buscó la manera de simular la recepción de mensajes.
 
-´´´python
+```python
 {
 "iDcarnet" : "0x99dc293c",
 "cedula" : "123456789",
@@ -144,7 +144,7 @@ Es de mencionar que para las pruebas del sistema, con el fin de hacer independie
 "restricciones" : "False",
 "user_type" : "Estudiante"
 }
-´´´
+```
 Utilizando el anterior código se logro simular la recepción de la información que provee el sistema de información, con lo cual se realizaron las respectivas pruebas; es de mencionar que en cambio de una de las condiciones, según el cambio, generaba un mensaje de alerta en el Display para el usuario, según el tipo de problema del mismo.
 
 * Si la cédula es 0x00000000, se entendía que el usuario no estaba registrado y se generaba un aviso sobre esto.
