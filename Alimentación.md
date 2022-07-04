@@ -173,3 +173,5 @@ Como se enunció previamente, se utiliza una batería con valor nominal de _3.7 
 Para el convertidor elevador se utilizó un boost converter tradicional, con los mismos inductores y capacitores de los convertidores reductores, ya que se buscaba el mismo rizado de tensión y la misma condición del rizado de corriente. Para generar su señal de control, se utilizó un un TLC555 en configuración astable con un PWM fijo de _0.26_, de modo que transformara una tensión de _3.7 V_ hasta _5 V_. El diagrama utilizado junto con la carga equivalente se presentan en la figura siguiente:
 
 ![Convertidor Boost](https://github.com/felipeg86/Easyrun/blob/main/Images/Boost.png)
+
+Para este convertidor es fundamental que el 555 pueda funcionar con alimentaciones entre _3.7 V_ y _4.2 V_ por lo cual debe seleccionarse el fabricante y el modelo cuidadosamente.
