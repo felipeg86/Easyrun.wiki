@@ -31,6 +31,10 @@ Dado que el circuito para carga de la batería fue extraído de la hoja de datos
 
 ### Fase 4 
 
+Al intentar probar el convertidor boost de la batería se encontró que no había señal de activación en el transistor de conmutación. Al investigar el problema se encontró que el 555 no se encontraba conectado a la alimentación de la batería por un error en el diseño de la placa. Adicionalmente, el integrado que se compró no podía operar con la tensión de la batería y debido a la falta de disponibilidad de semiconductores, se concluyó que en el tiempo restante era imposible realizar la corrección.
+
+De esta manera, el sistema no puede operar con baterías y depende de la conexión a la red eléctrica.
+
 # Comunicación  
 
 Como se ha descrito en la funcionalidades y requerimientos del dispositivo, es necesaria la integración de un sistema de comunicación con el Sistema de Información para la gestión de los datos. Una vez fue aclarado, se inclinó por comunicación Wifi por medio del módulo del microcontrolador escogido (ESP32), además de uso de protocolo MQTT (ideal para aplicaciones de IoT). De está manera se divide las pruebas que se consideran necesarias para la aplicación; por un lado, la aplicadas al protocolo y por otro al módulo Wifi utilizado. 
