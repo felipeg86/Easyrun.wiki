@@ -27,27 +27,33 @@ Dentro de las pruebas al Software encontramos distintos criterios que sirven par
 ### Pruebas unitarias
 Son pruebas sencillas en las cuales se comprueba la funcionalidad de métodos y funciones individuales de las clases, componentes o módulos que se usan en nuestro software. Específicamente aplicando estas pruebas a nuestro proyecto, tendremos que realizar verificaciones a cada una de las clases creadas para Personas, Bicicletas y Candados, junto con los métodos de los periféricos, para verificar que cada uno de los insumos del código central cumpla con su función.
 
+* [Pruebas de los lectores RFID](https://github.com/felipeg86/Easyrun/blob/main/Videos/Prueba_lectores.mp4)
+* [Pruebas del Display](https://github.com/felipeg86/Easyrun/blob/main/Videos/Prueba_Display.mp4)
+* [Pruebas de los motores](https://github.com/felipeg86/Easyrun/blob/main/Videos/Prueba_motores.mp4)
+[Pruebas de los botones de reporte](https://github.com/felipeg86/Easyrun/blob/main/Videos/Pruebas_botones.mp4)
+
 ### Pruebas de integración
 Estas son pruebas de mayor complejidad que involucran distintos módulos para ver como se da la interacción de los mismos, además de verificar que los resultados sean los esperados. En términos de lo que se está realizando actualmente para este tipo de pruebas, un ejemplo son las pruebas de comunicación del sistema de bicicletas a través de Wifi con dispositivos externos, que en la integración final serán el sistema de información. Estas pruebas se llevan a cabo enviando archivos Json, objetos de la comunicación entre sistemas que puedan ser codificados en el origen y decodificados en el destino. Por otro lado, la integración que se realiza en el código esqueleto de software actualmente tiene pruebas continuas de funcionamiento en la integración de las clases y métodos con el esqueleto.
 
 Cabe aclarar que las pruebas anteriores son programas que se ejecutan al mismo ritmo de la creación de código para verificar la funcionalidad del mismo paso a paso. Sin embargo, en las siguientes secciones se aclaran las pruebas que se pueden realizar a un software que ya esta implementado completamente.
 
+* [Pruebas de integración de Lectores y Display](https://github.com/felipeg86/Easyrun/blob/main/Videos/Prueba_integracion_Display_Lectores.mp4)
+
 ### Pruebas funcionales
 Son pruebas que involucran todo el sistema y pretenden observar el resultado de una acción de cualquier tipo en el software sin ver lo que sucede internamente en el código. Este tipo de pruebas son necesarias en nuestro software, pues a partir de ellas se podrá ver la funcionalidad acción por acción dentro de la ejecución. Para ello se plantean cuatro tipos de pruebas:
+* [Introducción](https://github.com/felipeg86/Easyrun/blob/main/Videos/Introduccion_pruebas_funcionales.mp4)
+* [Entrega y préstamo con retiro de la bicicleta en menos del tiempo estipulado; presión del botón de daño](https://github.com/felipeg86/Easyrun/blob/main/Videos/Prueba_prestamo_exitoso%2Binterrupcion.mp4)
+* [Préstamo sin retiro de la bicicleta en menos del tiempo estipulado](https://github.com/felipeg86/Easyrun/blob/main/Videos/Prueba_prestamo_fallido.mp4)
 
-* Préstamo con retiro de la bicicleta en menos del tiempo estipulado
-* Préstamo sin retiro de la bicicleta en menos del tiempo estipulado
-* Entrega de bicicleta
-* Presión del botón de daño de una bicicleta
 
 ### Pruebas integrales
 Son pruebas de todo el sistema que replican la funcionalidad completa para verificar su funcionamiento. Este tipo de pruebas son de mayor complejidad pues implican poner a prueba todo el sistema, verificando que las tareas se ejecuten con normalidad. Para esto se proponen realizar pruebas de prestamos y entregas de bicicletas constantes, identificando los posibles puntos de vulnerabilidad que se pueden llegar a presentar. Se plantean las siguientes tareas para la verificación:
 
-* Préstamo de bicicleta seguido de entrega luego del tiempo del retiro de la bicicleta prestada
-* Préstamo de bicicleta seguido de entrega antes del tiempo del retiro de la bicicleta prestada
-* Préstamo de una bicicleta seguido de otro préstamo antes del tiempo de retiro de la primera bicicleta prestada
-* Presión de un botón de reporte de daños mientras se realiza el préstamo de otra bicicleta
-* Presión de un botón de reporte de daños mientras se realiza la entrega de otra bicicletaidas de protección previas que se tendrán para evitar problemas en el funcionamiento del mismo.
+* [Préstamo de bicicleta seguido de entrega luego del tiempo del retiro de la bicicleta prestada](https://github.com/felipeg86/Easyrun/blob/main/Videos/Pruebas_Integrales_1.mp4)
+* [Préstamo de bicicleta seguido de entrega antes del tiempo del retiro de la bicicleta prestada](https://github.com/felipeg86/Easyrun/blob/main/Videos/Pruebas_integrales_2.mp4)
+* [Préstamo de una bicicleta seguido de otro préstamo](https://github.com/felipeg86/Easyrun/blob/main/Videos/Pruebas_integrales_3.mp4)
+* [Presión de un botón de reporte de daños mientras se realiza el préstamo de otra bicicleta](https://github.com/felipeg86/Easyrun/blob/main/Videos/Pruebas_integrales_4.mp4)
+* [Presión de un botón de reporte de daños mientras se realiza la entrega de otra bicicleta](https://github.com/felipeg86/Easyrun/blob/main/Videos/Pruebas_integrales_5.mp4)
 
 ### Pruebas de rendimiento
 Son pruebas que comprueban la funcionalidad del sistema cuando esta sometido a un flujo de trabajo alto y constante, donde sea necesaria la ejecución de diversas tareas, permitiendo verificar la robustez del sistema ante un funcionamiento continuo. Para ello se planea mantener el sistema activo por algunas horas, con prestamos y entregas de bicicletas constantes para observar lo que sucede con este, para verificar sí es capaz de funcionar de manera continua o si se presenta alguna interrupción, como logra volver a ponerse un funcionamiento.
