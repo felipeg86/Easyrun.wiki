@@ -11,7 +11,7 @@ De manera adicional el servomotor requiere una señal PWM para el control de la 
 
 Teniendo en cuenta que la finalidad del motor el mover la pieza cilíndrica por medio del sistema piñon-cremallera se verifica con ayuda del datasheet del servo que es capaz de mover 1.8kg de fuerza aplicada a una distancia de 1cm del eje del motor. 
 
-https://content.instructables.com/ORIG/FA2/O1SS/J7ARLNBW/FA2O1SSJ7ARLNBW.pdf
+[Datasheet servo motor SG90](https://content.instructables.com/ORIG/FA2/O1SS/J7ARLNBW/FA2O1SSJ7ARLNBW.pdf)
 
 Para garantizar su funcionamiento es necesario añadir a cada bicicleta una pieza en la parte frontal la cual debe tener una abertura circular por la cual pasara el seguro cilíndrico. La ilustración siguiente presenta la conceptualización del mecanismo.
 
