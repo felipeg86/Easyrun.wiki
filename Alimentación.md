@@ -164,4 +164,9 @@ Los convertidores Buck conservaron la arquitectura y valores de inductancia y ca
 
 ## Cargador de la batería
 
-Como se enunció previamente, se utiliza una batería con valor nominal de _3.7 V_ y capacidad de _8800 mAh_. Para cargarla se utilizó 
+Como se enunció previamente, se utiliza una batería con valor nominal de _3.7 V_ y capacidad de _8800 mAh_. Para cargarla se utilizó el TP4056 con corriente de _1.6 mA_ siguiendo el circuito siguiente propuesto por el fabricante.
+
+![Circuito de carga de la batería](https://github.com/felipeg86/Easyrun/blob/main/Images/Carga.png) 
+
+## Convertidor elevador
+
