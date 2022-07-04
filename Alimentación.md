@@ -150,3 +150,7 @@ Para el diseño del rectificador se parte de las salidas del transformador menci
 
  
 ## Selector de fuente
+
+Dado que solamente se quiere obtener alimentación de la batería cuando se pierda la energía de la red eléctrica, se utilizaron como selectores de red dos diodos conectados entre sí por el cátodo, con la entrada de las señales por cada uno de sus cátodos. De este modo, se permite el paso de la corriente solamente desde la fuente con mayor tensión, que sería la red eléctrica hasta el momento en que exista una falla.
+
+## as
