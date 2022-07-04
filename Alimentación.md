@@ -160,7 +160,7 @@ Dado que solamente se quiere obtener alimentación de la batería cuando se pier
 
 ## Convertidores reductores
 
-Los convertidores Buck conservaron la arquitectura y valores de inductancia y capacitancia enunciados previamente. Sin embargo, se decidió que para llevar a cabo su control se utilizarían los integrados LM2596s de salida fija a _5 V_ y _3.3 V_, ya que reducen significativamente la complejidad del diseño permitiendo aún controlar los rizados de tensión y corriente. La validación se encuentra en [https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations](LTSpice Simulations)
+Los convertidores Buck conservaron la arquitectura y valores de inductancia y capacitancia enunciados previamente. Sin embargo, se decidió que para llevar a cabo su control se utilizarían los integrados LM2596s de salida fija a _5 V_ y _3.3 V_, ya que reducen significativamente la complejidad del diseño permitiendo aún controlar los rizados de tensión y corriente. La validación se encuentra en [LTSpice Simulations](https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations)
 
 ## a
 
