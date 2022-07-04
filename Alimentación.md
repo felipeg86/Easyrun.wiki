@@ -175,3 +175,6 @@ Para el convertidor elevador se utilizó un boost converter tradicional, con los
 ![Convertidor Boost](https://github.com/felipeg86/Easyrun/blob/main/Images/Boost.png)
 
 Para este convertidor es fundamental que el 555 pueda funcionar con alimentaciones entre _3.7 V_ y _4.2 V_ por lo cual debe seleccionarse el fabricante y el modelo cuidadosamente.
+
+
+El esquemático final del sistema de alimentación puede encontrarse en el [Diseño de la placa](https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/Final%20Schematic)
