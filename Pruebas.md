@@ -12,7 +12,7 @@ Dentro de estas pruebas se medirán las formas de onda de la tensión de entrada
 Finalmente, se plantea llevar a cabo una prueba en la que se suspenda la alimentación de la red eléctrica y se verifique que continúe la alimentación a las cargas de prueba haciendo uso de la batería incorporada. 
 
 ## Desarrollo de las pruebas
-### Etapa 1
+### Fase 1
 Se montaron el transformador de _12 Vrms_ y el rectificador diseñado, con una carga de prueba de _10 Ohm_ con el fin de medir el factor de potencia, tensión de salida y rizado, encontrando lo siguiente:
 
 * _FP_ = _0.91_
@@ -21,8 +21,11 @@ Se montaron el transformador de _12 Vrms_ y el rectificador diseñado, con una c
 
 Se concluye que el factor de potencia resultó ligéramente mayor al de simulación dado que el transformador tuvo una inductancia mayor que la supuesta. Por otra parte, la tensión del rectificador resultó también mayor por causa de variaciones en el transformador. Sin embargo, esto no se considera un inconveniente. Finalmente, el rizado se asimila al deseado, indicando que el diseño del filtro RLC fue correcto para la carga equivalente.
 
-### Etapa 2
- 
+### Fase 2
+
+Se removió la carga de prueba del rectificador, se continuó con la soldadura de los convertidores buck y se pusieron cargas de prueba a las salidas de estos. Pudo verificarse que las tensiones de salida eran _5 V_ y _3.3 V_ de acuerdo con lo esperado, con un rizado inferior al _4%_. De esta manera, se concluyó que el funcionamiento hasta este punto era como el esperado.
+
+### Fase 3 
 
 # Comunicación  
 
