@@ -94,7 +94,9 @@ A continuación podemos observar el resultado del ruteo manual realizado.
 ![car arr](https://github.com/felipeg86/Easyrun/blob/10b7c09bb00c02dfdc4dc84201ca690bb029382b/Images/PCB_up.JPG)
 
 # Resultado final
-Luego del ruteo se realizó la generación de los archivos de fabricación de las placas, con los cuales se mandó fabricar la misma, el resultado de esto se muestra a continuación.
+Luego del ruteo se realizó la generación de los archivos de fabricación de las placas, con los cuales se mandó fabricar la misma en JLCPCB, con un costo de USD 4 por 5 placas, el envío costó alredor de USD 43 y debido a que el costo de los productos, por haber sido enviados en conjunto con otras placas era mayor a USD 10 se debió pagar un total de COP 143.000 en aduana; Despues de este largo viaje el resultado de la placa se muestra a continuación.
 
 ![placa](https://github.com/felipeg86/Easyrun/blob/d00c1d54a7400846ce5fb3b9f3bb978710d442f3/Images/Fabricación%20placa%202_0.jpeg)
 ![placa20](https://github.com/felipeg86/Easyrun/blob/d00c1d54a7400846ce5fb3b9f3bb978710d442f3/Images/Fabricación%20placa.jpeg)
+
+# Proceso de soldadura
