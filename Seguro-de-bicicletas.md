@@ -20,4 +20,5 @@ Para garantizar su funcionamiento es necesario añadir a cada bicicleta una piez
 Se realizo el montaje del sistema piñón cremallera junto con el servo motor para comprobar su funcionamiento. De manera adicional se agrego la varilla metálica que funcionara como pasador del seguro mecánico para verificar que el motor tiene la fuerza suficiente para ejecutar los movimientos de cierre y apertura. Las pruebas realizadas se pueden ver a continuación.
 
 [Montaje sistema piñon-cremallera y servo motor](https://drive.google.com/file/d/1DcIszYK4SzBz9QQ01K4Zymwa2Xp6ec6v/view?usp=sharing)
+
 [Movimiento del cilindro metalico](https://drive.google.com/file/d/13d0_j3fa2ChOIa3OrP8NdxPpNkdJf88H/view?usp=sharing)
