@@ -148,7 +148,8 @@ Considerando que el consumo máximo de potencia en la carga es de _9 W_ y la efi
 
 Para el diseño del rectificador se parte de las salidas del transformador mencionado previamente, considerando que la tensión de la red fluctúa bajando hasta _110 Vrms_ ya que este sería el peor de los casos para el diseño del rectificador y se encuentra más allá de la variación del 5% permitida. Con el fin de conseguir un buen factor de potencia, bajo rizado y evitar la aparición de corrientes de irrupción, se opta por una topología de rectificador RLC con tap central y diodo volante como la que puede verse en la figura siguiente.
 
- 
+![Rectificador Final](https://github.com/felipeg86/Easyrun/blob/main/Images/Rectificador_Final.png)
+
 ## Selector de fuente
 
 Dado que solamente se quiere obtener alimentación de la batería cuando se pierda la energía de la red eléctrica, se utilizaron como selectores de red dos diodos conectados entre sí por el cátodo, con la entrada de las señales por cada uno de sus cátodos. De este modo, se permite el paso de la corriente solamente desde la fuente con mayor tensión, que sería la red eléctrica hasta el momento en que exista una falla.
