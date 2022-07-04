@@ -152,13 +152,15 @@ Para el diseño del rectificador se parte de las salidas del transformador menci
 
 La resistencia _R_min_11.6V_ se seleccionó como la resistencia equivalente que consumiría una potencia igual a la máxima que pueda consumir el sistema a una tensión de alimentación de _11.6V_. El cálculo de esta resistencia y otros parámetros del sistema de alimentación se encuentra en el siguiente enlace: https://www.desmos.com/calculator/vcxvbfgsll
 
+Adicionalmente, la simulación se encuentra en [https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations](LTSpice Simulations)
+
 ## Selector de fuente
 
 Dado que solamente se quiere obtener alimentación de la batería cuando se pierda la energía de la red eléctrica, se utilizaron como selectores de red dos diodos conectados entre sí por el cátodo, con la entrada de las señales por cada uno de sus cátodos. De este modo, se permite el paso de la corriente solamente desde la fuente con mayor tensión, que sería la red eléctrica hasta el momento en que exista una falla.
 
 ## Convertidores reductores
 
-Los convertidores Buck conservaron la arquitectura y valores de inductancia y capacitancia enunciados previamente. Sin embargo, se decidió que para llevar a cabo su control se utilizarían los integrados LM2596s de salida fija a _5 V_ y _3.3 V_, ya que reducen significativamente la complejidad del diseño permitiendo aún controlar los rizados de tensión y corriente.
+Los convertidores Buck conservaron la arquitectura y valores de inductancia y capacitancia enunciados previamente. Sin embargo, se decidió que para llevar a cabo su control se utilizarían los integrados LM2596s de salida fija a _5 V_ y _3.3 V_, ya que reducen significativamente la complejidad del diseño permitiendo aún controlar los rizados de tensión y corriente. La validación se encuentra en [https://github.com/felipeg86/Easyrun/tree/main/Circuit%20Design/LTspice%20Simulations](LTSpice Simulations)
 
 ## a
 
