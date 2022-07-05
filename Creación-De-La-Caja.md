@@ -21,11 +21,11 @@ Al tener todas las piezas se espera un resultado como el mostrado en las siguien
 
 Las cajas de los seguros deben contener un lector, el botón y el sistema piñón cremallera. en la parte frontal se adecuo el espacio para el lector y una abertura para el ingreso del candado que estará instalado en la bicicleta. En la parte posterior se diseñaron los agujeros para los cables del lector, el motor y el botón. El diseño de la cara frontal y de la cara posterior se muestran en la siguiente imagen. 
 
-https://github.com/felipeg86/Easyrun/blob/main/Images/Resultado%20Final.jpg
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/SEGURO1%20posterior%20frontal.png)
 
 Las paredes laterales y la tapa inferior de la caja no requerían ningún tipo de abertura, sin embargo, en el techo se corto un orificio redondo para dar salida al botón de reporte de daños. Se tiene en la siguiente imagen las medidas y diseño de dichas piezas. 
 
-https://github.com/felipeg86/Easyrun/blob/main/Images/Resultado%20Final.jpg
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/SEGURO2%20lateral%20superior%20inferior.png)
 
 La altura de la caja se diseño de tal manera de que el pasador pudiera desplazarse sin problemas asegurando y liberando el candado. El sistema piñón cremallera se fijo al techo de la caja, para lo cual fue necesario realizar dos perforaciones para insertar los tornillos que aseguraron la pieza. 
 
