@@ -33,7 +33,15 @@ Para asegurarse de que el bloqueo se efectuara de manera correcta, se diseñaron
 
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/SEGURO3%20separador%20sujetador.png)
 
+# Candado 
 
+Dado que el prototipo no contempla el uso de la bicicleta, se simula asegurando y liberando una pieza (la cual estaría adherida a la bicicleta) que se inserta en el orificio de la caja que contiene el pasador. Además dicha pieza tiene una lamina adicional, formando una T, en la cual se ubica el tag RFID  que debería ir en la canasta de la bicicleta que se utiliza para la detección. En la imagen se muestran los planos de corte.  
+
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20tarjeta.jpg)
+
+A continuación se muestra como debería quedar la pieza que simula el candado. 
+
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20tarjeta.jpg)
 
 # Resultados.
 
