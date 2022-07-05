@@ -112,6 +112,7 @@ if stat == rdr1.OK:
 
 ## Display
 
+### Módulo displayLib.py
 Como se describió en la sección dedicada a la interfaz gráfica, para el uso del display, con el cuál se establece comunicación a partir de un puerto SPI, se está usando la librería ili9341. El módulo que contiene definidas todas las funciones del display empieza, entonces, importando las librería necesarias para su uso:
 
 ```python
@@ -147,24 +148,24 @@ A continuación, se declara una función usada para imprimir texto simple, en un
         self.display.draw_text(0, 0, text, self.font, color565(255, 255, 255), color565(204, 53, 94))
 ```
 
-Una vez...
+Una vez se ha probado la función anterior, se declaró otra encargada, también, de la impresión de texto. Esta, sin embargo, es capaz de dividir el texto de entrada en varias líneas, de modo que se imprima todo el texto sin sobreponerse en varios renglones, según su longitud.
 
 ```python
-        def printText(self, text, vspace=0, hspace=0):
+    def printText(self, text, vspace=0, hspace=0):
         print('Debe imprimir texto')
         
         # Font depending parameters
-        lineCharacters=20-hspace; # Set 23 for Broadway
-        ypoints=20 # 14 for Broadway
-        xpoints=11 # 9 for Broadway
+        lineCharacters=20-hspace;      # Total de caracteres en un renglón
+        ypoints=20 # 14 for Broadway   # Total de pixeles entre un renglón y otro
+        xpoints=11 # 9 for Broadway    # Total de pixeles entre un carater y otro
         #
         
-        ceiling=math.ceil(len(text)/lineCharacters)
-        counter=0
-        if ceiling>1:
+        ceiling=math.ceil(len(text)/lineCharacters) # Divide el texto en secciones de -lineCharacteres- caracteres.
+        counter=0                                                 # Lleva la cuenta de los renglones
+        if ceiling>1:                                             # Debe imprimir más de un renglón
             aux_matrix=['']*ceiling
             while len(text)>lineCharacters:
-                aux_matrix[counter]=text[0:lineCharacters]
+                aux_matrix[counter]=text[0:lineCharacters]        # Extrae las secciones de texto y las coloca en la lista "aux_matrix"
                 text=text[lineCharacters:len(text)]
                 counter+=1
             if len(text)>0:
@@ -173,22 +174,40 @@ Una vez...
                 
             for x in range(counter):
                 spaces=lineCharacters-len(aux_matrix[x])
-               # print(aux_matrix[x][1])
-                spaces=math.floor(spaces/2)
+                spaces=math.floor(spaces/2)                       # Define espacios horizontales para centrar última línea de texto
                 char=' '
                 if x>0:
                     if x<counter-1:
                         if(aux_matrix[x+1][0]!=' ')&(aux_matrix[x][len(aux_matrix[x])-1]!=' '):
-                            char='-'
+                            char='-'                              # Define, desde que termina la primera fila, si el texto queda cortado, en dado caso asigna '-' a la variable char.
                 else:
                     if aux_matrix[x+1][1]!=' ':
-                        char='-'
+                        char='-'                                  # De ser el primer renglón a imprimir, toma la decisión de colocar un guión si el texto del siguiente renglón no empieza con un espacio.
                 self.display.draw_text((hspace+spaces)*xpoints, (vspace+x)*ypoints, aux_matrix[x]+char, self.font, color565(0, 0, 0), color565(255, 255, 255))
 
         else:
             self.display.draw_text((hspace)*xpoints, (vspace)*ypoints, text, self.font, color565(0, 0, 0), color565(255, 255, 255))
 
 ```
+
+Por último, se declara un pequeño método encargado de imprimir el logo de la universidad.
+
+```python
+    def printLogo(self):
+        self.display.clear(color565(255, 255, 255)) # color de fondo en RGB de 24 bits
+        self.display.draw_image('images/unlogo64x64.raw', 4, 4, 64, 64)                 # Imagen en formato rgb565 guardada en el microcontrolador.
+```
+
+### Uso del módulo en código principal
+
+Para usar el módulo construído en la sección anterior, debe importarse la clase e instanciarse, como se muestra a continuación:
+
+```python
+from displayLib import MyDisplay
+disp=MyDisplay(spi)
+```
+
+El objeto spi debe haberse inicializado como un puerto SPI, que en este caso es el mismo usado para los lectores RFID:
 
 ```python
 spi=SoftSPI(baudrate=1000000, polarity=0, phase=0, sck=Pin(sck, Pin.OUT), mosi=Pin(mosi, Pin.OUT), miso=Pin(miso, Pin.OUT))
@@ -197,11 +216,9 @@ spi.init()
 
 
 
-Es de aclarar finalmente, que los botones no se incluyen en este apartado debido a que ellos se gestionan de manera diferente, a partir de interrupciones, como se ve a continuación.
-
-
-
 # Interrupciones
+
+Es de aclarar finalmente, que los botones no se incluyen en este apartado debido a que ellos se gestionan de manera diferente, a partir de interrupciones, como se ve a continuación.
 
 Las interrupciones dentro del codigo creado son variadas, sin embargo en general son de dos tipos, internas que se manejan a partir de timers, y externas que son basadas en flancos de subida o bajada del pin en el cual se quiere detectar la señal.
 
