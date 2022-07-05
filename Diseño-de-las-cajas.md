@@ -55,9 +55,11 @@ A continuación se muestra como debería quedar la pieza que simula el candado.
 # Resultados.
 
 Al cortar las piezas, construir la caja que contiene la pcb, instalar todos los dispositivos en su interior el resultado es el mostrado en la siguiente imagen.
+
 <img src="https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20tarjeta.jpg" width="500" height="800" />
 
-Adicionalmente, a la caja del candado se le instalan lector, botón y el sistema de seguridad piñón cremallera con el pasador. Obteniendo lo siguiente. 
+Adicionalmente, a la caja del candado se le instalan lector, botón y el sistema de seguridad piñón cremallera con el pasador. Obteniendo lo siguiente: 
+
 <img src="https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20candado.jpg" width="500" height="700" />
 
 Cabe aclarar que para el fácil acceso al interior de las cajas a nivel de prototipo se pegaron imanes en las esquinas de las tapas laterales para poder retirarlas con facilidad cuando fuese necesario. Por otro lado, a pesar de tener las laminas para asegurar los lectores, se decidió que era mas adecuado fijarlos con silicona. Finalmente se agregaron letreros con el nombre del proyecto y el resultado final se presenta a continuación. 
