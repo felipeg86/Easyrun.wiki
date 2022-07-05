@@ -112,7 +112,27 @@ if stat == rdr1.OK:
 
 ## Display
 
-***Decir que se usa la misma interfaz SPI de los lectores
+Como se describió en la sección dedicada a la interfaz gráfica, para el uso del display, con el cuál se establece comunicación a partir de un puerto SPI, se está usando la librería ili9341. El módulo que contiene definidas todas las funciones del display empieza, entonces, importando las librería necesarias para su uso:
+
+```python
+from ili9341 import Display, color565
+from xglcd_font import XglcdFont
+```
+
+Estas funciones usan, además, las siguientes librerías adicionales para su uso:
+
+```python
+from machine import SoftSPI, Pin
+import math
+import time
+```
+
+
+```python
+spi=SoftSPI(baudrate=1000000, polarity=0, phase=0, sck=Pin(sck, Pin.OUT), mosi=Pin(mosi, Pin.OUT), miso=Pin(miso, Pin.OUT))
+spi.init()
+```
+
 
 
 Es de aclarar finalmente, que los botones no se incluyen en este apartado debido a que ellos se gestionan de manera diferente, a partir de interrupciones, como se ve a continuación.
