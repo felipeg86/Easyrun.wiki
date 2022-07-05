@@ -1,0 +1,1 @@
+Diseño de la caja que contiene la tarjeta.
