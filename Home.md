@@ -1,4 +1,4 @@
-# Contexto
+### # Contexto
 
 La Universidad Nacional de Colombia sede Bogotá cuenta con  una superficie de 1'213.500 metros cuadrados (121,4 ha) y aproximadamente 308.541 m² de área construida; cuenta con zonas peatonales, áreas verdes y espacios abiertos, por lo que la movilidad dentro de la sede se convierte un tema de interés para los estudiantes. Como solución a esto se inició el programa Bicirrun, que se implementó por primera vez en el año 2006 y se prolongó hasta 2009 con una acogida positiva por parte de la comunidad universitaria. En 2014 Bicirrun retoma sus actividades con el uso gratuito de 110 bicicletas fabricadas nuevamente del proyecto anterior, resultado del convenio realizado entre la Universidad Nacional y el Instituto Distrital de Recreación y Deporte. Este programa es liderado por la Vicerrectoría de la sede Bogotá en conjunto con la Dirección Financiera y Administrativa, la Dirección de Ordenamiento y Desarrollo Físico, la Dirección de Bienestar, la Dirección de Personal y la Dirección Nacional de Estrategia Digital - DNED.
 
