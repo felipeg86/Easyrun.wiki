@@ -1,5 +1,11 @@
 # Diseño de la caja que contiene la tarjeta.
 
+Para la caja que contiene la tarjeta se debe tener en cuenta de que en su parte frontal va a estar situado el display y un lector para la lectura de los carnets. En la parte posterior se deben incluir orificios para el conector de energía, los cables para los lectores y motores de cada uno de los candados. Para dar suficiente espacio internamente y acomodar todas las aberturas mencionadas se presentan las siguientes imágenes del diseño de corte laser para las 6 caras de la caja que contiene la pcb. 
+
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/posterior%20frontal.png)
 
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/lateral%20cara%20superior%20inferior.png)
+
+Debido a que adentro de la caja se deben acomodar, además de la placa, el transformador y la bobina se pensó en un separador que le da a la caja una estructura de dos pisos, acomodando la tarjeta en la parte superior. Además de esto se diseñaron sujetadores, uno inferior y uno superior, para que la pcb se mantenga en su lugar. El diseño y las medidas se presentan a continuación. 
+
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/separador%20sujetadores.png)
