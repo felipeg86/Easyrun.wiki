@@ -100,3 +100,9 @@ Luego del ruteo se realizó la generación de los archivos de fabricación de la
 ![placa20](https://github.com/felipeg86/Easyrun/blob/d00c1d54a7400846ce5fb3b9f3bb978710d442f3/Images/Fabricación%20placa.jpeg)
 
 # Proceso de soldadura
+
+Para iniciar con el proceso de soldadura se partio desde el esquema de potencia para asegurarse que el funcionamiento fuese el esperado y no tener problemas de alimentacion al instalar los demas componentes. Para este proceso, ademas de la soldadura de la mayoria de los componentes, se poncharon los cables del transformador y la bobida que se conectaron a la placa por medio de terminales tipo faston.
+
+Despues de verificar las etapas de potencia se procedio a realizar el proceso de soldadura superficial, en el cual se presentaron algunos problemas debido al tamaño de los componentes, el espacio reducido y la frajilidad de los leds. Ademas se presentaron problemas con la soldadura del programador de la placa, debido a que por un error quedo al revez, fue necesario desoldar y estropear el dispositivo para poner uno nuevo mas adelante. 
+
+Por ultimo se soldaron los sockets tipo jst para poder conectar los diferentes perifericos. Los nconvenientes en esta etapa final de soldadura es que el material de los conectores es muy delicado y con el calor del cautin uno de ellos se alcanzo a dañar. 
