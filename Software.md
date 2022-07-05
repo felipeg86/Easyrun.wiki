@@ -291,7 +291,110 @@ timer_1.deinit()
 ```
 
 # Comunicaciones
-Como se mencionó en la sección de comunicaciones, el protocolo de comunicación usado entre el microcontrolador y el servidor externo es MQTT. Para esto, se usó la librería MQTT Simple, cuyo código se extrajo de un repositorio externo y se encuentra en (esta sección)[https://github.com/felipeg86/Easyrun/blob/main/Micropython/MQTT%20probes/ESP32/umqttsimple.py].
+Como se mencionó en la sección de comunicaciones, el protocolo de comunicación usado entre el microcontrolador y el servidor externo es MQTT. Para esto, se usó la librería MQTT Simple, cuyo código se extrajo de un repositorio externo y se encuentra en [esta sección](https://github.com/felipeg86/Easyrun/blob/main/Micropython/MQTT%20probes/ESP32/umqttsimple.py).
+
+## Módulo MQTTConnection.py
+
+A partir de esta, se contruyó el módulo [MQTTConnection.py](https://github.com/felipeg86/Easyrun/blob/main/Micropython/MQTT%20probes/ESP32/MQTTconnection.py), en el cual, luego de importar las librerías a usar, se declara inicialmente el servidor mediante el cual se publican y reciben mensajes, y se define la función encargada de este proceso, que retorna el cliente MQTT creado. Esta función subscribe el cliente a los temas del servidor en los que recibe y envía mensajes.
+
+```python
+import time
+from umqttsimple import MQTTClient
+from machine import *
+import network as nt
+import json
+
+client_id = "ESP32"
+mqtt_server = "broker.mqttdashboard.com"
+
+def connect_and_subscribe():
+    global client_id, mqtt_server
+    client = MQTTClient(client_id,"broker.mqttdashboard.com")
+    client.connect()
+    client.set_callback(sub_cb)
+    client.subscribe(b'SI/Validate',1)
+    client.subscribe(b'SI/Easyrun/#',1)
+    print('Connected to %s MQTT broker' % (mqtt_server))
+    return client
+```
+
+A continuación, se define la red encargada de conectar el módulo wi-fi de la esp a la red LAN en la que se encuentra el servidor.
+
+```python
+def conect_to(SSID, PASSWORD):
+    try:
+        print("Try")
+        sta_if = nt.WLAN(nt.STA_IF)
+        sta_if.active(True)
+        led = Pin(2,Pin.OUT)
+        if not sta_if.isconnected():
+            sta_if.active(True)
+            sta_if.connect(SSID,PASSWORD)
+            print("Trying to connect to the network: ",SSID)
+            while not sta_if.isconnected():
+                pass
+        print("Connected")
+        led.value(1)
+    except OSError as e:
+        restart_and_reconnect()
+```
+
+La función restart_and_reconnect() envía un reset al microcontrolador para reiniciar el código y probar nuevamente la conexión a la red.
+
+```python
+def restart_and_reconnect():
+    print('Failed to connect. Reconnecting...')
+    time.sleep(5)
+    machine.reset()
+```
+
+A continuación, se define el callback de las funciónes "publish" y "check_msg", que se llaman cuando el cliente MQTT publica y recibe un mensaje de los temas a los que se ha suscrito, respectivamente. Cuando los mensajes llegan desde el sistema de información (SI), se actualiza la variable global msg_dec, que es retornada en la función msgFromSI.
+
+```python
+global msg_received
+msg_received = "Probe"
+
+def sub_cb(topic, msg):
+    global msg_received
+    msg_dec = json.loads(msg)
+    if msg_dec["Source"] == "SI":
+        if topic == b'SI/Validate':
+            msg_received = msg_dec
+
+def msgFromSI():
+    return msg_received
+```
+
+## Uso en el código principal
+
+En el main, se conecta a la red wi-fi de la siguiente manera:
+
+```python
+conect_to("Juan F","qwertyuiop")
+```
+
+Y al servidor así:
+
+```python
+try:
+  client = connect_and_subscribe()
+except OSError as e:
+  restart_and_reconnect()
+```
+
+En cada una de las etapas en las cuales se envían mensajes en la esp, se hace de la siguiente manera:
+
+```python
+client.publish(b'SI/Validate',id(client_id, "0"),True,1)
+```
+
+en donde id() está declarada en el módulo [Messages.py](https://github.com/felipeg86/Easyrun/blob/main/Micropython/MQTT%20probes/ESP32/Messages.py), y descrita en la página de comunicaciones de esta wiki. Las demás funciones de mensajes pueden usarse en su etapa correspondiente. 
+
+Por último, se verifica constantemente la llegada de un mensaje, cuyo contenido se obtiene a partir de la función msgFromSI()
+```python
+client.check_msg()
+msg_received= msgFromSI()
+```
 
 # Esqueleto de código 
 Finalmente con ánimo de realizar una unión entre todo lo anterior se creó el esqueleto del código, sobre el cual se realizaron todas las tareas que implicaban solamente Software, basados en el [diagrama de bloques](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-bloques) del sistema, sin embargo es de mencionar que este código integra también las interacciones con el sistema de información y cuyo modo de funcionamiento se encuentra a cargo de la parte de [comunicaciones](https://github.com/felipeg86/Easyrun/wiki/Comunicaciones), por lo cual no se incluirá en este apartado, sin embargo se incluirán los archivos y métodos que se utilizaron para simular el correcto envío y recepción de la información hacia y desde el sistema de información.
