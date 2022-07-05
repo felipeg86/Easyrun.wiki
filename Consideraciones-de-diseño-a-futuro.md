@@ -16,7 +16,7 @@ Los lectores RFID y la pantalla LCD utilizan el mismo puerto SPI para comunicars
 Como solución a lo anterior se propone, realizar una conversión a corriente en los datos que envían los lectores que se encuentran en los parqueaderos, para que la longitud del cable no los afecte y posteriormente realizar un cambio de corriente a tensión en la placa, para que a la ESP32 llegue un nivel de tensión digital fiable y la velocidad de transmisión SPI pueda mantenerse.
 Otra solución podría ser utilizar dos puertos SPI diferentes para los perifericos que están dentro de la caja de control y para los perifericos de los lectores, lo cual generaría independencia de la pantalla y el lector RFID del carnet, de los lectores de los parqueaderos, por lo cual se podrían manejar diferentes velocidades para cada uno de los puertos SPI.
 
-##Implementación Final
+## Implementación Final
 
 El objetivo a futuro es obtener un prototipo completamente funcional. Aunque en este proyecto se presenta una maqueta para dar a conocer el funcionamiento general del sistema en la siguiente animación se presenta una visión aproximada de la estructura y comportamiento final del producto. 
 
