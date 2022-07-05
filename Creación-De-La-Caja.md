@@ -24,12 +24,12 @@ Al tener todas las piezas se espera un resultado como el mostrado en las siguien
 
 Al cortar las piezas, construir la caja que contiene la pcb, instalar todos los dispositivos en su interior el resultado es el mostrado en la siguiente imagen.
 
-![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20con%20pcb.PNG)
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20tarjeta.jpg)
 
 Adicionalmente, a la caja del candado se le instalan lector, botón y el sistema de seguridad piñón cremallera con el pasador. Obteniendo lo siguiente. 
 
-![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20con%20pcb.PNG)
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20candado.jpg)
 
-Cabe aclarar que para el facil acceso al interior de las cajas a nivel de prototipo se pegaron imanes en las esquinas de las tapas laterales para poder retirarlas con facilidad cuando fuese necesario. Finalmente se agregaron letreros con el nombre del proyecto y el resultado final se presenta a continuación. 
+Cabe aclarar que para el fácil acceso al interior de las cajas a nivel de prototipo se pegaron imanes en las esquinas de las tapas laterales para poder retirarlas con facilidad cuando fuese necesario. Finalmente se agregaron letreros con el nombre del proyecto y el resultado final se presenta a continuación. 
 
-![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20con%20pcb.PNG)
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Resultado%20Final.jpg)
