@@ -290,6 +290,9 @@ timer_1.init(period=10000, mode=machine.Timer.PERIODIC, callback=Interrupt_T1)
 timer_1.deinit() 
 ```
 
+# Comunicaciones
+Como se mencionó en la sección de comunicaciones, el protocolo de comunicación usado entre el microcontrolador y el servidor externo es MQTT. Para esto, se usó la librería MQTT Simple, cuyo código se extrajo de un repositorio externo y se encuentra en (esta sección)[https://github.com/felipeg86/Easyrun/blob/main/Micropython/MQTT%20probes/ESP32/umqttsimple.py].
+
 # Esqueleto de código 
 Finalmente con ánimo de realizar una unión entre todo lo anterior se creó el esqueleto del código, sobre el cual se realizaron todas las tareas que implicaban solamente Software, basados en el [diagrama de bloques](https://github.com/felipeg86/Easyrun/wiki#diagrama-de-bloques) del sistema, sin embargo es de mencionar que este código integra también las interacciones con el sistema de información y cuyo modo de funcionamiento se encuentra a cargo de la parte de [comunicaciones](https://github.com/felipeg86/Easyrun/wiki/Comunicaciones), por lo cual no se incluirá en este apartado, sin embargo se incluirán los archivos y métodos que se utilizaron para simular el correcto envío y recepción de la información hacia y desde el sistema de información.
 
