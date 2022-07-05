@@ -102,7 +102,7 @@ Asimismo, se se actualizaron las interacciones con el sistema de información y 
 Los nodos de hardware, sus comunicaciones y los componentes que se ejecutan en cada uno de ellos se presentan en el diagrama siguiente.
 
 ![Imagen](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20sistema.png)
-
+![Buses](https://github.com/felipeg86/Easyrun/blob/main/Images/Diagrama%20Buses.png)
 
 
 
