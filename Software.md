@@ -55,16 +55,29 @@ Como fue descrito en la construcción de la PCB y se observa en los diagramas ge
 
 ## Motores
 
-
+De acuerdo con el datasheet del servo motor SG90, el motor requiere una señal PWM especifica para fijar el eje del mismo en una posición angular deseada. Dicha señal se puede generar importando dos métodos de la librería *machine* los cuales son *Pin* y *PWM*.
 
 ### Inicialización de interfaz PWM
+
+Después de importar los métodos a utilizar se debe inicializar una variable tipo PWM a la cual se le asignara un pin especifico de la esp32. Por ejemplo en este caso, a la variable "servo" se le asigna el pin 16 y será una salida tipo PWM. Posterior a esto se le debe asignar una frecuencia a la señal utilizando el metodo *.freq*. Según la hoja de datos del motor, este requiere un PWM con una frecuencia de 50Hz. 
+
 ```python
 servo = PWM(Pin(16))
+servo.freq(50)
 ```
-***Poner porque se declaran asi
+El ciclo útil de la señal se puede establecer con el método *.duty* dándole un valor entre 0 y 1023. Se requiere que el motor varié su posición entre 0 y 180 grados para lo cual se encontró apropiado un rango entre 20 y 120 para los valores a dar al método *.duty*, siendo 20 la posición de 0 grados y 120 la posición de 180 grados. 
 
+Al momento de realizar las respectivas pruebas de movimiento se presentaron problemas al tratar de cambiar la posición del motor desde 0 grados hasta 180 grados y viceversa de manera directa, puesto que debido al peso del seguro y a la velocidad el motor consumía una cantidad de corriente considerable en el momento del arranque que finalmente afectaba el resto del sistema. Por lo anterior se decidió hacer el cambio de posición de manera mas gradual, utilizando un ciclo "for" que modificara la señal PWM de forma escalonada con lapsos de tiempo de 50 milisegundos para llevar el motor de una posición inicial a una final. Además de lo anterior, al finalizar el movimiento y llegar a la posición deseada se enviara un valor de 0 al PWM y así el motor dejara de consumir potencia. 
 
-***Poner como funcionan y porque el for (Para erreglar lo de que los motores pedian mucha corriente)
+Código para cerrar el seguro (cambiar la posición de 0 a 180 grados)
+```python
+for j in range (20,120,5):
+            servo.duty(j)
+            time.sleep_ms(50)
+servo.duty(0)
+```
+
+Código para abrir el seguro (cambiar la posición de 180 a 0 grados)
 ```python
 for j in range (120,20,-5):
             servo.duty(j)
