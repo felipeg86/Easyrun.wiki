@@ -29,6 +29,10 @@ Las paredes laterales y la tapa inferior de la caja no requerían ningún tipo d
 
 La altura de la caja se diseño de tal manera de que el pasador pudiera desplazarse sin problemas asegurando y liberando el candado. El sistema piñón cremallera se fijo al techo de la caja, para lo cual fue necesario realizar dos perforaciones para insertar los tornillos que aseguraron la pieza. 
 
+Para asegurarse de que el bloqueo se efectuara de manera correcta, se diseñaron laminas que sirven con guías tanto para el cilindro metálico como para la pieza que se inserta por la abertura de la caja. Además de piezas para asegurar los lectores RFID y un pequeño letrero para decorar las cajas al terminarlas. 
+
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/SEGURO3%20separador%20sujetador.png)
+
 
 
 # Resultados.
@@ -41,6 +45,6 @@ Adicionalmente, a la caja del candado se le instalan lector, botón y el sistema
 
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Caja%20candado.jpg)
 
-Cabe aclarar que para el fácil acceso al interior de las cajas a nivel de prototipo se pegaron imanes en las esquinas de las tapas laterales para poder retirarlas con facilidad cuando fuese necesario. Finalmente se agregaron letreros con el nombre del proyecto y el resultado final se presenta a continuación. 
+Cabe aclarar que para el fácil acceso al interior de las cajas a nivel de prototipo se pegaron imanes en las esquinas de las tapas laterales para poder retirarlas con facilidad cuando fuese necesario. Por otro lado, a pesar de tener las laminas para asegurar los lectores, se decidió que era mas adecuado fijarlos con silicona. Finalmente se agregaron letreros con el nombre del proyecto y el resultado final se presenta a continuación. 
 
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/Resultado%20Final.jpg)
