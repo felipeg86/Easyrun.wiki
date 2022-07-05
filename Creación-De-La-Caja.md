@@ -1,3 +1,5 @@
-#Diseño de la caja que contiene la tarjeta.
+# Diseño de la caja que contiene la tarjeta.
 
-![Image](https://drive.google.com/file/d/1KNu6jp3Ipi0jcW1vw4prkwGXpvaHwrHs/view?usp=sharing)
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/posterior%20frontal.png)
+
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/lateral%20cara%20superior%20inferior.png)
