@@ -9,3 +9,8 @@ Para la caja que contiene la tarjeta se debe tener en cuenta de que en su parte 
 Debido a que adentro de la caja se deben acomodar, además de la placa, el transformador y la bobina se pensó en un separador que le da a la caja una estructura de dos pisos, acomodando la tarjeta en la parte superior. Además de esto se diseñaron sujetadores, uno inferior y uno superior, para que la pcb se mantenga en su lugar. El diseño y las medidas se presentan a continuación. 
 
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/separador%20sujetadores.png)
+
+Al tener todas las piezas se espera un resultado como el mostrado en las siguientes imágenes. En una de ellas se agrega la placa para visualizar el funcionamiento de los sujetadores. 
+
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20sin%20PCB.PNG)
+![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20con%20pcb.PNG)
