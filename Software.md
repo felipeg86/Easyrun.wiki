@@ -93,9 +93,10 @@ servo.duty(0)
 spi=SoftSPI(baudrate=1000000, polarity=0, phase=0, sck=Pin(sck, Pin.OUT), mosi=Pin(mosi, Pin.OUT), miso=Pin(miso, Pin.OUT))
 spi.init()
 ```
-***Poner porque se declaran asi
+Los lectores RFID usados manejan el protocolo de comunicación SPI, es por esta razón qque declaramos el puerto mosi, miso y sck como puertos de salidad y finalmente la frecuencia de envió de datos como  un millón de bits por segundo.
 
-***Poner como funcionan y decir que lo que se recibe en raw_uid es un vector loco y en card_id ya se organiza bien y se obtiene el tag del carnet correspondiente
+Un ejemplo del código se muestra a continuación con el lector uno en el cual el puerto cuatro se utilizará como reset y el puerto cinco como el selector del periferico de comunicación. La librería MFRC522 es la que usamos para leer los tags. Iniciamos revisando si existe un tag rfid que se pueda leer, en caso de que si este el tag y se pueda leer se genera un String con el código leido (raw_uid), y luego lo organiza en la caden de caracteres card_id.
+
 ```python
 rdr1 = MFRC522(spi=spi, gpioRst=4, gpioCs=5)
 
