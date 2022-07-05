@@ -124,14 +124,65 @@ Las interrupciones dentro del codigo creado son variadas, sin embargo en general
 
 ## Interrupciones Externas
 
-*** Poner nombre de las interrupciones en el código y de manera general que se hace en ellas (Para qué se crearon estas?)
+Las interrupciones externas (Reporte_bike_n) fueron creadas para reportar los daños en la bicicletas, estas se activan cuando se preciona el boton de daños en el puesto de la bicicleta. Esta función abre el archivo json y reescribe los valores relacionados con los daños y el punto de prestamo.
+
 ```python
 Danos_Bike_1 = machine.Pin(25, machine.Pin.IN, machine.Pin.PULL_DOWN) 
 Danos_Bike_1.irq(trigger=machine.Pin.IRQ_FALLING, handler=Reporte_bike_1)
 ```
 ## Interrupciones Internas
+La interrupciión Interrupt_T1 se activa cada vez que alguien quiere pedir prestada una bicicleta, en estos casos se abre el candado, inicicia la interrupción y se espera cierta cantidada de tiempo para volver a leer el tag de la bicicleta, si la bicicleta ya no es detectada, se envian los datos de la cédula y número de bicicleta al sistema de información. En caso de que no se retire la bicicleta, el candado se volvera a cerra y se hará una autodevolución y finalmente se enviaran los dataos al sistema de información.
+```python
+def Interrupt_T1(timer_1):
+    print("interrupcion")
+    global interruptCounter_1
+    interruptCounter_1 = interruptCounter_1 + 1
+    card_id_Bike_interr_1 = Perifericos.lectura(Bicicleta_entrega+2)
+    print("Detectada aun Bicicleta para prestamo",card_id_Bike_interr_1)
+    if(card_id_Bike_interr_1 == None):
+        timer_1.deinit()
+        Bike_avail[Bicicleta_entrega].candado.estado = 'vacio'
+        interruptCounter_1 = 0
+        print("Se llevaron la cicla sumercé")
+        with open('Prestamo_normal.json') as Prestamo_normal:
+            data_send_prestamo_normal = json.load(Prestamo_normal)
+            data_send_prestamo_normal['id_bike'] = Bike_avail[Bicicleta_entrega].iD
+            data_send_prestamo_normal['cedula'] = Bike_avail[Bicicleta_entrega].persona.cedula
+        Bike_avail[Bicicleta_entrega].persona.reset()
+    if(interruptCounter_1>=3):
+        Perifericos.servo_close(Bicicleta_entrega+1)
+        interruptCounter_1 = 0
+        with open('Devolucion_auto.json') as Devolucion:
+            data_send_devolucion = json.load(Devolucion)
+            data_send_devolucion['id_bike'] = Bike_avail[Bicicleta_entrega].iD
+            data_send_devolucion['danos'] = Bike_avail[Bicicleta_entrega].danos
+            data_send_devolucion['punto_de_prestamo'] = Bike_avail[Bicicleta_entrega].candado.ubicacion
+            #### Enviar data_send_devolucion de carnet al SI, hacer un while para esperar confirmacion de receprcion
+        Bike_avail[Bicicleta_entrega].persona.reset()
+        timer_1.deinit()
+        
+```
 
-*** Poner nombre de las interrupciones en el código y de manera general que se hace en ellas
+La interrupción Interrupt_T2 se desarrollo para los casos en los cuales un operario necesita sacar o poner varias bicicletas de un mismo lugar, en este caso se leen lostagas de todos los puestos y se envian los datos de las bicicletas al sistema de información.
+
+
+```python
+def Interrupt_T2(timer_2):
+    timer_2.deinit()
+    vect_aux = ["Buenos", "dias"]
+    for k in range(0, len(Bike_avail)):
+        vect_aux[k] = Perifericos.lectura(k+2)
+        if (vect_aux[k]!=None):
+            Perifericos.servo_close(k+1)    
+    with open('Prestamo_operario.json') as Prestamo_operario:
+        data_send_devolucion = json.load(Prestamo_operario)
+        data_send_prestamo_normal['cedula'] = Bike_avail[0].persona.cedula
+        data_send_devolucion['id_bikes'] = vect_aux
+        data_send_devolucion['punto_de_prestamo'] = Bike_avail[i].candado.ubicacion
+    Bike_avail[i].persona.reset()    
+
+
+```
 
 ```python
 timer_1 = machine.Timer(0)  
