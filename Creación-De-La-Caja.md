@@ -14,3 +14,5 @@ Al tener todas las piezas se espera un resultado como el mostrado en las siguien
 
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20sin%20PCB.PNG)
 ![Image](https://github.com/felipeg86/Easyrun/blob/main/Images/caja%20con%20pcb.PNG)
+
+
