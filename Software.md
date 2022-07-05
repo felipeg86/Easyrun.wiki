@@ -127,6 +127,68 @@ import math
 import time
 ```
 
+A continuación, se define dentro del módulo la clase y el constructor, que se ejecuta cuando esta esta es instanciada. Esta debe recibir como parámetro el objeto SPI, que corresponde al bus de comunicación que usa el protocolo SPI que comunicará al display con el microcontrolador. Se inicializan, además, los pines de reset, chip selector (cs) y el D/C; a partir de los cuales se crea el objeto de la clase Display extraída de la librería ili9341. Finalmente, se selecciona la fuente de texto que se imprimirá en pantalla.
+
+```python
+class MyDisplay:
+    def __init__(self, spi):
+        self.dc=18
+        self.cs=15
+        self.rst=4
+        self.spi=spi
+        self.display=Display(self.spi, dc=Pin(self.dc), cs=Pin(self.cs), rst=Pin(self.rst))
+        self.font = XglcdFont('fonts/EspressoDolce18x24.c', 18, 24)
+```
+
+A continuación, se declara una función usada para imprimir texto simple, en un solo renglón. Esto se realizó con el fin de verificar de manera simplificada la comunicación SPI con el display.
+
+```python
+    def printShortText(self, text):
+        self.display.draw_text(0, 0, text, self.font, color565(255, 255, 255), color565(204, 53, 94))
+```
+
+Una vez...
+
+```python
+        def printText(self, text, vspace=0, hspace=0):
+        print('Debe imprimir texto')
+        
+        # Font depending parameters
+        lineCharacters=20-hspace; # Set 23 for Broadway
+        ypoints=20 # 14 for Broadway
+        xpoints=11 # 9 for Broadway
+        #
+        
+        ceiling=math.ceil(len(text)/lineCharacters)
+        counter=0
+        if ceiling>1:
+            aux_matrix=['']*ceiling
+            while len(text)>lineCharacters:
+                aux_matrix[counter]=text[0:lineCharacters]
+                text=text[lineCharacters:len(text)]
+                counter+=1
+            if len(text)>0:
+                aux_matrix[counter]=text[0:len(text)]
+                counter+=1
+                
+            for x in range(counter):
+                spaces=lineCharacters-len(aux_matrix[x])
+               # print(aux_matrix[x][1])
+                spaces=math.floor(spaces/2)
+                char=' '
+                if x>0:
+                    if x<counter-1:
+                        if(aux_matrix[x+1][0]!=' ')&(aux_matrix[x][len(aux_matrix[x])-1]!=' '):
+                            char='-'
+                else:
+                    if aux_matrix[x+1][1]!=' ':
+                        char='-'
+                self.display.draw_text((hspace+spaces)*xpoints, (vspace+x)*ypoints, aux_matrix[x]+char, self.font, color565(0, 0, 0), color565(255, 255, 255))
+
+        else:
+            self.display.draw_text((hspace)*xpoints, (vspace)*ypoints, text, self.font, color565(0, 0, 0), color565(255, 255, 255))
+
+```
 
 ```python
 spi=SoftSPI(baudrate=1000000, polarity=0, phase=0, sck=Pin(sck, Pin.OUT), mosi=Pin(mosi, Pin.OUT), miso=Pin(miso, Pin.OUT))
